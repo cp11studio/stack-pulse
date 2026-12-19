@@ -3,74 +3,73 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StackPulse — Global AI Tools &amp; SaaS Editorial Hub</title>
+  <title>StackPulse — Tested AI Tools, SaaS Scorecards &amp; Workflows</title>
+  <meta name="description" content="Independent AI tool scorecards, side-by-side SaaS pricing comparisons, and repeatable workflows for creators and operators." />
+  <meta property="og:title" content="StackPulse — Tested AI Tools &amp; SaaS Hub" />
+  <meta property="og:description" content="Scorecards, VS matrices, and 30-second AI stack recommendations." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "StackPulse",
+      "description": "Independent AI tools and SaaS reviews, comparisons, and workflow stacks."
+    }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            accent: '#2563eb'
-          }
-        }
-      }
-    };
+    tailwind.config = { darkMode: 'class' };
   </script>
   <style>
     body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 min-h-screen">
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors min-h-screen flex flex-col">
 
-  <!-- Sticky Header -->
+  <!-- Disclosure Strip -->
+  <div class="bg-blue-600/10 border-b border-blue-500/20 text-xs text-center py-1.5 px-4 text-blue-700 dark:text-blue-300">
+    Affiliate Disclosure: Some outbound tool links may earn a commission at no extra cost to you. Scorecards remain independent.
+  </div>
+
+  <!-- Header -->
   <header class="sticky top-0 z-40 backdrop-blur bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <a href="#" class="flex items-center gap-2.5 font-bold tracking-tight text-lg shrink-0">
+      <a href="#" class="flex items-center gap-2 font-bold tracking-tight text-lg shrink-0">
         <span class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center text-sm font-extrabold">SP</span>
         <span>StackPulse</span>
-        <span class="hidden sm:inline-block text-[11px] font-medium px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">GLOBAL</span>
       </a>
-
-      <div class="flex-1 max-w-md relative">
+      <div class="flex-1 max-w-md">
         <input id="searchInput" type="text" placeholder="Search tools, workflows, VS... (press /)"
           class="w-full rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
       </div>
-
       <div class="flex items-center gap-2 shrink-0">
         <button id="savedTabBtn" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900">
           Saved (<span id="savedCount">0</span>)
         </button>
-        <button id="themeBtn" aria-label="Toggle theme" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900">
+        <button id="themeBtn" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900">
           Theme
         </button>
       </div>
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-10">
-
-    <!-- Hero + Filter Pills -->
-    <section class="space-y-5">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 space-y-10">
+    <!-- Hero -->
+    <section class="space-y-4">
       <div class="max-w-3xl space-y-2">
-        <p class="text-xs uppercase tracking-widest font-semibold text-blue-600 dark:text-blue-400">Tested Reviews &bull; Live Stack Builder &bull; Daily Drops</p>
-        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-          Find AI tools &amp; SaaS that actually earn their subscription.
-        </h1>
+        <p class="text-xs uppercase tracking-widest font-semibold text-blue-600 dark:text-blue-400">Independent Reviews &bull; Stack Builder &bull; Daily Drops</p>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">AI tools &amp; SaaS that earn their keep.</h1>
         <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-          Independent scorecards, side-by-side pricing breakdowns, and repeatable workflows built for creators, operators, and lean teams worldwide.
+          Structured scorecards, pricing breakdowns, and side-by-side VS matrices for global creators and lean teams.
         </p>
       </div>
       <div id="categoryPills" class="flex flex-wrap gap-2"></div>
     </section>
 
-    <!-- Bento Grid: Tool of the Day + Scorecard + Stack Builder -->
+    <!-- Bento Grid -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-      <!-- Tool of the Day -->
       <div id="toolOfDayCard" class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-5"></div>
-
-      <!-- AI Stack Builder Quiz -->
       <div class="lg:col-span-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-4">
         <div class="space-y-3">
           <div class="flex items-center justify-between">
@@ -79,21 +78,15 @@
           </div>
           <h2 class="text-xl font-bold">Build your AI workflow stack</h2>
           <div class="grid grid-cols-2 gap-3">
-            <div>
-              <label class="block text-xs text-slate-500 mb-1">Your Role</label>
-              <select id="roleSelect" class="w-full rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm">
-                <option value="Creator">Video Creator</option>
-                <option value="Marketer">Growth Marketer</option>
-                <option value="Builder">Solo Builder</option>
-              </select>
-            </div>
-            <div>
-              <label class="block text-xs text-slate-500 mb-1">Budget Tier</label>
-              <select id="budgetSelect" class="w-full rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm">
-                <option value="Free">Free / Freemium</option>
-                <option value="Paid">Paid / Scaling</option>
-              </select>
-            </div>
+            <select id="roleSelect" class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm">
+              <option value="Creator">Video Creator</option>
+              <option value="Marketer">Growth Marketer</option>
+              <option value="Builder">Solo Builder</option>
+            </select>
+            <select id="budgetSelect" class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm">
+              <option value="Free">Free / Freemium</option>
+              <option value="Paid">Paid / Scaling</option>
+            </select>
           </div>
           <div id="stackResult" class="space-y-2 pt-1"></div>
         </div>
@@ -103,7 +96,7 @@
       </div>
     </section>
 
-    <!-- Directory Grid -->
+    <!-- Directory -->
     <section class="space-y-4">
       <div class="flex items-center justify-between">
         <h2 id="directoryTitle" class="text-xl font-bold">Tested Directory</h2>
@@ -112,12 +105,12 @@
       <div id="toolsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"></div>
     </section>
 
-    <!-- Side-by-Side VS Comparison -->
+    <!-- VS Comparison -->
     <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <h2 class="text-xl font-bold">Side-by-Side VS Matrix</h2>
-          <p class="text-xs text-slate-500">Compare free tiers, recurring pricing, and tested verdicts.</p>
+          <p class="text-xs text-slate-500">Compare pricing, verdicts, and value scores.</p>
         </div>
         <div class="flex items-center gap-2">
           <select id="vsLeft" class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm"></select>
@@ -128,22 +121,39 @@
       <div id="vsTable" class="overflow-x-auto"></div>
     </section>
 
-    <!-- Newsletter Capture -->
-    <section class="rounded-2xl bg-slate-900 dark:bg-blue-950/40 text-white border border-slate-800 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+    <!-- AdSense-Ready Slot Placeholder (Enable only after approval) -->
+    <section aria-label="Sponsored placement" class="rounded-xl border border-dashed border-slate-300 dark:border-slate-800 p-4 text-center text-xs text-slate-500">
+      Ad / Sponsor Slot — Connect approved display network or direct partner banner here.
+    </section>
+
+    <!-- Newsletter -->
+    <section class="rounded-2xl bg-slate-900 text-white p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
       <div class="space-y-1 max-w-xl">
-        <h2 class="text-2xl font-bold">3 tested AI tools every Thursday. Zero hype.</h2>
-        <p class="text-sm text-slate-300">Pricing changes, affiliate-honest verdicts, and workflow teardowns in one crisp email.</p>
+        <h2 class="text-2xl font-bold">3 tested AI tools every Thursday.</h2>
+        <p class="text-sm text-slate-300">Pricing changes, honest verdicts, and workflow teardowns.</p>
       </div>
       <form id="newsletterForm" class="flex w-full md:w-auto gap-2">
         <input id="emailInput" type="email" required placeholder="you@domain.com"
           class="flex-1 md:w-64 rounded-xl bg-white/10 border border-white/20 px-4 py-2.5 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-400" />
-        <button type="submit" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-sm font-semibold shrink-0">Join Free</button>
+        <button type="submit" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-sm font-semibold">Join Free</button>
       </form>
     </section>
   </main>
 
-  <!-- Detail Modal -->
-  <div id="modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs items-center justify-center p-4">
+  <!-- Footer with Compliance Links -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 px-4 sm:px-6 text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span>&copy; <span id="yr"></span> StackPulse. All rights reserved.</span>
+      <div class="flex gap-4">
+        <button data-doc="privacy" class="hover:underline">Privacy Policy</button>
+        <button data-doc="disclosure" class="hover:underline">Affiliate Disclosure</button>
+        <button data-doc="terms" class="hover:underline">Terms</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="fixed inset-0 z-50 hidden bg-black/60 items-center justify-center p-4">
     <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full p-6 space-y-4">
       <div class="flex items-start justify-between gap-4">
         <div>
@@ -152,58 +162,40 @@
         </div>
         <button id="closeModal" class="text-slate-400 hover:text-slate-200 text-lg font-bold px-2">✕</button>
       </div>
-      <p id="modalDesc" class="text-sm text-slate-600 dark:text-slate-300"></p>
-      <div id="modalScores" class="grid grid-cols-3 gap-2 text-center"></div>
-      <div class="flex items-center justify-between pt-2 border-t border-slate-200 dark:border-slate-800">
-        <span class="text-[11px] text-slate-500">Disclosure: May contain affiliate links.</span>
-        <a id="modalCta" href="#" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">Visit Tool →</a>
-      </div>
+      <div id="modalBody" class="text-sm text-slate-600 dark:text-slate-300 space-y-3"></div>
+      <div id="modalFooter" class="flex items-center justify-end gap-2 pt-2 border-t border-slate-200 dark:border-slate-800"></div>
     </div>
   </div>
 
   <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
     const TOOLS = [
-      {
-        id: 'runway', name: 'Runway Gen-Alpha', category: 'Video', pricing: '$15/mo', tier: 'Paid',
-        verdict: 'Worth It', tagline: 'Fast motion control & B-roll generation for short-form editors.',
-        scores: { freeTier: 6.5, value: 8.8, speed: 9.2 }, votes: 142, roles: ['Creator'],
-        url: 'https://example.com/runway', pros: ['Clean timeline controls', 'Strong consistency'], cons: ['Credits burn fast on 4K']
-      },
-      {
-        id: 'cursor', name: 'Cursor Editor', category: 'Coding', pricing: '$20/mo', tier: 'Paid',
-        verdict: 'Must Try', tagline: 'Repo-aware AI pair programmer with multi-file edits.',
-        scores: { freeTier: 7.5, value: 9.5, speed: 9.4 }, votes: 289, roles: ['Builder'],
-        url: 'https://example.com/cursor', pros: ['Best-in-class diff UX', 'Fast context indexing'], cons: ['Usage spikes on huge repos']
-      },
-      {
-        id: 'perplexity', name: 'Perplexity Search', category: 'Research', pricing: 'Free / $20', tier: 'Free',
-        verdict: 'Must Try', tagline: 'Cited answer engine for market briefs and competitor checks.',
-        scores: { freeTier: 9.2, value: 9.1, speed: 9.0 }, votes: 318, roles: ['Marketer', 'Builder'],
-        url: 'https://example.com/perplexity', pros: ['Source links upfront', 'Great daily briefing'], cons: ['Still needs primary verification']
-      },
-      {
-        id: 'descript', name: 'Descript Studio', category: 'Video', pricing: 'Free / $16', tier: 'Free',
-        verdict: 'Worth It', tagline: 'Edit podcasts and talking-head clips by deleting text.',
-        scores: { freeTier: 8.0, value: 8.4, speed: 8.7 }, votes: 116, roles: ['Creator', 'Marketer'],
-        url: 'https://example.com/descript', pros: ['Huge time saver for rough cuts', 'Filler-word removal'], cons: ['UI feels heavy on older devices']
-      },
-      {
-        id: 'linearai', name: 'Relay Triage', category: 'Marketing', pricing: '$12/seat', tier: 'Paid',
-        verdict: 'Worth It', tagline: 'Turns customer feedback threads into prioritized launch specs.',
-        scores: { freeTier: 5.5, value: 8.2, speed: 8.6 }, votes: 74, roles: ['Marketer', 'Builder'],
-        url: 'https://example.com/relay', pros: ['Crisp issue deduplication', 'Slack sync'], cons: ['Niche outside product teams']
-      },
-      {
-        id: 'tally', name: 'FormPulse', category: 'Free Tools', pricing: 'Free', tier: 'Free',
-        verdict: 'Must Try', tagline: 'Generous unlimited forms and waitlists with zero paywall bloat.',
-        scores: { freeTier: 9.8, value: 9.6, speed: 9.1 }, votes: 204, roles: ['Builder', 'Marketer'],
-        url: 'https://example.com/formpulse', pros: ['Generous free limits', 'Embeds cleanly'], cons: ['Custom domains on paid tier']
-      }
+      { id: 'cursor', name: 'Cursor Editor', category: 'Coding', pricing: '$20/mo', tier: 'Paid', verdict: 'Must Try',
+        tagline: 'Repo-aware AI pair programmer with multi-file edits.', scores: { freeTier: 7.5, value: 9.5, speed: 9.4 },
+        votes: 289, roles: ['Builder'], url: 'https://cursor.com', affiliate: true, pros: ['Fast multi-file diffs'] },
+      { id: 'perplexity', name: 'Perplexity Search', category: 'Research', pricing: 'Free / $20', tier: 'Free', verdict: 'Must Try',
+        tagline: 'Cited answer engine for market briefs and checks.', scores: { freeTier: 9.2, value: 9.1, speed: 9.0 },
+        votes: 318, roles: ['Marketer', 'Builder'], url: 'https://www.perplexity.ai', affiliate: false, pros: ['Citations upfront'] },
+      { id: 'descript', name: 'Descript Studio', category: 'Video', pricing: 'Free / $16', tier: 'Free', verdict: 'Worth It',
+        tagline: 'Edit video and podcasts by editing text.', scores: { freeTier: 8.0, value: 8.4, speed: 8.7 },
+        votes: 116, roles: ['Creator', 'Marketer'], url: 'https://www.descript.com', affiliate: true, pros: ['Fast rough cuts'] },
+      { id: 'runway', name: 'Runway Gen-Alpha', category: 'Video', pricing: '$15/mo', tier: 'Paid', verdict: 'Worth It',
+        tagline: 'Motion control and B-roll workflows for editors.', scores: { freeTier: 6.5, value: 8.8, speed: 9.2 },
+        votes: 142, roles: ['Creator'], url: 'https://runwayml.com', affiliate: true, pros: ['Strong motion control'] },
+      { id: 'tally', name: 'FormPulse', category: 'Free Tools', pricing: 'Free', tier: 'Free', verdict: 'Must Try',
+        tagline: 'Clean waitlists and forms with generous free tier.', scores: { freeTier: 9.8, value: 9.6, speed: 9.1 },
+        votes: 204, roles: ['Builder', 'Marketer'], url: 'https://tally.so', affiliate: false, pros: ['Generous free tier'] }
     ];
 
-    const CATEGORIES = ['All', 'Video', 'Coding', 'Research', 'Marketing', 'Free Tools'];
-    let activeCategory = 'All';
-    let showSavedOnly = false;
+    const DOCS = {
+      privacy: { title: 'Privacy Policy', body: 'We store bookmarks, upvotes, and theme preferences locally in your browser (localStorage). Newsletter signups should be wired to a consent-compliant ESP before launch.' },
+      disclosure: { title: 'Affiliate Disclosure', body: 'Some outbound links are affiliate links (marked with rel="nofollow sponsored"). Commissions never alter our scorecard ratings.' },
+      terms: { title: 'Terms of Use', body: 'Tool pricing and features change frequently; verify vendor terms before purchasing annual plans.' }
+    };
+
+    const CATEGORIES = ['All', 'Coding', 'Research', 'Video', 'Free Tools'];
+    let activeCategory = 'All', showSavedOnly = false;
     let savedIds = JSON.parse(localStorage.getItem('sp_saved') || '[]');
     let votedIds = JSON.parse(localStorage.getItem('sp_voted') || '[]');
 
@@ -212,191 +204,103 @@
       localStorage.setItem('sp_voted', JSON.stringify(votedIds));
       document.getElementById('savedCount').textContent = savedIds.length;
     };
-
-    const avgScore = (t) => ((t.scores.freeTier + t.scores.value + t.scores.speed) / 3).toFixed(1);
+    const avg = (t) => ((t.scores.freeTier + t.scores.value + t.scores.speed) / 3).toFixed(1);
 
     const renderPills = () => {
       const el = document.getElementById('categoryPills');
-      el.innerHTML = CATEGORIES.map(cat => {
-        const active = !showSavedOnly && activeCategory === cat;
-        return `<button data-cat="${cat}" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ${
-          active ? 'bg-blue-600 text-white border-blue-600' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-blue-500'
-        }">${cat}</button>`;
-      }).join('');
-      el.querySelectorAll('.cat-btn').forEach(btn => btn.addEventListener('click', () => {
-        showSavedOnly = false;
-        activeCategory = btn.dataset.cat;
-        renderAll();
-      }));
+      el.innerHTML = CATEGORIES.map(c => `<button data-cat="${c}" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border ${!showSavedOnly && activeCategory===c ? 'bg-blue-600 text-white border-blue-600' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'}">${c}</button>`).join('');
+      el.querySelectorAll('.cat-btn').forEach(b => b.addEventListener('click', () => { showSavedOnly = false; activeCategory = b.dataset.cat; renderAll(); }));
     };
 
     const renderToolOfDay = () => {
-      const t = TOOLS[1];
+      const t = TOOLS[0];
       document.getElementById('toolOfDayCard').innerHTML = `
-        <div class="space-y-3">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-500">Tool of the Day</span>
-            <span class="text-xs text-slate-500">Verdict: <strong class="text-slate-800 dark:text-slate-200">${t.verdict}</strong></span>
-          </div>
-          <div class="flex items-baseline justify-between gap-4">
-            <h2 class="text-2xl font-extrabold">${t.name}</h2>
-            <span class="text-sm font-semibold text-blue-600 dark:text-blue-400">${t.pricing}</span>
-          </div>
+        <div class="space-y-2">
+          <div class="flex items-center justify-between"><span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-500">Tool of the Day</span><span class="text-xs text-slate-500">Verdict: <strong>${t.verdict}</strong></span></div>
+          <div class="flex items-baseline justify-between"><h2 class="text-2xl font-extrabold">${t.name}</h2><span class="text-sm font-semibold text-blue-600 dark:text-blue-400">${t.pricing}</span></div>
           <p class="text-sm text-slate-600 dark:text-slate-400">${t.tagline}</p>
         </div>
         <div class="grid grid-cols-3 gap-3">
-          <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3">
-            <div class="text-[11px] text-slate-500">Free Tier</div>
-            <div class="text-lg font-bold">${t.scores.freeTier}/10</div>
-          </div>
-          <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3">
-            <div class="text-[11px] text-slate-500">Value (USD)</div>
-            <div class="text-lg font-bold">${t.scores.value}/10</div>
-          </div>
-          <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3">
-            <div class="text-[11px] text-slate-500">Speed</div>
-            <div class="text-lg font-bold">${t.scores.speed}/10</div>
-          </div>
-        </div>
-      `;
+          <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-[11px] text-slate-500">Free Tier</div><div class="text-lg font-bold">${t.scores.freeTier}/10</div></div>
+          <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-[11px] text-slate-500">Value</div><div class="text-lg font-bold">${t.scores.value}/10</div></div>
+          <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-[11px] text-slate-500">Speed</div><div class="text-lg font-bold">${t.scores.speed}/10</div></div>
+        </div>`;
     };
 
-    const renderStackBuilder = () => {
+    const renderStack = () => {
       const role = document.getElementById('roleSelect').value;
       const budget = document.getElementById('budgetSelect').value;
-      const picks = TOOLS.filter(t => (budget === 'Free' ? t.tier === 'Free' || t.roles.includes(role) : true)).slice(0, 3);
-      document.getElementById('stackResult').innerHTML = picks.map(p => `
-        <div class="flex items-center justify-between rounded-xl bg-slate-100 dark:bg-slate-950 px-3 py-2 text-xs">
-          <div><span class="font-bold">${p.name}</span> <span class="text-slate-500">&bull; ${p.category}</span></div>
-          <span class="font-semibold text-blue-600 dark:text-blue-400">${p.pricing}</span>
-        </div>
-      `).join('');
+      const picks = TOOLS.filter(t => budget === 'Free' ? (t.tier === 'Free' || t.roles.includes(role)) : true).slice(0, 3);
+      document.getElementById('stackResult').innerHTML = picks.map(p => `<div class="flex justify-between rounded-xl bg-slate-100 dark:bg-slate-950 px-3 py-2 text-xs"><span><strong>${p.name}</strong> &bull; ${p.category}</span><span class="font-semibold text-blue-600 dark:text-blue-400">${p.pricing}</span></div>`).join('');
     };
 
     const renderDirectory = () => {
       const q = document.getElementById('searchInput').value.trim().toLowerCase();
-      const filtered = TOOLS.filter(t => {
-        if (showSavedOnly && !savedIds.includes(t.id)) return false;
-        if (!showSavedOnly && activeCategory !== 'All' && t.category !== activeCategory) return false;
-        if (!q) return true;
-        return [t.name, t.category, t.tagline, t.verdict].some(v => v.toLowerCase().includes(q));
-      });
-
+      const list = TOOLS.filter(t => (showSavedOnly ? savedIds.includes(t.id) : (activeCategory === 'All' || t.category === activeCategory)) && (!q || [t.name, t.category, t.tagline, t.verdict].some(v => v.toLowerCase().includes(q))));
       document.getElementById('directoryTitle').textContent = showSavedOnly ? 'Saved Bookmarks' : 'Tested Directory';
-      document.getElementById('resultMeta').textContent = `${filtered.length} tools shown`;
-
-      document.getElementById('toolsGrid').innerHTML = filtered.map(t => {
-        const isSaved = savedIds.includes(t.id);
-        const isVoted = votedIds.includes(t.id);
-        return `
-          <article class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between gap-4 hover:border-blue-500/60 transition">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between text-xs">
-                <span class="font-semibold text-blue-600 dark:text-blue-400">${t.category}</span>
-                <span class="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 font-medium">${avgScore(t)}/10 &bull; ${t.pricing}</span>
-              </div>
-              <h3 class="text-lg font-bold cursor-pointer hover:underline" data-open="${t.id}">${t.name}</h3>
-              <p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-2">${t.tagline}</p>
+      document.getElementById('resultMeta').textContent = `${list.length} tools`;
+      document.getElementById('toolsGrid').innerHTML = list.map(t => `
+        <article class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs"><span class="font-semibold text-blue-600 dark:text-blue-400">${t.category}</span><span>${avg(t)}/10 &bull; ${t.pricing}</span></div>
+            <h3 class="text-lg font-bold cursor-pointer hover:underline" data-open="${t.id}">${t.name}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 line-clamp-2">${t.tagline}</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800 text-xs">
+            <div class="flex gap-2">
+              <button data-vote="${t.id}" class="px-2.5 py-1 rounded-lg border ${votedIds.includes(t.id) ? 'border-blue-600 text-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-800'}">▲ ${t.votes + (votedIds.includes(t.id) ? 1 : 0)}</button>
+              <button data-save="${t.id}" class="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-800">${savedIds.includes(t.id) ? 'Saved' : 'Save'}</button>
             </div>
-            <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800 text-xs">
-              <div class="flex gap-2">
-                <button data-vote="${t.id}" class="px-2.5 py-1 rounded-lg border ${isVoted ? 'border-blue-600 text-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-800'}">
-                  ▲ ${t.votes + (isVoted ? 1 : 0)}
-                </button>
-                <button data-save="${t.id}" class="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-800">
-                  ${isSaved ? 'Saved' : 'Save'}
-                </button>
-              </div>
-              <button data-open="${t.id}" class="font-semibold text-blue-600 dark:text-blue-400">Scorecard →</button>
-            </div>
-          </article>
-        `;
-      }).join('') || `<p class="text-sm text-slate-500 col-span-full">No matching tools found.</p>`;
+            <button data-open="${t.id}" class="font-semibold text-blue-600 dark:text-blue-400">Scorecard →</button>
+          </div>
+        </article>`).join('') || `<p class="text-sm text-slate-500 col-span-full">No matching tools.</p>`;
 
-      document.querySelectorAll('[data-vote]').forEach(b => b.addEventListener('click', () => {
-        const id = b.dataset.vote;
-        votedIds = votedIds.includes(id) ? votedIds.filter(x => x !== id) : [...votedIds, id];
-        saveState(); renderDirectory();
-      }));
-      document.querySelectorAll('[data-save]').forEach(b => b.addEventListener('click', () => {
-        const id = b.dataset.save;
-        savedIds = savedIds.includes(id) ? savedIds.filter(x => x !== id) : [...savedIds, id];
-        saveState(); renderDirectory();
-      }));
-      document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openModal(b.dataset.open)));
+      document.querySelectorAll('[data-vote]').forEach(b => b.addEventListener('click', () => { const id = b.dataset.vote; votedIds = votedIds.includes(id) ? votedIds.filter(x => x !== id) : [...votedIds, id]; saveState(); renderDirectory(); }));
+      document.querySelectorAll('[data-save]').forEach(b => b.addEventListener('click', () => { const id = b.dataset.save; savedIds = savedIds.includes(id) ? savedIds.filter(x => x !== id) : [...savedIds, id]; saveState(); renderDirectory(); }));
+      document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openToolModal(b.dataset.open)));
     };
 
     const renderVS = () => {
-      const leftSel = document.getElementById('vsLeft');
-      const rightSel = document.getElementById('vsRight');
-      if (!leftSel.options.length) {
-        const opts = TOOLS.map(t => `<option value="${t.id}">${t.name}</option>`).join('');
-        leftSel.innerHTML = opts; rightSel.innerHTML = opts;
-        leftSel.value = 'cursor'; rightSel.value = 'perplexity';
-      }
-      const a = TOOLS.find(t => t.id === leftSel.value) || TOOLS[0];
-      const b = TOOLS.find(t => t.id === rightSel.value) || TOOLS[1];
-      document.getElementById('vsTable').innerHTML = `
-        <table class="w-full text-sm text-left border-collapse">
-          <thead><tr class="border-b border-slate-200 dark:border-slate-800 text-xs text-slate-500">
-            <th class="py-2 pr-4">Metric</th><th class="py-2 px-4">${a.name}</th><th class="py-2 px-4">${b.name}</th>
-          </tr></thead>
-          <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
-            <tr><td class="py-2.5 pr-4 font-medium">Pricing</td><td class="py-2.5 px-4">${a.pricing}</td><td class="py-2.5 px-4">${b.pricing}</td></tr>
-            <tr><td class="py-2.5 pr-4 font-medium">Verdict</td><td class="py-2.5 px-4">${a.verdict}</td><td class="py-2.5 px-4">${b.verdict}</td></tr>
-            <tr><td class="py-2.5 pr-4 font-medium">Value Score</td><td class="py-2.5 px-4">${a.scores.value}/10</td><td class="py-2.5 px-4">${b.scores.value}/10</td></tr>
-            <tr><td class="py-2.5 pr-4 font-medium">Top Pro</td><td class="py-2.5 px-4">${a.pros[0]}</td><td class="py-2.5 px-4">${b.pros[0]}</td></tr>
-          </tbody>
-        </table>
-      `;
+      const l = document.getElementById('vsLeft'), r = document.getElementById('vsRight');
+      if (!l.options.length) { const opts = TOOLS.map(t => `<option value="${t.id}">${t.name}</option>`).join(''); l.innerHTML = opts; r.innerHTML = opts; l.value = 'cursor'; r.value = 'perplexity'; }
+      const a = TOOLS.find(t => t.id === l.value) || TOOLS[0], b = TOOLS.find(t => t.id === r.value) || TOOLS[1];
+      document.getElementById('vsTable').innerHTML = `<table class="w-full text-sm text-left"><thead><tr class="border-b border-slate-200 dark:border-slate-800 text-xs text-slate-500"><th class="py-2 pr-4">Metric</th><th class="py-2 px-4">${a.name}</th><th class="py-2 px-4">${b.name}</th></tr></thead><tbody class="divide-y divide-slate-100 dark:divide-slate-800"><tr><td class="py-2.5 pr-4">Pricing</td><td class="py-2.5 px-4">${a.pricing}</td><td class="py-2.5 px-4">${b.pricing}</td></tr><tr><td class="py-2.5 pr-4">Verdict</td><td class="py-2.5 px-4">${a.verdict}</td><td class="py-2.5 px-4">${b.verdict}</td></tr><tr><td class="py-2.5 pr-4">Value</td><td class="py-2.5 px-4">${a.scores.value}/10</td><td class="py-2.5 px-4">${b.scores.value}/10</td></tr></tbody></table>`;
     };
 
-    const openModal = (id) => {
-      const t = TOOLS.find(x => x.id === id);
-      if (!t) return;
-      document.getElementById('modalCat').textContent = `${t.category} • ${t.verdict}`;
-      document.getElementById('modalTitle').textContent = t.name;
-      document.getElementById('modalDesc').textContent = t.tagline;
-      document.getElementById('modalScores').innerHTML = `
-        <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-xs text-slate-500">Free Tier</div><div class="font-bold">${t.scores.freeTier}</div></div>
-        <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-xs text-slate-500">Value</div><div class="font-bold">${t.scores.value}</div></div>
-        <div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-xs text-slate-500">Speed</div><div class="font-bold">${t.scores.speed}</div></div>
-      `;
-      document.getElementById('modalCta').href = t.url;
-      const m = document.getElementById('modal');
-      m.classList.remove('hidden'); m.classList.add('flex');
+    const showModal = (cat, title, bodyHtml, footerHtml) => {
+      document.getElementById('modalCat').textContent = cat;
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalBody').innerHTML = bodyHtml;
+      document.getElementById('modalFooter').innerHTML = footerHtml;
+      const m = document.getElementById('modal'); m.classList.remove('hidden'); m.classList.add('flex');
     };
 
-    const renderAll = () => { renderPills(); renderToolOfDay(); renderStackBuilder(); renderDirectory(); renderVS(); };
+    const openToolModal = (id) => {
+      const t = TOOLS.find(x => x.id === id); if (!t) return;
+      const rel = t.affiliate ? 'noopener noreferrer nofollow sponsored' : 'noopener noreferrer';
+      showModal(`${t.category} • ${t.verdict}`, t.name,
+        `<p>${t.tagline}</p><div class="grid grid-cols-3 gap-2 text-center"><div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-xs text-slate-500">Free Tier</div><div class="font-bold">${t.scores.freeTier}</div></div><div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-xs text-slate-500">Value</div><div class="font-bold">${t.scores.value}</div></div><div class="rounded-xl bg-slate-100 dark:bg-slate-950 p-3"><div class="text-xs text-slate-500">Speed</div><div class="font-bold">${t.scores.speed}</div></div></div>`,
+        `<a href="${t.url}" target="_blank" rel="${rel}" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">Visit Tool →</a>`
+      );
+    };
 
-    document.getElementById('closeModal').addEventListener('click', () => {
-      const m = document.getElementById('modal'); m.classList.add('hidden'); m.classList.remove('flex');
-    });
+    const renderAll = () => { renderPills(); renderToolOfDay(); renderStack(); renderDirectory(); renderVS(); };
+
+    document.getElementById('closeModal').addEventListener('click', () => { const m = document.getElementById('modal'); m.classList.add('hidden'); m.classList.remove('flex'); });
+    document.querySelectorAll('[data-doc]').forEach(btn => btn.addEventListener('click', () => { const d = DOCS[btn.dataset.doc]; showModal('Legal & Policy', d.title, `<p>${d.body}</p>`, ''); }));
     document.getElementById('themeBtn').addEventListener('click', () => document.documentElement.classList.toggle('dark'));
     document.getElementById('savedTabBtn').addEventListener('click', () => { showSavedOnly = !showSavedOnly; renderAll(); });
     document.getElementById('searchInput').addEventListener('input', renderDirectory);
-    document.getElementById('roleSelect').addEventListener('change', renderStackBuilder);
-    document.getElementById('budgetSelect').addEventListener('change', renderStackBuilder);
+    document.getElementById('roleSelect').addEventListener('change', renderStack);
+    document.getElementById('budgetSelect').addEventListener('change', renderStack);
     document.getElementById('vsLeft').addEventListener('change', renderVS);
     document.getElementById('vsRight').addEventListener('change', renderVS);
-    document.getElementById('copyStackBtn').addEventListener('click', () => {
-      const text = [...document.querySelectorAll('#stackResult > div')].map(d => d.innerText.replace(/\n/g, ' - ')).join('\n');
-      navigator.clipboard?.writeText(text);
-      alert('Stack copied!');
-    });
-    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      alert('Subscribed! Next Thursday brief is queued.');
-      e.target.reset();
-    });
-    window.addEventListener('keydown', (e) => {
-      if ((e.key === '/' || (e.metaKey && e.key.toLowerCase() === 'k')) && document.activeElement.tagName !== 'INPUT') {
-        e.preventDefault(); document.getElementById('searchInput').focus();
-      }
-    });
+    document.getElementById('copyStackBtn').addEventListener('click', () => { const txt = [...document.querySelectorAll('#stackResult > div')].map(d => d.innerText.replace(/\n/g, ' - ')).join('\n'); navigator.clipboard?.writeText(txt); alert('Stack copied!'); });
+    document.getElementById('newsletterForm').addEventListener('submit', (e) => { e.preventDefault(); alert('Saved locally. Connect Beehiiv/ConvertKit endpoint for live signups.'); e.target.reset(); });
+    window.addEventListener('keydown', (e) => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); document.getElementById('searchInput').focus(); } });
 
-    saveState();
-    renderAll();
+    saveState(); renderAll();
   </script>
 </body>
 </html>
+
