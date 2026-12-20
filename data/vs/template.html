@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StackPulse Comparison</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen">
+  <header class="border-b border-slate-200 dark:border-slate-800 bg-white/85 dark:bg-slate-950/85 backdrop-blur sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="../index.html" class="font-bold text-sm text-blue-600 dark:text-blue-400 hover:underline">← Back to StackPulse</a>
+      <span id="catBadge" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400">VS Review</span>
+    </div>
+  </header>
+
+  <main id="content" class="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+    <p class="text-sm text-slate-500">Loading comparison...</p>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('slug') || 'cursor-vs-copilot';
+
+    fetch('../data/comparisons.json')
+      .then(r => r.json())
+      .then(list => {
+        const item = list.find(x => x.slug === slug) || list[0];
+        document.title = `${item.title} — StackPulse`;
+        document.getElementById('catBadge').textContent = `${item.category} • ${item.updated}`;
+
+        const relA = item.toolA.affiliate ? 'noopener noreferrer nofollow sponsored' : 'noopener noreferrer';
+        const relB = item.toolB.affiliate ? 'noopener noreferrer nofollow sponsored' : 'noopener noreferrer';
+
+        document.getElementById('content').innerHTML = `
+          <div class="space-y-3">
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">${item.title}</h1>
+            <p class="text-slate-600 dark:text-slate-400 text-base">${item.summary}</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-3">
+              <div class="flex justify-between items-center">
+                <h2 class="text-xl font-bold">${item.toolA.name}</h2>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-500">${item.toolA.score}</span>
+              </div>
+              <p class="text-sm font-semibold text-blue-600 dark:text-blue-400">${item.toolA.pricing}</p>
+              <p class="text-sm text-slate-600 dark:text-slate-400">Best for: ${item.toolA.bestFor}</p>
+              <a href="${item.toolA.url}" target="_blank" rel="${relA}" class="inline-block mt-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">Visit ${item.toolA.name} →</a>
+            </div>
+
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-3">
+              <div class="flex justify-between items-center">
+                <h2 class="text-xl font-bold">${item.toolB.name}</h2>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-500/15 text-blue-500">${item.toolB.score}</span>
+              </div>
+              <p class="text-sm font-semibold text-blue-600 dark:text-blue-400">${item.toolB.pricing}</p>
+              <p class="text-sm text-slate-600 dark:text-slate-400">Best for: ${item.toolB.bestFor}</p>
+              <a href="${item.toolB.url}" target="_blank" rel="${relB}" class="inline-block mt-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold">Visit ${item.toolB.name} →</a>
+            </div>
+          </div>
+
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-3">
+            <h3 class="text-lg font-bold">Who Should Pick Which?</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">${item.winnerFor}</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300"><strong>Pricing math:</strong> ${item.pricingDelta}</p>
+          </section>
+
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-3">
+            <h3 class="text-lg font-bold">Hidden Limits to Watch</h3>
+            <ul class="list-disc pl-5 text-sm text-slate-600 dark:text-slate-300 space-y-1">
+              ${item.hiddenLimits.map(l => `<li>${l}</li>`).join('')}
+            </ul>
+          </section>
+
+          <section class="rounded-2xl bg-blue-600/10 border border-blue-500/20 p-6 space-y-1">
+            <span class="text-xs uppercase font-bold text-blue-600 dark:text-blue-400">Final Verdict</span>
+            <p class="text-base font-semibold">${item.verdict}</p>
+          </section>
+
+          <div class="pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500">
+            Disclosure: Some links may earn an affiliate commission at no extra cost to you.
+          </div>
+        `;
+      })
+      .catch(() => {
+        document.getElementById('content').innerHTML = '<p class="text-sm text-red-500">Could not load comparison data.</p>';
+      });
+  </script>
+</body>
+</html>
