@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "cursor-vs-copilot",
+    "title": "Cursor vs GitHub Copilot (2026)",
+    "category": "Coding",
+    "updated": "December 2026",
+    "summary": "Multi-file repo context and diff UX compared for solo builders and lean teams.",
+    "toolA": {
+      "name": "Cursor Editor",
+      "pricing": "$20/mo (Pro)",
+      "bestFor": "Heavy refactoring & multi-file edits",
+      "score": "9.3/10",
+      "url": "https://cursor.com",
+      "affiliate": true
+    },
+    "toolB": {
+      "name": "GitHub Copilot",
+      "pricing": "$10/mo (Individual)",
+      "bestFor": "Lightweight autocomplete inside existing IDEs",
+      "score": "8.6/10",
+      "url": "https://github.com/features/copilot",
+      "affiliate": false
+    },
+    "winnerFor": "Choose Cursor if you ship full features daily with AI. Choose Copilot if you want a lower monthly bill and stay strictly inside VS Code or JetBrains.",
+    "pricingDelta": "Cursor costs $10/mo more on individual paid tiers, which pays off only if you rely on multi-file agent edits weekly.",
+    "hiddenLimits": [
+      "Fast-request quotas can run out mid-month on large repositories.",
+      "Team privacy/zero-data-retention controls usually require higher business tiers."
+    ],
+    "verdict": "Cursor wins for power builders; Copilot wins for budget-conscious autocomplete."
+  },
+  {
+    "slug": "perplexity-vs-chatgpt",
+    "title": "Perplexity vs ChatGPT for Research",
+    "category": "Research",
+    "updated": "December 2026",
+    "summary": "Citation accuracy, speed, and workflow fit for market briefs and daily fact-checking.",
+    "toolA": {
+      "name": "Perplexity",
+      "pricing": "Free / $20/mo",
+      "bestFor": "Fast cited web lookups & news briefs",
+      "score": "9.1/10",
+      "url": "https://www.perplexity.ai",
+      "affiliate": false
+    },
+    "toolB": {
+      "name": "ChatGPT",
+      "pricing": "Free / $20/mo",
+      "bestFor": "Long-form drafting, brainstorming & custom workflows",
+      "score": "9.2/10",
+      "url": "https://chatgpt.com",
+      "affiliate": false
+    },
+    "winnerFor": "Use Perplexity when source links matter first. Use ChatGPT when you need iterative writing, structured analysis, or coding help.",
+    "pricingDelta": "Both core individual paid plans sit around $20/mo, so pick based on daily workflow rather than price.",
+    "hiddenLimits": [
+      "Always verify primary sources for pricing, legal, or financial figures.",
+      "Free tiers cap deep-research/pro queries per day."
+    ],
+    "verdict": "Best used together: Perplexity to gather sources, ChatGPT to synthesize and write."
+  },
+  {
+    "slug": "descript-vs-runway",
+    "title": "Descript vs Runway for Creators",
+    "category": "Video",
+    "updated": "December 2026",
+    "summary": "Text-based editing versus generative B-roll and motion control for short-form video.",
+    "toolA": {
+      "name": "Descript",
+      "pricing": "Free / $16/mo",
+      "bestFor": "Talking-head videos, podcasts & captions",
+      "score": "8.4/10",
+      "url": "https://www.descript.com",
+      "affiliate": true
+    },
+    "toolB": {
+      "name": "Runway",
+      "pricing": "$15/mo",
+      "bestFor": "AI B-roll, motion clips & visual effects",
+      "score": "8.2/10",
+      "url": "https://runwayml.com",
+      "affiliate": true
+    },
+    "winnerFor": "Pick Descript for speech-heavy YouTube/Reels editing. Pick Runway when you need generated visuals without filming.",
+    "pricingDelta": "Monthly entry prices are close, though heavy video generation consumes Runway credits quickly.",
+    "hiddenLimits": [
+      "Export limits and watermark rules apply on free tiers.",
+      "4K rendering and extra AI credits push real monthly spend higher."
+    ],
+    "verdict": "Different stages of the pipeline—Descript cuts the story, Runway adds visual punch."
+  }
+]
