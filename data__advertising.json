@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "note": "One shared editor configuration for 45 category placements and 5 homepage sponsor placements. Use HTTPS image URLs or /assets/... paths. Device image selection is preview-only until the image is added to site assets.",
+  "categories": {
+    "agents-automation": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "ai-assistants-chatbots": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "ai-search-research": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "audio-voice-music": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "business-sales": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "coding-development": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "data-analytics-bi": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "education-learning": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "image-design": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "marketing-seo-social": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "productivity-office": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "specialized-ai": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "video-generation-editing": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "website-app-builders": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    },
+    "writing-content": {
+      "3": {
+        "image": "/assets/sponsor-showroom.webp",
+        "link": "/",
+        "eyebrow": "SMALL STEPS. BRIGHT IDEAS.",
+        "headline": "Your next great idea starts here.",
+        "body": "Discover a simpler path from intention to action.",
+        "cta": "Explore the directory",
+        "theme": "peach"
+      },
+      "2": {
+        "image": "/assets/sponsor-glass-tech.webp",
+        "link": "/",
+        "eyebrow": "GOOD WORK, LESS FRICTION",
+        "headline": "Find your flow. Keep your focus.",
+        "body": "Choose tools that make room for thoughtful work.",
+        "cta": "Find your next tool",
+        "theme": "lavender"
+      },
+      "1": {
+        "image": "/assets/sponsor-studio.webp",
+        "link": "/",
+        "eyebrow": "A CALMER WAY TO CREATE",
+        "headline": "Make space for your best ideas.",
+        "body": "A little clarity can make every next step feel easier.",
+        "cta": "Explore Baxri",
+        "theme": "sage"
+      }
+    }
+  },
+  "homepage": {
+    "hero": {
+      "image": "/assets/sponsor-nightlife.webp",
+      "link": "#workflow-finder",
+      "eyebrow": "THE BAXRI ADVANTAGE",
+      "headline": "Make your next AI move count.",
+      "body": "Discover useful tools, build a workflow and make clearer decisions—all in one place.",
+      "cta": "Explore Baxri",
+      "theme": "cinema"
+    },
+    "workflow": {
+      "image": "/assets/sponsor-showroom.webp",
+      "link": "#workflow-finder",
+      "eyebrow": "A SMARTER WAY TO WORK",
+      "headline": "One task. A better way through it.",
+      "body": "Turn a goal into clear steps, with tools that fit your budget and working style.",
+      "cta": "Build a workflow",
+      "theme": "editorial"
+    },
+    "directory": {
+      "image": "/assets/sponsor-glass-tech.webp",
+      "link": "#directory",
+      "eyebrow": "DISCOVER · COMPARE · BUILD",
+      "headline": "Your AI toolkit starts here.",
+      "body": "Explore the directory and find your next useful tool.",
+      "cta": "Browse tools",
+      "theme": "ticker"
+    },
+    "closing": {
+      "image": "/assets/sponsor-studio.webp",
+      "link": "#directory",
+      "eyebrow": "MAKE ROOM FOR BETTER WORK",
+      "headline": "Less searching. More creating.",
+      "body": "Find practical tools and workflows for the work you want to get done.",
+      "cta": "Get started",
+      "theme": "offer"
+    },
+    "category": {
+      "image": "/assets/sponsor-category.webp",
+      "link": "/",
+      "eyebrow": "POWERED BY BAXRI",
+      "headline": "Find the right tool for this job.",
+      "body": "Explore practical AI options and compare what matters before you choose.",
+      "cta": "Explore the directory",
+      "theme": "category"
+    }
+  }
+}

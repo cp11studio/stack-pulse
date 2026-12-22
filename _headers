@@ -8,8 +8,6 @@
 
 /benchmarks/*
   X-Robots-Tag: noindex, follow
-/category/*
-  X-Robots-Tag: noindex, follow
 /legal/*
   X-Robots-Tag: noindex, nofollow
 /privacy/*

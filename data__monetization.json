@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "affiliateLinks": {},
+  "featuredTools": [
+    "ChatGPT",
+    "Claude",
+    "Midjourney",
+    "Runway"
+  ],
+  "sponsorPackages": [
+    {
+      "id": "category-feature",
+      "name": "Category Feature",
+      "placement": "One category advertising slide",
+      "duration": "7 or 30 days",
+      "includes": [
+        "Clearly labelled sponsored creative",
+        "One image, headline, supporting copy and destination URL",
+        "Category-specific placement"
+      ],
+      "price": "Request a quote"
+    },
+    {
+      "id": "homepage-feature",
+      "name": "Homepage Feature",
+      "placement": "One selected homepage sponsor position",
+      "duration": "7 or 30 days",
+      "includes": [
+        "Clearly labelled sponsored creative",
+        "Brand image, headline, supporting copy and destination URL",
+        "Placement selected from available homepage positions"
+      ],
+      "price": "Request a quote"
+    },
+    {
+      "id": "featured-tool",
+      "name": "Featured Tool",
+      "placement": "Featured Tools section",
+      "duration": "7 or 30 days",
+      "includes": [
+        "Clearly labelled featured placement",
+        "Official product link or approved affiliate destination",
+        "No guaranteed ranking, traffic or conversion"
+      ],
+      "price": "Request a quote"
+    },
+    {
+      "id": "bundle",
+      "name": "Campaign Bundle",
+      "placement": "Homepage + category + featured placement",
+      "duration": "Custom campaign period",
+      "includes": [
+        "Combination of available placements",
+        "Creative and destination setup",
+        "Performance report only where reliable aggregate data is available"
+      ],
+      "price": "Request a quote"
+    }
+  ],
+  "adsense": {
+    "enabled": false,
+    "publisherId": "",
+    "client": "",
+    "adSlots": {},
+    "status": "Not connected. Add the verified AdSense publisher ID and approved ad-slot IDs only after Google approval.",
+    "notes": "No AdSense script is loaded until a verified publisher ID and explicit enablement are supplied. Do not publish placeholder IDs."
+  },
+  "disclosure": "Some links may be affiliate links. Baxri may earn a commission if you purchase through an eligible link, at no additional cost to you. Sponsored and featured placements are labelled. Commercial relationships do not determine editorial ratings or comparison conclusions."
+}

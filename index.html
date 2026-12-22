@@ -1,14 +1,16 @@
+<!doctype html>
 <!DOCTYPE html>
-<html lang="en" class="dark">
+
+<html class="dark" lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Baxri — AI Workflow Intelligence &amp; Tool Discovery</title>
-  <meta name="description" content="Find the right AI tools, build practical workflows, and understand costs before you commit." />
-  <meta property="og:title" content="Baxri — AI Workflow Intelligence" />
-  <meta property="og:description" content="Discover smarter AI workflows, compare tools, and make better decisions." />
-  <meta property="og:type" content="website" />
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Baxri — AI Workflow Intelligence &amp; Tool Discovery</title>
+<meta content="Find the right AI tools, build practical workflows, and understand costs before you commit." name="description"/>
+<meta content="Baxri — AI Workflow Intelligence" property="og:title"/>
+<meta content="Discover smarter AI workflows, compare tools, and make better decisions." property="og:description"/>
+<meta content="website" property="og:type"/>
+<script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
@@ -16,8 +18,8 @@
       "description": "Independent AI tool research, comparisons, and workflow stacks."
     }
   </script>
-  <link rel="stylesheet" href="/assets/baxri.css">
-  <style>
+<link href="/assets/baxri.css" rel="stylesheet"/>
+<style>
 /* Utility classes are supplied by the pinned build-time design layer / current Tailwind CDN compatibility runtime. */
 html { color-scheme: light; }
 html.dark { color-scheme: dark; }
@@ -317,253 +319,230 @@ html:not(.dark) #modal>div { background:#fff!important;color:#172235!important;b
 html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) #modal .text-slate-400 { color:#52657d!important; }
 
   </style>
-  
+<link href="https://baxri.com/" rel="canonical"/><script defer src="/assets/baxri-analytics.js"></script>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors min-h-screen flex flex-col">
-
-  <!-- Header -->
-  <header class="sticky top-0 z-40 backdrop-blur bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <a href="/" aria-label="Baxri home" class="flex items-center gap-2 font-bold tracking-tight text-lg shrink-0">
-        <img class="baxri-header-logo" src="/assets/baxri-logo.webp" alt="Baxri" />
-      </a>
-      <nav class="baxri-nav" aria-label="Main navigation"><a href="#workflow-studio">Workflows</a><a href="#directory">AI tools</a><a href="#true-cost">Cost</a><a href="#research">Research</a></nav>
-      <div class="header-search flex-1 max-w-md">
-        <input id="searchInput" type="search" aria-label="Search AI tools and comparisons" placeholder="Search AI tools and workflows (press /)"
-          class="w-full rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
-      </div>
-      <div class="flex items-center gap-2 shrink-0">
-        <button id="savedTabBtn" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900">
+<!-- Header -->
+<header class="sticky top-0 z-40 backdrop-blur bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+<a aria-label="Baxri home" class="flex items-center gap-2 font-bold tracking-tight text-lg shrink-0" href="/">
+<img alt="Baxri" class="baxri-header-logo" src="/assets/baxri-logo.webp"/>
+</a>
+<nav aria-label="Main navigation" class="baxri-nav"><a href="#workflow-studio">Workflows</a><a href="#directory">AI tools</a><a href="#true-cost">Cost</a><a href="#research">Research</a></nav>
+<div class="header-search flex-1 max-w-md">
+<input aria-label="Search AI tools and comparisons" class="w-full rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="searchInput" placeholder="Search AI tools and workflows (press /)" type="search"/>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900" id="savedTabBtn">
           Saved (<span id="savedCount">0</span>)
         </button>
-        <button id="themeBtn" aria-label="Toggle colour theme" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900">
+<button aria-label="Toggle colour theme" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900" id="themeBtn">
           Light mode
         </button>
-      </div>
-    </div>
-  </header>
-
-  <a class="sp-skip-link" href="#main-content">Skip to main content</a>
-  <main id="main-content" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 space-y-10">
-    <!-- Hero -->
-    <section class="sp-hero">
-      <div class="sp-hero-copy">
-        <div class="sp-eyebrow"><span class="sp-live-dot"></span> AI WORKFLOW INTELLIGENCE</div>
-        <h1>Turn any task into<br><span>a smarter workflow.</span></h1>
-        <p>Find the right tools, build a practical step-by-step workflow, and understand the cost before you commit.</p>
-        <div class="sp-hero-actions"><a href="#workflow-studio" class="sp-primary">Build your AI stack <span aria-hidden="true">↗</span></a><a href="#directory" class="sp-secondary">Explore AI tools</a></div>
-        <div class="sp-trust-line"><span>01 / CLEAR WORKFLOWS</span><span>02 / TOOL INTELLIGENCE</span><span>03 / COST CLARITY</span></div>
-      </div>
-      <div class="sp-hero-art" aria-label="Illustration of AI usage and cost signals">
-        <div class="sp-orbit sp-orbit-one"></div><div class="sp-orbit sp-orbit-two"></div>
-        <div class="sp-signal-card"><span class="sp-signal-label">YOUR NEXT WORKFLOW</span><strong>Make work<br>flow better.</strong><div class="sp-signal-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Discover • Build • Improve</small></div>
-        <span class="sp-float-tag sp-tag-top">SMARTER WORKFLOWS</span><span class="sp-float-tag sp-tag-bottom">NO SIGN-UP NEEDED</span>
-      </div>
-      <div id="categoryPills" class="sp-category-pills" aria-label="Filter by AI tool category"></div>
-    </section>
-
-    <!-- Workflow Finder: deterministic recommendations from the curated catalogue -->
-    <div id="sponsorHero" data-sponsor-slot="hero"></div>
-
-    <section id="workflow-finder" class="baxri-workflow-panel">
-      <div class="baxri-workflow-heading">
-        <div><div class="sp-kicker">BAXRI WORKFLOW INTELLIGENCE / 001</div><h2>Find a workflow for your next task</h2><p>Choose an outcome and budget. Baxri maps the work into practical steps and suggests tools from its catalogue.</p></div>
-        
-      </div>
-      <div class="baxri-finder-controls">
-        <label>What are you trying to do?
+</div>
+</div>
+</header>
+<a class="sp-skip-link" href="#main-content">Skip to main content</a>
+<main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 space-y-10" id="main-content">
+<!-- Hero -->
+<section class="sp-hero">
+<div class="sp-hero-copy">
+<div class="sp-eyebrow"><span class="sp-live-dot"></span> AI WORKFLOW INTELLIGENCE</div>
+<h1>Turn any task into<br/><span>a smarter workflow.</span></h1>
+<p>Find the right tools, build a practical step-by-step workflow, and understand the cost before you commit.</p>
+<div class="sp-hero-actions"><a class="sp-primary" href="#workflow-studio">Build your AI stack <span aria-hidden="true">↗</span></a><a class="sp-secondary" href="#directory">Explore AI tools</a></div>
+<div class="sp-trust-line"><span>01 / CLEAR WORKFLOWS</span><span>02 / TOOL INTELLIGENCE</span><span>03 / COST CLARITY</span></div>
+</div>
+<div aria-label="Illustration of AI usage and cost signals" class="sp-hero-art">
+<div class="sp-orbit sp-orbit-one"></div><div class="sp-orbit sp-orbit-two"></div>
+<div class="sp-signal-card"><span class="sp-signal-label">YOUR NEXT WORKFLOW</span><strong>Make work<br/>flow better.</strong><div class="sp-signal-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Discover • Build • Improve</small></div>
+<span class="sp-float-tag sp-tag-top">SMARTER WORKFLOWS</span><span class="sp-float-tag sp-tag-bottom">NO SIGN-UP NEEDED</span>
+</div>
+<div aria-label="Filter by AI tool category" class="sp-category-pills" id="categoryPills"></div>
+</section>
+<!-- Workflow Finder: deterministic recommendations from the curated catalogue -->
+<div data-sponsor-slot="hero" id="sponsorHero"></div>
+<section class="baxri-workflow-panel" id="workflow-finder">
+<div class="baxri-workflow-heading">
+<div><div class="sp-kicker">BAXRI WORKFLOW INTELLIGENCE / 001</div><h2>Find a workflow for your next task</h2><p>Choose an outcome and budget. Baxri maps the work into practical steps and suggests tools from its catalogue.</p></div>
+</div>
+<div class="baxri-finder-controls">
+<label>What are you trying to do?
           <select id="workflowGoal">
-            <option value="social-video">Create and publish a social video</option>
-            <option value="research-report">Research a topic and write a report</option>
-            <option value="launch-website">Build and launch a website</option>
-            <option value="marketing-campaign">Plan a marketing campaign</option>
-            <option value="productivity">Turn meetings and notes into action</option>
-            <option value="data-insights">Analyse data and present insights</option>
-            <option value="visual-brand">Create a visual brand package</option>
-            <option value="software-project">Build and ship a software feature</option>
-          </select>
-        </label>
-        <label>Monthly tool budget
+<option value="social-video">Create and publish a social video</option>
+<option value="research-report">Research a topic and write a report</option>
+<option value="launch-website">Build and launch a website</option>
+<option value="marketing-campaign">Plan a marketing campaign</option>
+<option value="productivity">Turn meetings and notes into action</option>
+<option value="data-insights">Analyse data and present insights</option>
+<option value="visual-brand">Create a visual brand package</option>
+<option value="software-project">Build and ship a software feature</option>
+</select>
+</label>
+<label>Monthly tool budget
           <select id="workflowBudget"><option value="free">Free / freemium first</option><option value="mixed">Free tools plus selective paid</option><option value="paid">Paid tools acceptable</option></select>
-        </label>
-        <label>Workflow detail
+</label>
+<label>Workflow detail
           <select id="workflowDepth"><option value="simple">Simple · beginner friendly</option><option value="detailed">Detailed · include quality checks</option></select>
-        </label>
-        <button id="findWorkflowBtn" type="button" class="sp-primary">Build my workflow ↗</button>
-      </div>
-      <div id="workflowResult" class="baxri-workflow-result" aria-live="polite">
-        <div class="baxri-empty-state"><span>✦</span><strong>Your workflow will appear here</strong><p>Pick a task above to get a sequence of steps, tool suggestions and practical hand-off notes.</p></div>
-      </div>
-      <div class="baxri-workflow-actions"><button id="copyWorkflowBtn" type="button" class="sp-secondary" disabled>Copy workflow</button><button id="saveWorkflowBtn" type="button" class="sp-secondary" disabled>Save in this browser</button><span id="workflowSaveStatus" role="status"></span></div>
-      <div id="savedWorkflows" class="baxri-saved-workflows" aria-live="polite"></div>
-    </section>
-
-    <section id="true-cost" class="sp-calculator">
-      <div class="sp-section-heading"><div><div class="sp-kicker">BAXRI TOOLS / 001</div><h2>AI Cost Calculator</h2><p>Estimate monthly AI tool costs using your own plan details.</p></div></div>
-      <div class="sp-calc-grid">
-        <div class="sp-calc-inputs">
-          <div class="sp-field-grid">
-            <label>Monthly plan fee <span>USD</span><input id="spPlanFee" type="number" min="0" step="0.01" value="20" inputmode="decimal"></label>
-            <label>Credits included / month<input id="spIncluded" type="number" min="0" step="1" value="2000" inputmode="numeric"></label>
-            <label>Credits per task<input id="spPerTask" type="number" min="0" step="1" value="25" inputmode="numeric"></label>
-            <label>Tasks per month<input id="spTasks" type="number" min="0" step="1" value="120" inputmode="numeric"></label>
-            <label>Overage price / 1,000 credits <span>USD</span><input id="spOverage" type="number" min="0" step="0.01" value="10" inputmode="decimal"></label>
-            <label>Monthly budget <span>USD</span><input id="spBudget" type="number" min="0" step="0.01" value="50" inputmode="decimal"></label>
-          </div>
-          <p class="sp-calc-note">Enter the numbers from the provider's current pricing page. If overage is not available, enter 0 and treat the included-credit limit as a hard cap.</p>
-          <button id="spResetCalc" type="button" class="sp-reset">Reset example values ↺</button>
-        </div>
-        <div class="sp-calc-results" aria-live="polite">
-          <div class="sp-result-top"><span>ESTIMATED MONTHLY COST</span><span class="sp-estimate-tag">YOUR INPUTS</span></div>
-          <div id="spMonthlyCost" class="sp-big-number">$30.00</div>
-          <div id="spBudgetStatus" class="sp-budget-status">Within your entered budget</div>
-          <div class="sp-result-divider"></div>
-          <div class="sp-metric-row"><span>Credits consumed</span><strong id="spCreditsUsed">3,000</strong></div>
-          <div class="sp-metric-row"><span>Credits beyond plan</span><strong id="spCreditsExtra">1,000</strong></div>
-          <div class="sp-metric-row"><span>Effective cost per task</span><strong id="spCostPerTask">$0.25</strong></div>
-          <div class="sp-metric-row"><span>Tasks covered by included credits</span><strong id="spCoveredTasks">80</strong></div>
-          <div class="sp-result-foot" id="spCalcFormula">Plan fee + estimated overage. Actual billing may differ.</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Workflow starter and featured tool -->
-    <section id="workflow-studio" class="grid grid-cols-1 lg:grid-cols-12 gap-5 scroll-mt-24">
-      <div id="toolOfDayCard" class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-5"></div>
-      <div class="lg:col-span-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-4">
-        <div class="space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">WORKFLOW STARTER</span>
-            <span class="text-xs text-slate-500">Interactive</span>
-          </div>
-          <h2 class="text-xl font-bold">Build a quick starter stack</h2>
-          <div class="grid grid-cols-2 gap-3">
-            <label class="sr-only" for="roleSelect">Choose your role</label><select id="roleSelect" class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm">
-              <option value="Creator">Video Creator</option>
-              <option value="Marketer">Growth Marketer</option>
-              <option value="Builder">Solo Builder</option>
-            </select>
-            <label class="sr-only" for="budgetSelect">Choose your budget</label><select id="budgetSelect" class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm">
-              <option value="Free">Free / Freemium</option>
-              <option value="Paid">Paid / Scaling</option>
-            </select>
-          </div>
-          <div id="stackResult" class="space-y-2 pt-1"></div>
-        </div>
-        <button id="copyStackBtn" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">
+</label>
+<button class="sp-primary" id="findWorkflowBtn" type="button">Build my workflow ↗</button>
+</div>
+<div aria-live="polite" class="baxri-workflow-result" id="workflowResult">
+<div class="baxri-empty-state"><span>✦</span><strong>Your workflow will appear here</strong><p>Pick a task above to get a sequence of steps, tool suggestions and practical hand-off notes.</p></div>
+</div>
+<div class="baxri-workflow-actions"><button class="sp-secondary" disabled="" id="copyWorkflowBtn" type="button">Copy workflow</button><button class="sp-secondary" disabled="" id="saveWorkflowBtn" type="button">Save in this browser</button><span id="workflowSaveStatus" role="status"></span></div>
+<div aria-live="polite" class="baxri-saved-workflows" id="savedWorkflows"></div>
+</section>
+<section class="sp-calculator" id="true-cost">
+<div class="sp-section-heading"><div><div class="sp-kicker">BAXRI TOOLS / 001</div><h2>AI Cost Calculator</h2><p>Estimate monthly AI tool costs using your own plan details.</p></div></div>
+<div class="sp-calc-grid">
+<div class="sp-calc-inputs">
+<div class="sp-field-grid">
+<label>Monthly plan fee <span>USD</span><input id="spPlanFee" inputmode="decimal" min="0" step="0.01" type="number" value="20"/></label>
+<label>Credits included / month<input id="spIncluded" inputmode="numeric" min="0" step="1" type="number" value="2000"/></label>
+<label>Credits per task<input id="spPerTask" inputmode="numeric" min="0" step="1" type="number" value="25"/></label>
+<label>Tasks per month<input id="spTasks" inputmode="numeric" min="0" step="1" type="number" value="120"/></label>
+<label>Overage price / 1,000 credits <span>USD</span><input id="spOverage" inputmode="decimal" min="0" step="0.01" type="number" value="10"/></label>
+<label>Monthly budget <span>USD</span><input id="spBudget" inputmode="decimal" min="0" step="0.01" type="number" value="50"/></label>
+</div>
+<p class="sp-calc-note">Enter the numbers from the provider's current pricing page. If overage is not available, enter 0 and treat the included-credit limit as a hard cap.</p>
+<button class="sp-reset" id="spResetCalc" type="button">Reset example values ↺</button>
+</div>
+<div aria-live="polite" class="sp-calc-results">
+<div class="sp-result-top"><span>ESTIMATED MONTHLY COST</span><span class="sp-estimate-tag">YOUR INPUTS</span></div>
+<div class="sp-big-number" id="spMonthlyCost">$30.00</div>
+<div class="sp-budget-status" id="spBudgetStatus">Within your entered budget</div>
+<div class="sp-result-divider"></div>
+<div class="sp-metric-row"><span>Credits consumed</span><strong id="spCreditsUsed">3,000</strong></div>
+<div class="sp-metric-row"><span>Credits beyond plan</span><strong id="spCreditsExtra">1,000</strong></div>
+<div class="sp-metric-row"><span>Effective cost per task</span><strong id="spCostPerTask">$0.25</strong></div>
+<div class="sp-metric-row"><span>Tasks covered by included credits</span><strong id="spCoveredTasks">80</strong></div>
+<div class="sp-result-foot" id="spCalcFormula">Plan fee + estimated overage. Actual billing may differ.</div>
+</div>
+</div>
+</section>
+<!-- Workflow starter and featured tool -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-5 scroll-mt-24" id="workflow-studio">
+<div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-5" id="toolOfDayCard"></div>
+<div class="lg:col-span-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">WORKFLOW STARTER</span>
+<span class="text-xs text-slate-500">Interactive</span>
+</div>
+<h2 class="text-xl font-bold">Build a quick starter stack</h2>
+<div class="grid grid-cols-2 gap-3">
+<label class="sr-only" for="roleSelect">Choose your role</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm" id="roleSelect">
+<option value="Creator">Video Creator</option>
+<option value="Marketer">Growth Marketer</option>
+<option value="Builder">Solo Builder</option>
+</select>
+<label class="sr-only" for="budgetSelect">Choose your budget</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-sm" id="budgetSelect">
+<option value="Free">Free / Freemium</option>
+<option value="Paid">Paid / Scaling</option>
+</select>
+</div>
+<div class="space-y-2 pt-1" id="stackResult"></div>
+</div>
+<button class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold" id="copyStackBtn">
           Copy My AI Stack
         </button>
-      </div>
-    </section>
-
-    <!-- Category discovery: ordered by initial global demand hypothesis -->
-    <section id="explore-categories" class="sp-category-section">
-      <div class="sp-category-heading"><div><div class="sp-kicker">EXPLORE BY NEED</div><h2>Explore AI by task</h2><p>Choose a category to discover tools for your work.</p></div><span class="sp-category-note">Explore by use case</span></div>
-      <div id="categoryGrid" class="sp-category-grid"></div>
-    </section>
-
-    <!-- Directory -->
-    <section id="directory" class="space-y-4">
-      <div class="baxri-directory-head">
-        <div><div class="sp-kicker">THE BAXRI TOOL INDEX</div><h2 id="directoryTitle" class="text-2xl font-bold">Explore AI tools</h2><p class="text-sm text-slate-500">Find a tool by name. Select any tool to see what it does and open its official website.</p></div>
-        <span id="resultMeta" class="baxri-count-pill"></span>
-      </div>
-      <div id="toolsGrid" class="baxri-tool-list" aria-live="polite"></div>
-      <div class="baxri-pagination"><button id="toolsPrev" type="button" class="sp-secondary" disabled>← Previous</button><span id="toolsPageLabel" aria-live="polite"></span><button id="toolsNext" type="button" class="sp-secondary">Next →</button></div>
-    </section>
-
-    <div id="sponsorWorkflow" data-sponsor-slot="workflow"></div>
-
-    <section id="discovery-hub" class="baxri-discovery-hub" aria-label="Discover useful AI tools and workflows">
-      <div class="baxri-discovery-head"><div><div class="sp-kicker">YOUR SHORTLIST</div><h2>Good tools to start with</h2><p>A quick starting point from the Baxri directory.</p></div><a href="#directory">See all tools ↗</a></div>
-      <div id="featuredTools" class="baxri-featured-tools"></div>
-      <div class="baxri-discovery-lower">
-        <div class="baxri-popular-workflows"><div class="baxri-mini-heading">Popular workflows</div><div id="popularWorkflows" class="baxri-workflow-chips"></div></div>
-        <div class="baxri-recent-panel"><div class="baxri-mini-heading">Recently viewed</div><div id="recentTools" class="baxri-recent-tools"><span class="baxri-empty-mini">Tools you open will appear here.</span></div></div>
-      </div>
-    </section>
-
-    <div id="sponsorClosing" data-sponsor-slot="closing"></div>
-
-    <!-- VS Comparison -->
-    <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <h2 class="text-xl font-bold">Compare AI tools</h2>
-          <p class="text-xs text-slate-500">Compare features, pricing context and practical fit.</p>
-        </div>
-        <div class="flex items-center gap-2">
-          <label class="sr-only" for="vsLeft">First tool to compare</label><select id="vsLeft" class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm"></select>
-          <span class="text-xs font-bold text-slate-400">VS</span>
-          <label class="sr-only" for="vsRight">Second tool to compare</label><select id="vsRight" class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm"></select>
-        </div>
-      </div>
-      <div id="vsTable" class="overflow-x-auto"></div>
-    </section>
-
-
-    <!-- Reproducible benchmark lab -->
-    <section id="research" class="rounded-2xl border border-blue-500/25 bg-blue-500/5 p-6 sm:p-8 space-y-3">
-      <div class="text-xs font-bold tracking-wider text-blue-600 dark:text-blue-400">BAXRI RESEARCH / 001</div>
-      <h2 class="text-2xl font-bold">AI Benchmark Lab</h2>
-      <p class="text-sm text-slate-600 dark:text-slate-400 max-w-3xl">Repeatable task protocols, transparent scoring rubrics and cost-per-usable-result calculations. Protocols are published separately from measured results—no invented scores.</p>
-      <a href="/benchmarks/" class="inline-flex rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-500">Explore benchmark protocols →</a>
-    </section>
-
-    <!-- Static comparison links: crawlable routes generated at build time -->
-    <section class="space-y-4">
-      <div><h2 class="text-xl font-bold">AI Tool Comparisons</h2><p class="text-xs text-slate-500">Detailed side-by-side breakdowns with pricing and limitations.</p></div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <a href="/vs/cursor-vs-copilot/" class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 hover:border-blue-500"><strong class="block text-sm">Cursor vs GitHub Copilot</strong><span class="text-xs text-slate-500">Coding assistants</span></a>
-        <a href="/vs/perplexity-vs-chatgpt/" class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 hover:border-blue-500"><strong class="block text-sm">Perplexity vs ChatGPT</strong><span class="text-xs text-slate-500">Research tools</span></a>
-        <a href="/vs/descript-vs-runway/" class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 hover:border-blue-500"><strong class="block text-sm">Descript vs Runway</strong><span class="text-xs text-slate-500">Creator tools</span></a>
-      </div>
-      <div class="flex flex-wrap gap-4 text-sm font-semibold">
-        <a href="/benchmarks/" class="text-blue-600 dark:text-blue-400 hover:underline">Benchmark Lab →</a>
-        <a href="/benchmarks/vendor-research/" class="text-blue-600 dark:text-blue-400 hover:underline">Official Vendor Research →</a>
-        <a href="/benchmarks/results/" class="text-blue-600 dark:text-blue-400 hover:underline">Verified Results →</a>
-      </div>
-    </section>
-
-    <div id="sponsorDirectory" data-sponsor-slot="directory"></div>
-
-
-  </main>
-
-  <!-- Footer with Compliance Links -->
-  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 px-4 sm:px-6 text-xs text-slate-500">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-      <span>&copy; <span id="yr"></span> Baxri. All rights reserved.</span>
-      <div class="flex gap-4">
-        <a href="/privacy/" class="hover:underline">Privacy Policy</a> <button data-doc="privacy" class="hover:underline" aria-label="Open privacy summary">Summary</button>
-        <a href="/affiliate-disclosure/" class="hover:underline">Affiliate Disclosure</a> <button data-doc="disclosure" class="hover:underline" aria-label="Open affiliate disclosure summary">Summary</button>
-        <a href="/terms/" class="hover:underline">Terms</a> <button data-doc="terms" class="hover:underline" aria-label="Open terms summary">Summary</button>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Modal -->
-  <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalBody" class="fixed inset-0 z-50 hidden bg-black/60 items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full p-6 space-y-4">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span id="modalCat" class="text-xs font-semibold text-blue-600 dark:text-blue-400"></span>
-          <h3 id="modalTitle" class="text-2xl font-bold"></h3>
-        </div>
-        <button id="closeModal" type="button" aria-label="Close dialog" class="text-slate-400 hover:text-slate-200 text-lg font-bold px-2">✕</button>
-      </div>
-      <div id="modalBody" class="text-sm text-slate-600 dark:text-slate-300 space-y-3"></div>
-      <div id="modalFooter" class="flex items-center justify-end gap-2 pt-2 border-t border-slate-200 dark:border-slate-800"></div>
-    </div>
-  </div>
-
-  <script is:inline>
+</div>
+</section>
+<!-- Category discovery: ordered by initial global demand hypothesis -->
+<section class="sp-category-section" id="explore-categories">
+<div class="sp-category-heading"><div><div class="sp-kicker">EXPLORE BY NEED</div><h2>Explore AI by task</h2><p>Choose a category to discover tools for your work.</p></div><span class="sp-category-note">Explore by use case</span></div>
+<div class="sp-category-grid" id="categoryGrid"></div>
+</section>
+<!-- Directory -->
+<section class="space-y-4" id="directory">
+<div class="baxri-directory-head">
+<div><div class="sp-kicker">THE BAXRI TOOL INDEX</div><h2 class="text-2xl font-bold" id="directoryTitle">Explore AI tools</h2><p class="text-sm text-slate-500">Find a tool by name. Select any tool to see what it does and open its official website.</p></div>
+<span class="baxri-count-pill" id="resultMeta"></span>
+</div>
+<div aria-live="polite" class="baxri-tool-list" id="toolsGrid"></div>
+<div class="baxri-pagination"><button class="sp-secondary" disabled="" id="toolsPrev" type="button">← Previous</button><span aria-live="polite" id="toolsPageLabel"></span><button class="sp-secondary" id="toolsNext" type="button">Next →</button></div>
+</section>
+<div data-sponsor-slot="workflow" id="sponsorWorkflow"></div>
+<section aria-label="Discover useful AI tools and workflows" class="baxri-discovery-hub" id="discovery-hub">
+<div class="baxri-discovery-head"><div><div class="sp-kicker">YOUR SHORTLIST</div><h2>Good tools to start with</h2><p>A quick starting point from the Baxri directory.</p></div><a href="#directory">See all tools ↗</a></div>
+<div class="baxri-featured-tools" id="featuredTools"></div>
+<div class="baxri-discovery-lower">
+<div class="baxri-popular-workflows"><div class="baxri-mini-heading">Popular workflows</div><div class="baxri-workflow-chips" id="popularWorkflows"></div></div>
+<div class="baxri-recent-panel"><div class="baxri-mini-heading">Recently viewed</div><div class="baxri-recent-tools" id="recentTools"><span class="baxri-empty-mini">Tools you open will appear here.</span></div></div>
+</div>
+</section>
+<div data-sponsor-slot="closing" id="sponsorClosing"></div>
+<!-- VS Comparison -->
+<section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<h2 class="text-xl font-bold">Compare AI tools</h2>
+<p class="text-xs text-slate-500">Compare features, pricing context and practical fit.</p>
+</div>
+<div class="flex items-center gap-2">
+<label class="sr-only" for="vsLeft">First tool to compare</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm" id="vsLeft"></select>
+<span class="text-xs font-bold text-slate-400">VS</span>
+<label class="sr-only" for="vsRight">Second tool to compare</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm" id="vsRight"></select>
+</div>
+</div>
+<div class="overflow-x-auto" id="vsTable"></div>
+</section>
+<!-- Reproducible benchmark lab -->
+<section class="rounded-2xl border border-blue-500/25 bg-blue-500/5 p-6 sm:p-8 space-y-3" id="research">
+<div class="text-xs font-bold tracking-wider text-blue-600 dark:text-blue-400">BAXRI RESEARCH / 001</div>
+<h2 class="text-2xl font-bold">AI Benchmark Lab</h2>
+<p class="text-sm text-slate-600 dark:text-slate-400 max-w-3xl">Repeatable task protocols, transparent scoring rubrics and cost-per-usable-result calculations. Protocols are published separately from measured results—no invented scores.</p>
+<a class="inline-flex rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-500" href="/benchmarks/">Explore benchmark protocols →</a>
+</section>
+<!-- Static comparison links: crawlable routes generated at build time -->
+<section class="space-y-4">
+<div><h2 class="text-xl font-bold">AI Tool Comparisons</h2><p class="text-xs text-slate-500">Detailed side-by-side breakdowns with pricing and limitations.</p></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<a class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 hover:border-blue-500" href="/vs/cursor-vs-copilot/"><strong class="block text-sm">Cursor vs GitHub Copilot</strong><span class="text-xs text-slate-500">Coding assistants</span></a>
+<a class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 hover:border-blue-500" href="/vs/perplexity-vs-chatgpt/"><strong class="block text-sm">Perplexity vs ChatGPT</strong><span class="text-xs text-slate-500">Research tools</span></a>
+<a class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 hover:border-blue-500" href="/vs/descript-vs-runway/"><strong class="block text-sm">Descript vs Runway</strong><span class="text-xs text-slate-500">Creator tools</span></a>
+</div>
+<div class="flex flex-wrap gap-4 text-sm font-semibold">
+<a class="text-blue-600 dark:text-blue-400 hover:underline" href="/benchmarks/">Benchmark Lab →</a>
+<a class="text-blue-600 dark:text-blue-400 hover:underline" href="/benchmarks/vendor-research/">Official Vendor Research →</a>
+<a class="text-blue-600 dark:text-blue-400 hover:underline" href="/benchmarks/results/">Verified Results →</a>
+</div>
+</section>
+<div data-sponsor-slot="directory" id="sponsorDirectory"></div>
+</main>
+<!-- Footer with Compliance Links -->
+<footer class="border-t border-slate-200 dark:border-slate-800 py-6 px-4 sm:px-6 text-xs text-slate-500">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+<span>© <span id="yr"></span> Baxri. All rights reserved.</span>
+<div class="flex gap-4">
+<a class="hover:underline" href="/privacy/">Privacy Policy</a> <button aria-label="Open privacy summary" class="hover:underline" data-doc="privacy">Summary</button>
+<a class="hover:underline" href="/advertise/">Advertise</a> <a class="hover:underline" href="/affiliate-disclosure/">Affiliate Disclosure</a> <button aria-label="Open affiliate disclosure summary" class="hover:underline" data-doc="disclosure">Summary</button>
+<a class="hover:underline" href="/terms/">Terms</a> <button aria-label="Open terms summary" class="hover:underline" data-doc="terms">Summary</button>
+</div>
+</div>
+</footer>
+<!-- Modal -->
+<div aria-describedby="modalBody" aria-labelledby="modalTitle" aria-modal="true" class="fixed inset-0 z-50 hidden bg-black/60 items-center justify-center p-4" id="modal" role="dialog">
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full p-6 space-y-4">
+<div class="flex items-start justify-between gap-4">
+<div>
+<span class="text-xs font-semibold text-blue-600 dark:text-blue-400" id="modalCat"></span>
+<h3 class="text-2xl font-bold" id="modalTitle"></h3>
+</div>
+<button aria-label="Close dialog" class="text-slate-400 hover:text-slate-200 text-lg font-bold px-2" id="closeModal" type="button">✕</button>
+</div>
+<div class="text-sm text-slate-600 dark:text-slate-300 space-y-3" id="modalBody"></div>
+<div class="flex items-center justify-end gap-2 pt-2 border-t border-slate-200 dark:border-slate-800" id="modalFooter"></div>
+</div>
+</div>
+<script is:inline="">
     document.getElementById('yr').textContent = new Date().getFullYear();
 
     let TOOLS = [];
 
     const DOCS = {
-      privacy: { title: 'Privacy information — pre-launch draft', body: 'Current prototype behavior: saved-tool bookmarks and local vote selections are stored in this browser using localStorage. They are not submitted to a Baxri server and local votes are not community-wide ratings. Newsletter signup, account registration and payment collection are not active. The project currently contains no configured analytics or advertising pixel integration. If you clear this site’s browser storage, these local preferences are removed. When you follow an external vendor link, that provider’s privacy terms apply. Before launch, the operator must add its legal identity, contact channel, hosting/logging details, retention practices, applicable jurisdiction, data-subject request process and a reviewed final policy. This draft is not legal advice.' },
+      privacy: { title: 'Privacy information — pre-launch draft', body: 'Current prototype behavior: saved-tool bookmarks and local vote selections are stored in this browser using localStorage. They are not submitted to a Baxri server and local votes are not community-wide ratings. Newsletter signup, account registration and payment collection are not active. Google Analytics 4 is configured to load only after you explicitly accept the optional analytics choice; declining prevents the analytics script from loading. Your choice is stored in this browser. This analytics choice is not a full advertising consent platform, and AdSense is not active. If you clear this site’s browser storage, local preferences and the analytics choice are removed. When you follow an external vendor link, that provider’s privacy terms apply. Before launch, the operator must add its legal identity, contact channel, hosting/logging details, retention practices, applicable jurisdiction, data-subject request process and a reviewed final policy. This draft is not legal advice.' },
       disclosure: { title: 'Affiliate disclosure — pre-launch draft', body: 'Some outbound links may be affiliate links. The homepage disclosure and sponsored/nofollow link attributes are present where configured, but each relationship and destination must be checked by the operator before launch. A commission, sponsorship or other commercial relationship must never determine benchmark scores, editorial conclusions or directory placement. Paid placements must be visibly labelled. Remove or correct any link whose commercial status is unknown. This draft must be reviewed against the actual affiliate agreements before publication.' },
       terms: { title: 'Terms of use — pre-launch draft', body: 'Baxri provides informational research, tool discovery and comparison material. Vendor features, model availability, prices, quotas, regional access and terms can change; confirm material details directly with the provider before purchase or use. Cost calculators are estimates based on values entered by the visitor and are not quotes or guarantees. Directory listings are not endorsements. No benchmark winner or performance claim should be inferred unless a report is explicitly marked verified and its method, sample size and limitations are disclosed. Before launch, the operator must add its legal identity, contact details, governing law, dispute process, limitation terms and any required consumer notices, then obtain appropriate legal review. This draft is not legal advice.' }
     };
@@ -757,10 +736,11 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
 
     const recentToolsKey = 'baxri_recent_tools_v1';
     const getRecentTools = () => { try { const v = JSON.parse(localStorage.getItem(recentToolsKey) || '[]'); return Array.isArray(v) ? v.filter(id => TOOLS.some(t => t.id === id)).slice(0,6) : []; } catch { return []; } };
-    const getToolIcon = (tool) => { const domain = getToolDomain(tool.url); return domain ? `https://${domain}/favicon.ico` : ''; };
+    const getToolIcon = (tool) => { const domain = getToolDomain(tool.url); return domain ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128` : ''; };
     const toolButtonMarkup = (tool, extra='') => { const icon = getToolIcon(tool); return `<button type="button" data-open="${escapeHTML(tool.id)}" class="${extra || 'baxri-featured-tool'}"><span class="baxri-tool-logo"><img src="${icon}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="baxri-tool-fallback" style="display:none">${escapeHTML(toolInitials(tool.name))}</span></span><span>${escapeHTML(tool.name)}</span></button>`; };
+    let FEATURED_TOOL_NAMES = ['ChatGPT','Claude','Midjourney','Runway'];
     const renderDiscoveryHub = () => {
-      const featured = TOOLS.filter(t => t.researched).slice(0,4);
+      const featured = (Array.isArray(FEATURED_TOOL_NAMES) && FEATURED_TOOL_NAMES.length ? FEATURED_TOOL_NAMES.map(n => TOOLS.find(t => t.name.toLowerCase() === String(n).toLowerCase())).filter(Boolean) : TOOLS.filter(t => t.researched).slice(0,4)).slice(0,4);
       document.getElementById('featuredTools').innerHTML = featured.map(t => toolButtonMarkup(t)).join('');
       const workflowTitles = [['social-video','Social video'],['research-report','Research report'],['launch-website','Launch a website'],['visual-brand','Brand kit']];
       document.getElementById('popularWorkflows').innerHTML = workflowTitles.map(([key,label]) => `<button type="button" data-popular-workflow="${key}">${label}<span aria-hidden="true">↗</span></button>`).join('');
@@ -780,7 +760,7 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
         const logo = slot.logo ? `<img class="baxri-sponsor-logo" src="${escapeHTML(slot.logo)}" alt="${escapeHTML(slot.brand)}">` : `<span class="baxri-sponsor-wordmark">${escapeHTML(slot.brand)}</span>`;
         const rawHref = String(slot.href || '#directory');
         const safeHref = /^(https:\/\/|\/|#)/i.test(rawHref) && !/^\/\//.test(rawHref) ? rawHref : '#directory';
-        const cta = `<a class="baxri-sponsor-cta" href="${escapeHTML(safeHref)}">${escapeHTML(slot.cta || 'Explore')} <span aria-hidden="true">↗</span></a>`;
+        const cta = `<a class="baxri-sponsor-cta" href="${escapeHTML(safeHref)}" rel="nofollow sponsored noopener noreferrer">${escapeHTML(slot.cta || 'Explore')} <span aria-hidden="true">↗</span></a>`;
         const brandMark = `<div class="baxri-sponsor-brand">${logo}<span>${escapeHTML(slot.brand)}</span></div>`;
         const copy = `<div class="baxri-sponsor-copy">${brandMark}<span class="baxri-sponsor-eyebrow">${escapeHTML(slot.eyebrow || 'FEATURED')}</span><h2>${escapeHTML(slot.headline)}</h2><p>${escapeHTML(slot.body)}</p>${cta}</div>`;
         const className = ({cinema:'baxri-sponsor-cinema',editorial:'baxri-sponsor-editorial',ticker:'baxri-sponsor-ticker',offer:'baxri-sponsor-offer',category:'baxri-sponsor-category'})[slot.style] || 'baxri-sponsor-editorial';
@@ -790,18 +770,19 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
     };
 
     let directoryPage = 0;
-    const TOOLS_PER_PAGE = 9; // three visible rows on desktop/tablet
+    const getToolsPerPage = () => window.innerWidth < 760 ? 6 : window.innerWidth < 980 ? 9 : 15;
+    let toolsPerPage = getToolsPerPage();
     const getToolDomain = (url) => { try { return new URL(url).hostname.replace(/^www\./,''); } catch { return ''; } };
     const toolInitials = (name) => name.split(/\s+/).slice(0,2).map(x => x[0] || '').join('').toUpperCase();
     const renderDirectory = () => {
       const q = document.getElementById('searchInput').value.toLowerCase().trim();
       const list = TOOLS.filter(t => (showSavedOnly ? savedIds.includes(t.id) : (activeCategory === 'All' || t.category === activeCategory)) && (!q || [t.name, t.category, t.tagline, t.verdict, t.free || '', t.pricing || ''].some(v => v.toLowerCase().includes(q))));
-      const pages = Math.max(1, Math.ceil(list.length / TOOLS_PER_PAGE));
+      const pages = Math.max(1, Math.ceil(list.length / toolsPerPage));
       directoryPage = Math.min(directoryPage, pages - 1);
-      const visible = list.slice(directoryPage * TOOLS_PER_PAGE, (directoryPage + 1) * TOOLS_PER_PAGE);
+      const visible = list.slice(directoryPage * toolsPerPage, (directoryPage + 1) * toolsPerPage);
       document.getElementById('directoryTitle').textContent = showSavedOnly ? 'Saved tools' : 'Explore AI tools';
       document.getElementById('resultMeta').textContent = `${list.length} tools`;
-      document.getElementById('toolsPageLabel').textContent = list.length ? `Showing ${directoryPage * TOOLS_PER_PAGE + 1}–${Math.min((directoryPage + 1) * TOOLS_PER_PAGE, list.length)} of ${list.length}` : 'No tools found';
+      document.getElementById('toolsPageLabel').textContent = list.length ? `Showing ${directoryPage * toolsPerPage + 1}–${Math.min((directoryPage + 1) * toolsPerPage, list.length)} of ${list.length}` : 'No tools found';
       document.getElementById('toolsPrev').disabled = directoryPage === 0;
       document.getElementById('toolsNext').disabled = directoryPage >= pages - 1;
       document.getElementById('toolsGrid').innerHTML = visible.map(t => {
@@ -815,7 +796,14 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
       const l = document.getElementById('vsLeft'), r = document.getElementById('vsRight');
       if (!l.options.length) { const opts = TOOLS.map(t => `<option value="${escapeHTML(t.id)}">${escapeHTML(t.name)}</option>`).join(''); l.innerHTML = opts; r.innerHTML = opts; l.value = TOOLS[0]?.id || ''; r.value = TOOLS[1]?.id || TOOLS[0]?.id || ''; }
       const a = TOOLS.find(t => t.id === l.value) || TOOLS[0], b = TOOLS.find(t => t.id === r.value) || TOOLS[1];
-      document.getElementById('vsTable').innerHTML = `<table class="w-full text-sm text-left"><thead><tr class="border-b border-slate-200 dark:border-slate-800 text-xs text-slate-500"><th class="py-2 pr-4">Metric</th><th class="py-2 px-4">${escapeHTML(a.name)}</th><th class="py-2 px-4">${escapeHTML(b.name)}</th></tr></thead><tbody class="divide-y divide-slate-100 dark:divide-slate-800"><tr><td class="py-2.5 pr-4">Pricing</td><td class="py-2.5 px-4">${escapeHTML(a.pricing)}</td><td class="py-2.5 px-4">${escapeHTML(b.pricing)}</td></tr><tr><td class="py-2.5 pr-4">Published test data</td><td class="py-2.5 px-4">Not available yet</td><td class="py-2.5 px-4">Not available yet</td></tr></tbody></table>`;
+      const rows = [
+        ['Best for', a.tagline || 'Check the official product page', b.tagline || 'Check the official product page'],
+        ['Free access', a.free || (a.tier === 'Free' ? 'Free access listed; limits may apply' : 'No clear free tier listed'), b.free || (b.tier === 'Free' ? 'Free access listed; limits may apply' : 'No clear free tier listed')],
+        ['Pricing', a.pricing || 'See official pricing', b.pricing || 'See official pricing'],
+        ['Category', a.category || 'General AI tool', b.category || 'General AI tool'],
+        ['Official website', a.url ? `<a href="${escapeHTML(a.url)}" target="_blank" rel="noopener noreferrer">Visit ${escapeHTML(a.name)} ↗</a>` : 'Not listed', b.url ? `<a href="${escapeHTML(b.url)}" target="_blank" rel="noopener noreferrer">Visit ${escapeHTML(b.name)} ↗</a>` : 'Not listed']
+      ];
+      document.getElementById('vsTable').innerHTML = `<table class="w-full text-sm text-left"><thead><tr class="border-b border-slate-200 dark:border-slate-800 text-xs text-slate-500"><th class="py-2 pr-4">Compare</th><th class="py-2 px-4">${escapeHTML(a.name)}</th><th class="py-2 px-4">${escapeHTML(b.name)}</th></tr></thead><tbody class="divide-y divide-slate-100 dark:divide-slate-800">${rows.map(([label,left,right])=>`<tr><td class="py-2.5 pr-4 font-semibold">${escapeHTML(label)}</td><td class="py-2.5 px-4">${left}</td><td class="py-2.5 px-4">${right}</td></tr>`).join('')}</tbody></table>`;
     };
 
     let modalReturnFocus = null;
@@ -893,6 +881,7 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
     document.getElementById('searchInput').addEventListener('input', () => { directoryPage = 0; renderDirectory(); });
     document.getElementById('toolsPrev').addEventListener('click', () => { directoryPage = Math.max(0, directoryPage - 1); renderDirectory(); });
     document.getElementById('toolsNext').addEventListener('click', () => { directoryPage += 1; renderDirectory(); });
+    window.addEventListener('resize', () => { const nextSize = getToolsPerPage(); if (nextSize !== toolsPerPage) { toolsPerPage = nextSize; directoryPage = 0; renderDirectory(); } }, { passive:true });
     document.getElementById('roleSelect').addEventListener('change', renderStack);
     document.getElementById('budgetSelect').addEventListener('change', renderStack);
     document.getElementById('findWorkflowBtn').addEventListener('click', buildWorkflow);
@@ -908,6 +897,7 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
 
     saveState(); renderAll(); renderSavedWorkflows(); updateTrueCost();
   </script>
+<script defer src="/assets/home-sponsor-config.js"></script>
+<script defer src="/assets/monetization-runtime.js"></script>
 </body>
 </html>
-
