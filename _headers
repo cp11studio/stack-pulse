@@ -4,7 +4,7 @@
   X-Frame-Options: DENY
   X-Permitted-Cross-Domain-Policies: none
   Permissions-Policy: accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), serial=()
-  Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'sha256-6jaU8N3sF36Ib0wEHkh3xoZkzzdg2OoXZihFctj+LiI=' 'sha256-EB6OcmQgDWNhRBzlWMKkq7l5P/yTT6SlDvjxr5PJSes=' 'sha256-UmbEs3pWcUcu58MS83yKKcV9c15hSoPIZBX0mzJygkQ=' 'sha256-eAf70s3Kqq94N2fal32SUM8FEAqfjWJlfx7Dvti6yq0='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data: https:; connect-src 'self'; frame-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'sha256-6jaU8N3sF36Ib0wEHkh3xoZkzzdg2OoXZihFctj+LiI=' 'sha256-EB6OcmQgDWNhRBzlWMKkq7l5P/yTT6SlDvjxr5PJSes=' 'sha256-EawJmgHBHZ097PXGiGGBAQbjRhjU8LrMg8AdMJRZIy4=' 'sha256-UmbEs3pWcUcu58MS83yKKcV9c15hSoPIZBX0mzJygkQ='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data: https:; connect-src 'self'; frame-src 'none'; upgrade-insecure-requests
 
 /benchmarks/*
   X-Robots-Tag: noindex, follow
