@@ -61,5 +61,7 @@
   root.innerHTML = published.map(c => `<article class="result"><div class="eyebrow">${esc(c.category || 'Benchmark')}</div><h3>${esc(c.title)}</h3><p>${esc(c.summary || '')}</p><p class="muted">Test period: ${esc(c.testPeriod || 'Not stated')} · Methodology: ${esc(c.methodology)}</p><div class="grid">${c.tools.map(t => `<div class="panel"><h2>${esc(t.name)}</h2><p class="metric">Model: <strong>${esc(t.model)}</strong></p><p class="metric">Plan: <strong>${esc(t.plan)}</strong></p><p class="metric">Runs: <strong>${esc(t.runCount)}</strong></p><p class="metric">Weighted score: <strong>${Number.isFinite(t.weightedScore) ? t.weightedScore.toFixed(2) : 'Not published'}</strong></p><p class="metric">Cost per usable result: <strong>${esc(t.costPerUsableResult ?? 'Not measured')}</strong></p><p>${esc(t.limitations || '')}</p></div>`).join('')}</div><p class="muted">Limitations: ${esc(c.limitations || 'See report methodology.')}</p>${c.evidenceUrl ? `<p><a href="${esc(c.evidenceUrl)}" rel="noopener noreferrer">Open evidence and methodology ↗</a></p>` : ''}</article>`).join('');
 })();
 </script>
+<script defer src="/assets/feedback.js"></script>
+<script defer src="/assets/adsense-loader.js"></script>
 </body>
 </html>
