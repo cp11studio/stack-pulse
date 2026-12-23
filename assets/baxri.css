@@ -70,3 +70,121 @@ html:not(.dark) .baxri-discovery-hub{background:linear-gradient(145deg,#fff,#f1f
 /* Category sponsor: cinematic texture treatment */
 .baxri-sponsor-category:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 78% 18%,rgba(128,89,255,.26),transparent 38%),radial-gradient(ellipse at 18% 100%,rgba(0,196,255,.18),transparent 44%),repeating-linear-gradient(132deg,rgba(255,255,255,.035) 0 1px,transparent 1px 13px);mix-blend-mode:screen;opacity:.72}
 .baxri-sponsor-category .baxri-sponsor-copy,.baxri-sponsor-category .baxri-sponsor-cta,.baxri-sponsor-category .baxri-sponsor-label{position:relative;z-index:1}
+
+
+/* Baxri approved mobile refinement — phone widths only; tablet and desktop rules remain intact. */
+.header-search{position:relative;min-width:0}
+.baxri-search-suggestions{position:absolute;z-index:120;top:calc(100% + 8px);left:0;right:0;max-height:min(420px,65vh);overflow:auto;padding:6px;border:1px solid rgba(133,166,211,.28);border-radius:14px;background:#101a2b;box-shadow:0 18px 45px rgba(0,0,0,.38)}
+.baxri-search-suggestions[hidden]{display:none}
+.baxri-search-option{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;padding:11px 12px;border:0;border-radius:10px;background:transparent;color:#eef4ff;text-align:left;cursor:pointer}
+.baxri-search-option:hover,.baxri-search-option[aria-selected="true"]{background:#1a2b43}
+.baxri-search-option-main{display:grid;gap:3px;min-width:0}
+.baxri-search-option-main strong{font-size:13px;line-height:1.3}
+.baxri-search-option-main small{color:#9eb0c8;font-size:11px}
+.baxri-search-option-arrow{color:#8bb5ff}
+.baxri-search-empty{padding:13px;color:#aebdd0;font-size:12px;line-height:1.5}
+.baxri-verified-date{font-size:12px;color:#8fa3bd}
+html:not(.dark) .baxri-search-suggestions{background:#fff;border-color:#d7e1ec;box-shadow:0 18px 45px rgba(25,45,70,.16)}
+html:not(.dark) .baxri-search-option{color:#172235}
+html:not(.dark) .baxri-search-option:hover,html:not(.dark) .baxri-search-option[aria-selected="true"]{background:#edf4fc}
+html:not(.dark) .baxri-search-option-main small,html:not(.dark) .baxri-search-empty{color:#60738b}
+
+/* Private feedback form: visitor submissions are addressed to the Baxri owner, never displayed publicly. */
+.baxri-feedback{margin:24px auto 12px;max-width:1180px;padding:18px 20px;border:1px solid var(--sp-line);border-radius:16px;background:rgba(16,26,43,.72);color:var(--sp-ink)}
+.baxri-feedback summary{cursor:pointer;font-weight:800;color:var(--sp-blue)}
+.baxri-feedback p{margin:7px 0 12px;color:var(--sp-muted);font-size:13px}
+.baxri-feedback form{display:grid;grid-template-columns:minmax(160px,.7fr) minmax(0,2fr) auto;gap:10px;align-items:start}
+.baxri-feedback select,.baxri-feedback textarea{width:100%;min-width:0;padding:10px 12px;border:1px solid #34465e;border-radius:10px;background:#0b1423;color:#f4f7fb;font:inherit;font-size:13px}
+.baxri-feedback textarea{min-height:44px;resize:vertical}
+.baxri-feedback button{padding:10px 14px;border:0;border-radius:10px;background:#8bb5ff;color:#081426;font-size:12px;font-weight:850;cursor:pointer}
+.baxri-feedback .baxri-feedback-note{font-size:11px;margin:9px 0 0}
+html:not(.dark) .baxri-feedback{background:#fff;color:#172235;border-color:#d7e1ec}
+html:not(.dark) .baxri-feedback p{color:#60738b}
+html:not(.dark) .baxri-feedback select,html:not(.dark) .baxri-feedback textarea{background:#f7f9fc;color:#172235;border-color:#cbd7e5}
+@media(max-width:560px){.baxri-feedback{margin:18px 12px 10px;padding:14px}.baxri-feedback form{grid-template-columns:1fr}.baxri-feedback button{width:100%;min-height:42px}}
+
+/* Phone-only compact layout. Tablet (iPad) and desktop retain their current styling. */
+@media(max-width:480px){
+  .sp-hero{padding:22px 16px 17px!important;gap:12px!important;border-radius:22px}
+  .sp-hero h1{font-size:clamp(32px,9vw,37px)!important;line-height:1.02;margin:13px 0 10px}
+  .sp-hero-copy>p{font-size:14px;line-height:1.55;margin-bottom:0}
+  .sp-hero-actions{gap:8px;margin-top:16px}
+  .sp-primary,.sp-secondary{padding:10px 13px;font-size:12px;gap:9px;border-radius:10px}
+  .sp-trust-line{margin-top:17px;gap:7px 10px;font-size:7px;letter-spacing:.09em}
+  .sp-hero-art{min-height:172px!important;margin-top:2px}
+  .sp-orbit{width:175px;height:175px}.sp-orbit-two{width:215px;height:215px}
+  .sp-signal-card{width:min(245px,86%);padding:16px;border-radius:17px}
+  .sp-signal-card strong{font-size:27px;line-height:1.05}
+  .sp-signal-label{font-size:9px}
+  .sp-signal-card small{font-size:9px}
+  .sp-float-tag{padding:7px 9px;font-size:8px;letter-spacing:.08em}
+  .sp-tag-top{right:0;top:5px}.sp-tag-bottom{left:0;bottom:5px}
+  .sp-category-pills{gap:6px!important;margin-top:8px}
+  .sp-category-pills button{padding:7px 9px!important;font-size:10px!important;line-height:1.2;border-radius:999px}
+  .sp-category-section{padding:15px 11px!important;border-radius:19px}
+  .sp-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  .sp-category-card{min-height:142px!important;padding:10px!important;border-radius:13px}
+  .sp-category-card-top{margin-bottom:9px}
+  .sp-category-icon{width:28px;height:28px;font-size:15px;border-radius:8px}
+  .sp-category-rank{font-size:8px}
+  .sp-category-card-name{font-size:11px;line-height:1.25}
+  .sp-category-card-desc{margin-top:5px;font-size:9px;line-height:1.35}
+  .sp-category-card-foot{padding-top:9px;font-size:8px;gap:4px}
+  .baxri-tool-list{grid-template-columns:1fr!important;grid-auto-rows:46px!important}
+  .baxri-tool-row{padding:7px 9px!important;gap:8px}
+  .baxri-tool-name{font-size:12px!important}
+  .baxri-tool-logo{width:30px!important;height:30px!important;flex-basis:30px!important}
+  .baxri-pagination{gap:7px}
+  .baxri-pagination button{padding:8px 10px!important;font-size:11px}
+  .baxri-pagination span{font-size:10px}
+  .baxri-discovery-hub{padding:13px;border-radius:17px;gap:12px}
+  .baxri-discovery-head h2{font-size:21px}
+  .baxri-featured-tools{gap:7px}
+  .baxri-featured-tool{padding:8px;font-size:10px}
+  .baxri-workflow-chips{gap:6px}
+  .baxri-workflow-chips button{padding:7px 9px;font-size:10px}
+  .baxri-sponsor-label{top:8px;right:8px;padding:5px 7px;font-size:7px}
+  .baxri-sponsor-cinema{min-height:205px!important;padding:16px 13px!important;border-radius:16px;background-position:60% center}
+  .baxri-sponsor-cinema .baxri-sponsor-logo{width:34px;height:34px;border-radius:8px}
+  .baxri-sponsor-cinema .baxri-sponsor-eyebrow{margin:8px 0 6px;font-size:8px}
+  .baxri-sponsor-cinema h2{font-size:23px!important;line-height:1.06;margin-bottom:7px;max-width:94%}
+  .baxri-sponsor-cinema p{font-size:11px;line-height:1.4;margin-bottom:10px;max-width:96%}
+  .baxri-sponsor-cinema .baxri-sponsor-cta{padding:8px 11px;font-size:10px;border-radius:9px}
+  .baxri-sponsor-editorial{min-height:150px!important;padding:13px!important;gap:9px;border-radius:8px}
+  .baxri-sponsor-editorial .baxri-sponsor-logo{width:34px;height:34px}
+  .baxri-sponsor-editorial .baxri-sponsor-eyebrow{margin:7px 0 4px;font-size:8px}
+  .baxri-sponsor-editorial h2{font-size:21px;line-height:1.06}
+  .baxri-sponsor-editorial p{font-size:11px;line-height:1.4;margin-bottom:8px}
+  .baxri-sponsor-editorial .baxri-sponsor-cta{padding:8px 10px;font-size:10px}
+  .baxri-sponsor-ticker{min-height:78px!important;padding:10px!important;gap:8px;border-radius:13px}
+  .baxri-sponsor-ticker .baxri-sponsor-logo{width:31px;height:31px}
+  .baxri-sponsor-ticker .baxri-sponsor-eyebrow{font-size:7px}
+  .baxri-sponsor-ticker h2{font-size:14px;line-height:1.12}
+  .baxri-sponsor-ticker p{font-size:10px;line-height:1.35}
+  .baxri-sponsor-ticker .baxri-sponsor-cta{padding:7px 10px;font-size:10px}
+  .baxri-sponsor-offer{min-height:155px!important;padding:14px!important;gap:9px;border-radius:15px}
+  .baxri-sponsor-offer .baxri-sponsor-logo{width:35px;height:35px}
+  .baxri-sponsor-offer .baxri-sponsor-eyebrow{font-size:8px;margin:7px 0 4px}
+  .baxri-sponsor-offer h2{font-size:22px!important;line-height:1.05}
+  .baxri-sponsor-offer p{font-size:11px;line-height:1.4}
+  .baxri-sponsor-offer .baxri-sponsor-cta{padding:8px 11px;font-size:10px}
+  .baxri-sponsor-category{min-height:130px!important;padding:12px!important;gap:7px;border-radius:14px}
+  .baxri-sponsor-category .baxri-sponsor-logo{width:32px;height:32px}
+  .baxri-sponsor-category .baxri-sponsor-eyebrow{font-size:8px}
+  .baxri-sponsor-category h2{font-size:18px;line-height:1.08}
+  .baxri-sponsor-category p{font-size:10px;line-height:1.35}
+  .baxri-sponsor-category .baxri-sponsor-cta{padding:7px 10px;font-size:10px}
+  .baxri-workflow-panel{padding:15px;border-radius:17px}
+  .baxri-workflow-heading h2{font-size:22px}
+  .baxri-workflow-heading p{font-size:12px}
+}
+
+.baxri-related-tools{margin-top:16px;padding-top:13px;border-top:1px solid rgba(140,160,190,.2)}
+.baxri-related-tools>strong{display:block;margin-bottom:9px;font-size:12px;color:#9db7d9}
+.baxri-related-tools>div{display:flex;flex-wrap:wrap;gap:7px}
+.baxri-related-tools button{padding:7px 10px;border:1px solid #344a67;border-radius:9px;background:#15243a;color:#dceaff;font-size:11px;font-weight:700;cursor:pointer}
+.baxri-related-tools button:hover{border-color:#80adf2;background:#1b304d}
+@media(max-width:480px){.baxri-related-tools>div{display:grid;grid-template-columns:1fr 1fr}.baxri-related-tools button{text-align:left;font-size:10px;padding:8px}}
+
+/* AdSense-ready reserved space: no ad request until verified configuration is enabled. */
+.baxri-ad-slot{display:block;min-height:0;width:100%;overflow:hidden;contain:layout paint}.baxri-ad-slot[data-ad-ready="true"]{min-height:100px}
