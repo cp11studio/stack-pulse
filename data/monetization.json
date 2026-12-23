@@ -62,8 +62,24 @@
     "publisherId": "",
     "client": "",
     "adSlots": {},
-    "status": "Not connected. Add the verified AdSense publisher ID and approved ad-slot IDs only after Google approval.",
-    "notes": "No AdSense script is loaded until a verified publisher ID and explicit enablement are supplied. Do not publish placeholder IDs."
+    "adsTxt": "",
+    "consentMode": "disabled_until_consent_platform_review",
+    "status": "Inactive until Google approval and real publisher/ad-slot IDs are supplied.",
+    "notes": "Ads remain inactive unless enabled=true, consentGranted=true, a real Google publisher ID, valid Google-issued slot IDs, and explicit placement selectors are configured. No placeholder IDs are included.",
+    "placements": {
+      "homepage": [],
+      "category": []
+    },
+    "loadMode": "manual_after_consent_review",
+    "layoutShift": "reserve_container_space",
+    "consentGranted": false
   },
-  "disclosure": "Some links may be affiliate links. Baxri may earn a commission if you purchase through an eligible link, at no additional cost to you. Sponsored and featured placements are labelled. Commercial relationships do not determine editorial ratings or comparison conclusions."
+  "disclosure": "Some links may be affiliate links. Baxri may earn a commission if you purchase through an eligible link, at no additional cost to you. Sponsored and featured placements are labelled. Commercial relationships do not determine editorial ratings or comparison conclusions.",
+  "operator": {
+    "type": "individual",
+    "brand": "Baxri",
+    "legalName": "[OWNER LEGAL NAME \u2014 ADD BEFORE FINAL LEGAL PUBLICATION]",
+    "jurisdiction": "India",
+    "contactEmail": "baxri.official@gmail.com"
+  }
 }
