@@ -1,0 +1,41 @@
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+import { marked } from "marked";
+
+const root = process.cwd();
+const articlesDir = path.join(root, "content", "articles");
+const outDir = path.join(root, "insights");
+fs.mkdirSync(outDir, { recursive: true });
+
+const esc = (v="") => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const files = fs.existsSync(articlesDir) ? fs.readdirSync(articlesDir).filter(f => f.endsWith(".md")) : [];
+const articles = [];
+for (const file of files) {
+  const raw = fs.readFileSync(path.join(articlesDir,file),"utf8");
+  const parsed = matter(raw);
+  const d = parsed.data || {};
+  const slug = String(d.slug || path.basename(file,".md")).toLowerCase();
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error(`Invalid article slug: ${slug}`);
+  if (!d.title || !d.excerpt || !d.seo_title || !d.seo_description) throw new Error(`Missing required article metadata: ${file}`);
+  const body = marked.parse(parsed.content);
+  const image = d.featured_image ? `<img class="article-hero" src="${esc(d.featured_image)}" alt="${esc(d.featured_image_alt || d.title)}">` : "";
+  const color = /^#[0-9a-fA-F]{6}$/.test(d.accent_color || "") ? d.accent_color : "#8db5ff";
+  const bg = /^#[0-9a-fA-F]{6}$/.test(d.background_color || "") ? d.background_color : "#0b1020";
+  const fg = /^#[0-9a-fA-F]{6}$/.test(d.text_color || "") ? d.text_color : "#e5edf8";
+  const logo = d.logo ? `<img class="article-logo" src="${esc(d.logo)}" alt="${esc(d.title)} logo">` : "";
+  const layoutClass = ({ "Soft gradient":"layout-gradient", "Editorial":"layout-editorial" })[d.layout_style] || "layout-clean";
+  const articleHtml = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(d.seo_title)}</title><meta name="description" content="${esc(d.seo_description)}"><link rel="canonical" href="https://baxri.com/insights/${slug}/"><meta property="og:type" content="article"><meta property="og:title" content="${esc(d.seo_title)}"><meta property="og:description" content="${esc(d.seo_description)}">${d.featured_image ? `<meta property="og:image" content="https://baxri.com${esc(d.featured_image)}">` : ""}<link rel="stylesheet" href="/assets/baxri.css"><link rel="stylesheet" href="/assets/responsive-overrides.css"><style>:root{--article-accent:${color};--article-bg:${bg};--article-fg:${fg}}body{background:var(--article-bg);color:var(--article-fg)}.article-shell{max-width:850px;margin:0 auto;padding:34px 22px 70px}.article-logo{max-width:110px;max-height:72px;object-fit:contain;margin:24px 0}.layout-gradient{background:radial-gradient(ellipse at top,var(--article-accent) 0%,var(--article-bg) 52%);}.layout-editorial{border-left:3px solid var(--article-accent);}.article-shell h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;letter-spacing:-.035em}.article-body{font-size:1.08rem;line-height:1.85;color:var(--article-text,#cbd5e1);overflow-wrap:anywhere}.article-body h2,.article-body h3{line-height:1.25;margin-top:2em;color:inherit}.article-body a{color:var(--article-accent);text-decoration:underline}.article-hero{width:100%;max-height:480px;object-fit:cover;border-radius:20px;margin:26px 0}.article-back{color:var(--article-accent)}.article-meta{color:#94a3b8;font-size:.9rem}</style></head><body><header class="sticky top-0 z-40 backdrop-blur bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800"><div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"><a href="/" aria-label="Baxri home"><img src="/assets/baxri-logo.webp" alt="Baxri" style="width:82px;height:auto"></a><nav class="flex gap-4 text-sm"><a href="/insights/">Insights</a><a href="/#directory">AI Tools</a><a href="/contact/">Contact</a></nav></div></header><main class="article-shell ${layoutClass}"><a class="article-back" href="/insights/">â All insights</a><p class="article-meta">${esc(d.category || "Insights")}</p>${logo}<h1>${esc(d.title)}</h1><p class="text-lg">${esc(d.excerpt)}</p>${image}<article class="article-body">${body}</article><p><a class="article-back" href="/insights/">Explore more insights â</a></p></main><footer class="border-t py-6 px-4 text-xs"><div class="max-w-7xl mx-auto flex flex-wrap gap-4"><a href="/">Baxri home</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></footer></body></html>`;
+  const dir = path.join(outDir,slug); fs.mkdirSync(dir,{recursive:true}); fs.writeFileSync(path.join(dir,"index.html"),articleHtml);
+  articles.push({slug,title:d.title,excerpt:d.excerpt,category:d.category||"Insights",image:d.featured_image||"",alt:d.featured_image_alt||d.title,seo:d.seo_title});
+}
+articles.sort((a,b)=>a.title.localeCompare(b.title));
+const cards = articles.map(a=>`<a class="insight-card" href="/insights/${a.slug}/">${a.image?`<img src="${esc(a.image)}" alt="${esc(a.alt)}">`:""}<div class="insight-card-content"><span>${esc(a.category)}</span><h2>${esc(a.title)}</h2><p>${esc(a.excerpt)}</p><strong>Read article â</strong></div></a>`).join("");
+const index = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Insights, Guides & Comparisons | Baxri</title><meta name="description" content="Practical AI tool guides, comparisons, research and workflows from Baxri."><link rel="canonical" href="https://baxri.com/insights/"><link rel="stylesheet" href="/assets/baxri.css"><link rel="stylesheet" href="/assets/responsive-overrides.css"><style>.insights-wrap{max-width:1120px;margin:auto;padding:48px 20px 80px}.insights-wrap h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.1;letter-spacing:-.04em}.insights-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}.insight-card{display:block;border:1px solid #334155;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;background:#111827}.insight-card img{width:100%;aspect-ratio:16/9;object-fit:cover}.insight-card-content{padding:18px}.insight-card h2{font-size:1.25rem;line-height:1.3;margin:12px 0}.insight-card p{color:#aab7ca;line-height:1.6}.insight-card strong{color:#8db5ff}@media(max-width:760px){.insights-grid{grid-template-columns:1fr}.insights-wrap{padding:30px 18px 55px}}</style></head><body><header class="sticky top-0 z-40 backdrop-blur bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800"><div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"><a href="/" aria-label="Baxri home"><img src="/assets/baxri-logo.webp" alt="Baxri" style="width:82px;height:auto"></a><nav class="flex gap-4 text-sm"><a href="/">Home</a><a href="/#directory">AI Tools</a><a href="/contact/">Contact</a></nav></div></header><main class="insights-wrap"><p style="color:#8db5ff;font-weight:700;letter-spacing:.12em">BAXRI INSIGHTS</p><h1>Explore AI tools, ideas and practical guides.</h1><p style="max-width:680px;color:#aab7ca;line-height:1.7">Clear comparisons, useful tutorials and research to help you choose and use AI tools.</p><section class="insights-grid">${cards || '<p>New articles will appear here as they are published.</p>'}</section></main><footer class="border-t py-6 px-4 text-xs"><div class="max-w-7xl mx-auto flex flex-wrap gap-4"><a href="/">Baxri home</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></footer></body></html>`;
+fs.writeFileSync(path.join(outDir,"index.html"),index);
+const sitemapPath = path.join(root,"sitemap.xml");
+let sitemap = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath,"utf8") : '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>';
+sitemap = sitemap.replace(/<url><loc>https:\/\/baxri\.com\/insights\/[^<]*<\/loc><\/url>/g,"");
+const urls = [`<url><loc>https://baxri.com/insights/</loc></url>`,...articles.map(a=>`<url><loc>https://baxri.com/insights/${a.slug}/</loc></url>`)].join("");
+sitemap = sitemap.replace("</urlset>",`${urls}</urlset>`); fs.writeFileSync(sitemapPath,sitemap);
+console.log(`Generated Insights index and ${articles.length} article pages.`);
