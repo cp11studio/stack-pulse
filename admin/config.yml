@@ -1,0 +1,39 @@
+# Configure repo and OAuth Worker after the GitHub repository is connected.
+backend:
+  name: github
+  repo: YOUR_GITHUB_OWNER/YOUR_BAXRI_REPOSITORY
+  branch: main
+  base_url: https://YOUR-CLOUDFLARE-OAUTH-WORKER.workers.dev
+  auth_endpoint: auth
+site_url: https://baxri.com
+display_url: https://baxri.com
+publish_mode: editorial_workflow
+media_folder: assets/articles
+public_folder: /assets/articles
+collections:
+  - name: articles
+    label: Articles
+    label_singular: Article
+    folder: content/articles
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    editor:
+      preview: true
+    fields:
+      - { label: Headline, name: title, widget: string }
+      - { label: URL slug, name: slug, widget: string }
+      - { label: Short summary, name: excerpt, widget: text }
+      - { label: Category, name: category, widget: select, options: ['AI Tools', 'Comparisons', 'Guides', 'Research', 'Productivity'] }
+      - { label: Featured image, name: featured_image, widget: image, required: false }
+      - { label: Featured image alt text, name: featured_image_alt, widget: string, required: false }
+      - { label: Logo, name: logo, widget: image, required: false }
+      - { label: Accent colour, name: accent_color, widget: color, default: '#8db5ff' }
+      - { label: Article background colour, name: background_color, widget: color, default: '#0b1020' }
+      - { label: Article text colour, name: text_color, widget: color, default: '#e5edf8' }
+      - { label: Layout style, name: layout_style, widget: select, options: ['Clean', 'Soft gradient', 'Editorial'] }
+      - { label: SEO title, name: seo_title, widget: string }
+      - { label: SEO description, name: seo_description, widget: text }
+      - { label: Tags, name: tags, widget: list, required: false }
+      - { label: Body, name: body, widget: markdown }
