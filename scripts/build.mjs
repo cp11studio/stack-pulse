@@ -9,7 +9,7 @@ const outDir = path.join(root, "insights");
 fs.mkdirSync(outDir, { recursive: true });
 
 const esc = (v="") => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const files = fs.existsSync(articlesDir) ? fs.readdirSync(articlesDir).filter(f => f.endsWith(".md")) : [];
+const files = fs.existsSync(articlesDir) ? fs.readdirSync(articlesDir).filter(f => f.endsWith(".md") && f.toLowerCase() !== "readme.md") : [];
 const articles = [];
 for (const file of files) {
   const raw = fs.readFileSync(path.join(articlesDir,file),"utf8");
