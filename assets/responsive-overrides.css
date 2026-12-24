@@ -1,0 +1,40 @@
+/* Baxri responsive audit pass: shared safeguards for phone, tablet and desktop. */
+*,*::before,*::after{box-sizing:border-box}
+html{max-width:100%;overflow-x:clip;scroll-behavior:smooth}
+body{width:100%;max-width:100%;min-width:0;overflow-x:clip;text-size-adjust:100%;-webkit-text-size-adjust:100%}
+img,svg,video,canvas,iframe{max-width:100%;height:auto}
+main,header,footer,section,article,nav,aside,.container,.content,.wrap,.page,.page-wrap,.shell{min-width:0;max-width:100%}
+.flex,.grid,[class*="grid-cols"],[class*="flex-"]{min-width:0}
+.flex>* ,.grid>*{min-width:0}
+h1,h2,h3,h4,p,li,a,button,label,small,strong,span{overflow-wrap:anywhere}
+input,select,textarea,button{font:inherit;max-width:100%}
+input,select,textarea{min-width:0}
+pre,code{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%}
+table{max-width:100%;border-collapse:collapse}
+@media(max-width:600px){
+  body{font-size:14px;line-height:1.55}
+  h1{font-size:clamp(27px,7.5vw,34px);line-height:1.12;letter-spacing:-.025em}
+  h2{font-size:clamp(20px,5.5vw,25px);line-height:1.2}
+  h3{font-size:clamp(16px,4.5vw,19px);line-height:1.25}
+  p,li{line-height:1.58}
+  section,article{scroll-margin-top:76px}
+  button,a[role="button"],input[type="button"],input[type="submit"]{touch-action:manipulation}
+  table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  th,td{white-space:normal;overflow-wrap:anywhere}
+  .container,.content,.wrap,.page,.page-wrap,.shell{width:100%;padding-left:14px;padding-right:14px}
+  .card,.panel,.surface,.section-card{min-width:0;max-width:100%}
+  .actions,.button-row,.toolbar{flex-wrap:wrap;min-width:0}
+  .actions>* ,.button-row>* ,.toolbar>*{max-width:100%;min-width:0}
+}
+@media(min-width:601px) and (max-width:1024px){
+  body{font-size:15px}
+  .container,.content,.wrap,.page,.page-wrap,.shell{max-width:100%;padding-left:22px;padding-right:22px}
+  .grid{min-width:0}
+  .grid>*{min-width:0}
+  table{max-width:100%;overflow-x:auto}
+}
+@media(min-width:1025px){
+  img,video,iframe{max-width:100%}
+  .grid>*{min-width:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
