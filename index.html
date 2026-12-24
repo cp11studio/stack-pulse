@@ -318,8 +318,62 @@ html:not(.dark) footer { border-color:#d8e1ec!important;color:#607189; }
 html:not(.dark) #modal>div { background:#fff!important;color:#172235!important;border-color:#d7e1ed!important; }
 html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) #modal .text-slate-400 { color:#52657d!important; }
 
-  </style>
+
+/* Global responsive refinement and accessible mobile navigation. */
+.baxri-menu-toggle{display:none;align-items:center;justify-content:center;flex-direction:column;gap:4px;width:40px;height:40px;flex:0 0 40px;border:1px solid var(--sp-line);border-radius:11px;background:#121b28;color:var(--sp-ink);cursor:pointer}
+.baxri-menu-toggle span{display:block;width:17px;height:2px;border-radius:2px;background:currentColor}
+.baxri-mobile-menu{display:none}
+.baxri-mobile-menu[hidden]{display:none!important}
+@media(max-width:760px){
+ header.sticky>div{min-height:60px!important;flex-wrap:nowrap!important;gap:8px!important;padding-top:8px;padding-bottom:8px}
+ .baxri-nav{display:none!important}.baxri-menu-toggle{display:flex}
+ .header-search{order:initial!important;flex:1 1 100%;width:100%;max-width:none;margin:0 12px 10px}
+ header.sticky>div{flex-wrap:wrap!important}
+ header.sticky .baxri-mobile-menu:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:8px 14px 14px;border-top:1px solid var(--sp-line);background:#0b1018}
+ .baxri-mobile-menu a{min-width:0;padding:11px 10px;border:1px solid var(--sp-line);border-radius:10px;color:#dce7f6;text-decoration:none;font-size:13px;font-weight:650}
+ .baxri-mobile-menu a:active{background:#1b2a3d}
+ .sp-hero h1{font-size:clamp(31px,8.2vw,39px)!important;line-height:1.08!important;letter-spacing:-.045em!important;overflow-wrap:normal;word-break:normal;hyphens:none}
+ .sp-hero h1 span{display:inline;color:#8bb5ff;white-space:normal}
+ main{padding-left:14px!important;padding-right:14px!important;padding-top:18px!important;gap:28px!important}
+ .sp-section-heading h2,.sp-category-heading h2,.baxri-workflow-heading h2{font-size:clamp(21px,5.5vw,27px)!important;line-height:1.2!important}
+ .sp-calculator,.sp-category-section,.baxri-workflow-panel{padding:16px!important}
+ footer>div>div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px}
+}
+@media(max-width:380px){
+ .baxri-header-logo{width:40px!important;height:40px!important;object-fit:contain}
+ #savedTabBtn,#themeBtn{padding:7px 8px!important;font-size:10px!important}
+ .baxri-mobile-menu:not([hidden]){grid-template-columns:1fr!important}
+ .sp-hero h1{font-size:31px!important}
+}
+@media(min-width:761px) and (max-width:1100px){
+ header.sticky>div{gap:10px!important}.baxri-nav{gap:10px!important}.baxri-nav a{font-size:11px!important}
+ .sp-hero{gap:16px;padding-left:30px;padding-right:30px}
+}
+@media(min-width:761px) and (max-width:1024px){
+ main{padding-left:22px!important;padding-right:22px!important}
+ .sp-calc-grid{grid-template-columns:1fr 1fr}
+}
+
+  
+/* Baxri clean-space refinement */
+body{background:var(--sp-bg)!important}
+.sp-hero{background:#121b28!important;border-radius:22px!important;box-shadow:none!important;padding:clamp(24px,4vw,44px)!important}
+.sp-hero:before{display:none!important}
+.sp-hero h1 span{background:none!important;color:#8bb5ff!important}
+.sp-live-dot{box-shadow:none!important}
+.sp-signal-card,.sp-calculator,.sp-category-section,#toolOfDayCard,.lg\\:col-span-5,#toolsGrid article,.baxri-discovery-hub{box-shadow:none!important;background:#111a27!important}
+.sp-signal-card{transform:none!important}
+.sp-category-section,.sp-calculator{border-radius:18px!important}
+.sp-float-tag{box-shadow:none!important}
+.sp-trust-line{box-shadow:none!important;transform:none!important}
+.sp-signal-bars i{background:#779ed8!important}
+.sp-primary{background:#8bb5ff!important;box-shadow:none!important}
+.sp-hero,.sp-category-section,.sp-calculator{border-color:var(--sp-line)!important}
+@media(max-width:760px){main{padding-top:18px!important;padding-bottom:40px!important;gap:30px!important}.sp-hero{padding:24px 20px!important;border-radius:18px!important}.sp-hero h1{font-size:clamp(34px,9vw,48px)!important;line-height:1.08!important;letter-spacing:-.045em!important}.sp-hero-copy>p{font-size:15px!important;line-height:1.6!important}.sp-category-section,.sp-calculator{padding:18px!important}.sp-signal-card{display:none!important}}
+
+</style>
 <link href="https://baxri.com/" rel="canonical"/><script defer src="/assets/baxri-analytics.js"></script>
+<link rel="stylesheet" href="/assets/responsive-overrides.css">
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors min-h-screen flex flex-col">
 <!-- Header -->
@@ -328,7 +382,7 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
 <a aria-label="Baxri home" class="flex items-center gap-2 font-bold tracking-tight text-lg shrink-0" href="/">
 <img alt="Baxri" class="baxri-header-logo" src="/assets/baxri-logo.webp"/>
 </a>
-<nav aria-label="Main navigation" class="baxri-nav"><a href="#workflow-studio">Workflows</a><a href="#directory">AI tools</a><a href="#true-cost">Cost</a><a href="#research">Research</a></nav>
+<nav aria-label="Main navigation" class="baxri-nav"><a href="#workflow-studio">Workflows</a><a href="#directory">AI tools</a><a href="#true-cost">Cost</a><a href="#research">Research</a><a href="/insights/">Insights</a></nav>
 <div class="header-search flex-1 max-w-md">
 <input aria-label="Search AI tools and comparisons" class="w-full rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="searchInput" placeholder="Search AI tools and workflows (press /)" type="search"/>
 <div id="searchSuggestions" class="baxri-search-suggestions" role="listbox" aria-label="Search suggestions" hidden></div>
@@ -340,8 +394,10 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
 <button aria-label="Toggle colour theme" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900" id="themeBtn">
           Light mode
         </button>
+<button aria-label="Open navigation menu" aria-controls="baxri-mobile-menu" aria-expanded="false" class="baxri-menu-toggle" id="baxriMenuToggle" type="button"><span></span><span></span><span></span></button>
 </div>
 </div>
+<nav aria-label="Mobile navigation" class="baxri-mobile-menu" hidden id="baxri-mobile-menu"><a href="#workflow-studio">Workflows</a><a href="#directory">AI tools</a><a href="#true-cost">Cost</a><a href="#research">Research</a><a href="/insights/">Insights</a><a href="/advertise/">Advertise</a><a href="/submit-tool/">Submit Your AI Tool</a><a href="/partnerships/">Affiliate &amp; Partnerships</a><a href="/contact/">Contact Us</a> <a href="/insights/">Insights</a></nav>
 </header>
 <a class="sp-skip-link" href="#main-content">Skip to main content</a>
 <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 space-y-10" id="main-content">
@@ -349,7 +405,7 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
 <section class="sp-hero">
 <div class="sp-hero-copy">
 <div class="sp-eyebrow"><span class="sp-live-dot"></span> AI WORKFLOW INTELLIGENCE</div>
-<h1>Turn any task into<br/><span>a smarter workflow.</span></h1>
+<h1>Turn any task into <span>a smarter workflow.</span></h1>
 <p>Find the right tools, build a practical step-by-step workflow, and understand the cost before you commit.</p>
 <div class="sp-hero-actions"><a class="sp-primary" href="#workflow-studio">Build your AI stack <span aria-hidden="true">↗</span></a><a class="sp-secondary" href="#directory">Explore AI tools</a></div>
 <div class="sp-trust-line"><span>01 / CLEAR WORKFLOWS</span><span>02 / TOOL INTELLIGENCE</span><span>03 / COST CLARITY</span></div>
@@ -515,9 +571,9 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
 <!-- Footer with Compliance Links -->
 <footer class="border-t border-slate-200 dark:border-slate-800 py-6 px-4 sm:px-6 text-xs text-slate-500">
 <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-<span>© <span id="yr"></span> Baxri. All rights reserved.</span>
+<span>© Baxri. All rights reserved.</span>
 <div class="flex gap-4">
-<a class="hover:underline" href="/privacy/">Privacy Policy</a> <button aria-label="Open privacy summary" class="hover:underline" data-doc="privacy">Summary</button>
+<a class="hover:underline" href="/contact/">Contact Us</a> <a class="hover:underline" href="/insights/">Insights</a> <a class="hover:underline" href="/privacy/">Privacy Policy</a> <button aria-label="Open privacy summary" class="hover:underline" data-doc="privacy">Summary</button>
 <a class="hover:underline" href="/advertise/">Advertise</a> <a class="hover:underline" href="/affiliate-disclosure/">Affiliate Disclosure</a> <button aria-label="Open affiliate disclosure summary" class="hover:underline" data-doc="disclosure">Summary</button>
 <a class="hover:underline" href="/terms/">Terms</a> <button aria-label="Open terms summary" class="hover:underline" data-doc="terms">Summary</button>
 </div>
@@ -539,14 +595,21 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
 </div>
 <script src="/assets/catalogue-data.js"></script>
 <script is:inline="">
-    document.getElementById('yr').textContent = new Date().getFullYear();
+    
+    const menuToggle = document.getElementById('baxriMenuToggle');
+    const mobileMenu = document.getElementById('baxri-mobile-menu');
+    const closeMobileMenu = () => { mobileMenu.hidden = true; menuToggle.setAttribute('aria-expanded','false'); menuToggle.setAttribute('aria-label','Open navigation menu'); };
+    menuToggle.addEventListener('click', () => { const open = mobileMenu.hidden; mobileMenu.hidden = !open; menuToggle.setAttribute('aria-expanded', String(open)); menuToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu'); });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileMenu));
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMobileMenu(); });
+    document.addEventListener('click', event => { if (!mobileMenu.hidden && !mobileMenu.contains(event.target) && !menuToggle.contains(event.target)) closeMobileMenu(); });
 
     let TOOLS = [];
 
     const DOCS = {
-      privacy: { title: 'Privacy information — pre-launch draft', body: 'Current prototype behavior: saved-tool bookmarks and local vote selections are stored in this browser using localStorage. They are not submitted to a Baxri server and local votes are not community-wide ratings. Newsletter signup, account registration and payment collection are not active. Google Analytics 4 is configured to load only after you explicitly accept the optional analytics choice; declining prevents the analytics script from loading. Your choice is stored in this browser. This analytics choice is not a full advertising consent platform, and AdSense is not active. If you clear this site’s browser storage, local preferences and the analytics choice are removed. When you follow an external vendor link, that provider’s privacy terms apply. Before launch, the operator must add its legal identity, contact channel, hosting/logging details, retention practices, applicable jurisdiction, data-subject request process and a reviewed final policy. This draft is not legal advice.' },
-      disclosure: { title: 'Affiliate disclosure — pre-launch draft', body: 'Some outbound links may be affiliate links. The homepage disclosure and sponsored/nofollow link attributes are present where configured, but each relationship and destination must be checked by the operator before launch. A commission, sponsorship or other commercial relationship must never determine benchmark scores, editorial conclusions or directory placement. Paid placements must be visibly labelled. Remove or correct any link whose commercial status is unknown. This draft must be reviewed against the actual affiliate agreements before publication.' },
-      terms: { title: 'Terms of use — pre-launch draft', body: 'Baxri provides informational research, tool discovery and comparison material. Vendor features, model availability, prices, quotas, regional access and terms can change; confirm material details directly with the provider before purchase or use. Cost calculators are estimates based on values entered by the visitor and are not quotes or guarantees. Directory listings are not endorsements. No benchmark winner or performance claim should be inferred unless a report is explicitly marked verified and its method, sample size and limitations are disclosed. Before launch, the operator must add its legal identity, contact details, governing law, dispute process, limitation terms and any required consumer notices, then obtain appropriate legal review. This draft is not legal advice.' }
+      privacy: { title: 'Privacy information', body: 'Saved bookmarks and local feedback selections are stored in this browser. Optional Google Analytics loads only if you accept the analytics choice. AdSense is not currently active. External tool websites have their own privacy practices. See the full Privacy Policy for details.' },
+      disclosure: { title: 'Affiliate disclosure', body: 'Some links may be affiliate links, which can earn Baxri a commission after a qualifying action. Active affiliate links and paid placements should be clearly labelled. Commercial relationships do not determine independent editorial conclusions. See the full Affiliate Disclosure for details.' },
+      terms: { title: 'Terms of use', body: 'Baxri provides AI tool discovery, research and cost estimates for general information. Product details and pricing can change, so confirm important information with the provider. Directory inclusion is not an endorsement.' }
     };
 
     const CATEGORY_CATALOG = [
@@ -769,7 +832,7 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
         const copy = `<div class="baxri-sponsor-copy">${brandMark}<span class="baxri-sponsor-eyebrow">${escapeHTML(slot.eyebrow || 'FEATURED')}</span><h2>${escapeHTML(slot.headline)}</h2><p>${escapeHTML(slot.body)}</p>${cta}</div>`;
         const className = ({cinema:'baxri-sponsor-cinema',editorial:'baxri-sponsor-editorial',ticker:'baxri-sponsor-ticker',offer:'baxri-sponsor-offer',category:'baxri-sponsor-category'})[slot.style] || 'baxri-sponsor-editorial';
         const image = /^\/assets\/[a-z0-9._-]+\.(?:webp|png|jpg)$/i.test(String(slot.image || '')) ? slot.image : '';
-        target.innerHTML = `<section class="${className}" style="--sponsor-image:url('${escapeHTML(image)}')" aria-label="${escapeHTML(slot.brand)} feature"><span class="baxri-sponsor-label">${escapeHTML(slot.label || (slot.brand === 'Baxri' ? 'Baxri feature' : 'Sponsored'))}</span>${copy}</section>`;
+        target.innerHTML = `<section class="${className}" style="--sponsor-image:url('${escapeHTML(image)}')" aria-label="${escapeHTML(slot.brand)} feature"><span class="baxri-sponsor-label">${slot.brand === 'Baxri' ? '' : 'AD'}</span>${copy}</section>`;
       }
     };
 
@@ -888,8 +951,9 @@ html:not(.dark) #modal p,html:not(.dark) #modal .text-slate-300,html:not(.dark) 
         ? `<p>${escapeHTML(t.tagline)}</p><p><strong>Free plan / access:</strong> ${escapeHTML(t.free)}</p><p><strong>Cost snapshot:</strong> ${escapeHTML(t.pricing)}</p><p><strong>Availability:</strong> ${escapeHTML(t.pricingRegion || 'Check the official vendor page for regional access')}</p>`
         : `<p>${escapeHTML(t.tagline)}</p>`) + relatedHtml;
       const sourceLink = t.researched && t.source ? `<a href="${safeExternalURL(t.source)}" target="_blank" rel="noopener noreferrer" class="text-sm underline">${escapeHTML(t.sourceLabel || 'Official source')} ↗</a>` : '';
+      const correctionHref = `mailto:baxri.official@gmail.com?subject=${encodeURIComponent(`Baxri correction: ${t.name}`)}&body=${encodeURIComponent(`Tool: ${t.name}\\nCategory: ${t.category}\\nOfficial URL: ${t.url}\\n\\nSuggested correction and source:`)}`;
       showModal(`${t.category}`, t.name, body,
-        `<button type="button" data-modal-cancel class="baxri-modal-cancel">Cancel</button>${sourceLink}<a href="${safeExternalURL(t.url)}" target="_blank" rel="${rel}" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">${t.affiliate ? 'Visit partner site →' : 'Visit official site →'}</a>`
+        `<button type="button" data-modal-cancel class="baxri-modal-cancel">Cancel</button><a href="${correctionHref}" class="text-sm underline">Suggest a correction</a>${sourceLink}<a href="${safeExternalURL(t.url)}" target="_blank" rel="${rel}" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">${t.affiliate ? 'Visit partner site →' : 'Visit official site →'}</a>`
       );
     };
 
