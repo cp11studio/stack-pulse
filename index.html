@@ -1,23 +1,44 @@
 <!doctype html>
-<!DOCTYPE html>
-
 <html class="dark" lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Baxri — AI Workflow Intelligence &amp; Tool Discovery</title>
-<meta content="Find the right AI tools, build practical workflows, and understand costs before you commit." name="description"/>
-<meta content="Baxri — AI Workflow Intelligence" property="og:title"/>
-<meta content="Discover smarter AI workflows, compare tools, and make better decisions." property="og:description"/>
-<meta content="website" property="og:type"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Baxri — AI Workflows, Tool Discovery &amp; Cost Research</title>
+<meta name="description" content="Discover AI tools, build practical step-by-step workflows, compare options and estimate costs with Baxri. Find smarter ways to get work done."/>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+<link rel="canonical" href="https://baxri.com/"/>
+<meta name="theme-color" content="#0b1018"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Baxri"/>
+<meta property="og:url" content="https://baxri.com/"/>
+<meta property="og:title" content="Baxri — AI Workflows, Tool Discovery &amp; Cost Research"/>
+<meta property="og:description" content="Discover AI tools, build practical workflows, compare options and estimate costs with Baxri."/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Baxri — AI Workflows, Tool Discovery &amp; Cost Research"/>
+<meta name="twitter:description" content="Discover AI tools, build practical workflows, compare options and estimate costs with Baxri."/>
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
+      "@type": "Organization",
+      "@id": "https://baxri.com/#organization",
       "name": "Baxri",
-      "description": "Independent AI tool research, comparisons, and workflow stacks."
+      "url": "https://baxri.com/",
+      "description": "Baxri helps people discover AI tools, build practical workflows, compare options and understand costs."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://baxri.com/#website",
+      "url": "https://baxri.com/",
+      "name": "Baxri",
+      "description": "Discover AI tools, build practical step-by-step workflows, compare options and estimate costs with Baxri.",
+      "publisher": { "@id": "https://baxri.com/#organization" },
+      "inLanguage": "en"
     }
-  </script>
+  ]
+}
+</script>
 <link href="/assets/baxri.css" rel="stylesheet"/>
 <style>
 /* Utility classes are supplied by the pinned build-time design layer / current Tailwind CDN compatibility runtime. */
@@ -372,7 +393,7 @@ body{background:var(--sp-bg)!important}
 @media(max-width:760px){main{padding-top:18px!important;padding-bottom:40px!important;gap:30px!important}.sp-hero{padding:24px 20px!important;border-radius:18px!important}.sp-hero h1{font-size:clamp(34px,9vw,48px)!important;line-height:1.08!important;letter-spacing:-.045em!important}.sp-hero-copy>p{font-size:15px!important;line-height:1.6!important}.sp-category-section,.sp-calculator{padding:18px!important}.sp-signal-card{display:none!important}}
 
 </style>
-<link href="https://baxri.com/" rel="canonical"/><script defer src="/assets/baxri-analytics.js"></script>
+<script defer src="/assets/baxri-analytics.js"></script>
 <link rel="stylesheet" href="/assets/responsive-overrides.css">
 
 <style id="baxri-home-mobile-refinements">
@@ -1122,6 +1143,44 @@ header.sticky { position: sticky !important; }
 <div class="baxri-workflow-actions"><button class="sp-secondary" disabled="" id="copyWorkflowBtn" type="button">Copy workflow</button><button class="sp-secondary" disabled="" id="saveWorkflowBtn" type="button">Save in this browser</button><span id="workflowSaveStatus" role="status"></span></div>
 <div aria-live="polite" class="baxri-saved-workflows" id="savedWorkflows"></div>
 </section>
+<!-- Category discovery: ordered by initial global demand hypothesis -->
+<section class="sp-category-section" id="explore-categories">
+<div class="sp-category-heading"><div><div class="sp-kicker">EXPLORE BY NEED</div><h2>Explore AI by task</h2><p>Choose a category to discover tools for your work.</p></div><span class="sp-category-note">Explore by use case</span></div>
+<div class="sp-category-grid" id="categoryGrid"></div>
+</section>
+<!-- Directory -->
+<section class="space-y-4" id="directory">
+<div class="baxri-directory-head">
+<div><div class="sp-kicker">THE BAXRI TOOL INDEX</div><h2 class="text-2xl font-bold" id="directoryTitle">Explore AI tools</h2><p class="text-sm text-slate-500">Find a tool by name. Select any tool to see what it does and open its official website.</p></div>
+<span class="baxri-count-pill" id="resultMeta"></span>
+</div>
+<div aria-live="polite" class="baxri-tool-list" id="toolsGrid"></div>
+<div class="baxri-pagination"><button class="sp-secondary" disabled="" id="toolsPrev" type="button">← Previous</button><span aria-live="polite" id="toolsPageLabel"></span><button class="sp-secondary" id="toolsNext" type="button">Next →</button></div>
+</section>
+<div data-sponsor-slot="workflow" id="sponsorWorkflow"></div>
+<section aria-label="Discover useful AI tools and workflows" class="baxri-discovery-hub" id="discovery-hub">
+<div class="baxri-discovery-head"><div><div class="sp-kicker">YOUR SHORTLIST</div><h2>Good tools to start with</h2><p>A quick starting point from the Baxri directory.</p></div><a href="#directory">See all tools ↗</a></div>
+<div class="baxri-featured-tools" id="featuredTools"></div>
+<div class="baxri-discovery-lower">
+<div class="baxri-popular-workflows"><div class="baxri-mini-heading">Popular workflows</div><div class="baxri-workflow-chips" id="popularWorkflows"></div></div>
+<div class="baxri-recent-panel"><div class="baxri-mini-heading">Recently viewed</div><div class="baxri-recent-tools" id="recentTools"><span class="baxri-empty-mini">Tools you open will appear here.</span></div></div>
+</div>
+</section>
+<!-- VS Comparison -->
+<section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<h2 class="text-xl font-bold">Compare AI tools</h2>
+<p class="text-xs text-slate-500">Compare features, pricing context and practical fit.</p>
+</div>
+<div class="flex items-center gap-2">
+<label class="sr-only" for="vsLeft">First tool to compare</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm" id="vsLeft"></select>
+<span class="text-xs font-bold text-slate-400">VS</span>
+<label class="sr-only" for="vsRight">Second tool to compare</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm" id="vsRight"></select>
+</div>
+</div>
+<div class="overflow-x-auto" id="vsTable"></div>
+</section>
 <section class="sp-calculator" id="true-cost">
 <div class="sp-section-heading"><div><div class="sp-kicker">BAXRI TOOLS / 001</div><h2>AI Cost Calculator</h2><p>Estimate monthly AI tool costs using your own plan details.</p></div></div>
 <div class="sp-calc-grid">
@@ -1178,45 +1237,8 @@ header.sticky { position: sticky !important; }
         </button>
 </div>
 </section>
-<!-- Category discovery: ordered by initial global demand hypothesis -->
-<section class="sp-category-section" id="explore-categories">
-<div class="sp-category-heading"><div><div class="sp-kicker">EXPLORE BY NEED</div><h2>Explore AI by task</h2><p>Choose a category to discover tools for your work.</p></div><span class="sp-category-note">Explore by use case</span></div>
-<div class="sp-category-grid" id="categoryGrid"></div>
-</section>
-<!-- Directory -->
-<section class="space-y-4" id="directory">
-<div class="baxri-directory-head">
-<div><div class="sp-kicker">THE BAXRI TOOL INDEX</div><h2 class="text-2xl font-bold" id="directoryTitle">Explore AI tools</h2><p class="text-sm text-slate-500">Find a tool by name. Select any tool to see what it does and open its official website.</p></div>
-<span class="baxri-count-pill" id="resultMeta"></span>
-</div>
-<div aria-live="polite" class="baxri-tool-list" id="toolsGrid"></div>
-<div class="baxri-pagination"><button class="sp-secondary" disabled="" id="toolsPrev" type="button">← Previous</button><span aria-live="polite" id="toolsPageLabel"></span><button class="sp-secondary" id="toolsNext" type="button">Next →</button></div>
-</section>
-<div data-sponsor-slot="workflow" id="sponsorWorkflow"></div>
-<section aria-label="Discover useful AI tools and workflows" class="baxri-discovery-hub" id="discovery-hub">
-<div class="baxri-discovery-head"><div><div class="sp-kicker">YOUR SHORTLIST</div><h2>Good tools to start with</h2><p>A quick starting point from the Baxri directory.</p></div><a href="#directory">See all tools ↗</a></div>
-<div class="baxri-featured-tools" id="featuredTools"></div>
-<div class="baxri-discovery-lower">
-<div class="baxri-popular-workflows"><div class="baxri-mini-heading">Popular workflows</div><div class="baxri-workflow-chips" id="popularWorkflows"></div></div>
-<div class="baxri-recent-panel"><div class="baxri-mini-heading">Recently viewed</div><div class="baxri-recent-tools" id="recentTools"><span class="baxri-empty-mini">Tools you open will appear here.</span></div></div>
-</div>
-</section>
 <div data-sponsor-slot="closing" id="sponsorClosing"></div>
-<!-- VS Comparison -->
-<section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-<div>
-<h2 class="text-xl font-bold">Compare AI tools</h2>
-<p class="text-xs text-slate-500">Compare features, pricing context and practical fit.</p>
-</div>
-<div class="flex items-center gap-2">
-<label class="sr-only" for="vsLeft">First tool to compare</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm" id="vsLeft"></select>
-<span class="text-xs font-bold text-slate-400">VS</span>
-<label class="sr-only" for="vsRight">Second tool to compare</label><select class="rounded-lg bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-sm" id="vsRight"></select>
-</div>
-</div>
-<div class="overflow-x-auto" id="vsTable"></div>
-</section>
+<div data-sponsor-slot="directory" id="sponsorDirectory"></div>
 <!-- Reproducible benchmark lab -->
 <section class="rounded-2xl border border-blue-500/25 bg-blue-500/5 p-6 sm:p-8 space-y-3" id="research">
 <div class="text-xs font-bold tracking-wider text-blue-600 dark:text-blue-400">BAXRI RESEARCH / 001</div>
@@ -1238,7 +1260,6 @@ header.sticky { position: sticky !important; }
 <a class="text-blue-600 dark:text-blue-400 hover:underline" href="/benchmarks/results/">Verified Results →</a>
 </div>
 </section>
-<div data-sponsor-slot="directory" id="sponsorDirectory"></div>
 </main>
 <!-- Footer with Compliance Links -->
 <footer class="border-t border-slate-200 dark:border-slate-800 py-6 px-4 sm:px-6 text-xs text-slate-500">
