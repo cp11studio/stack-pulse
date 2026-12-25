@@ -478,6 +478,154 @@ body{background:var(--sp-bg)!important}
   footer > div > div { display: flex !important; flex-wrap: wrap !important; justify-content: center !important; gap: 10px 14px !important; }
   footer > div > div a { display: inline-block; }
 }
+/* Final mobile-only polish: compact header, restored hero visual, sponsor fit and cinematic active states. */
+@media (max-width: 760px) {
+  header.sticky > div {
+    display: grid !important;
+    grid-template-columns: 42px minmax(0, 1fr) !important;
+    grid-template-rows: 38px 38px !important;
+    align-items: center !important;
+    column-gap: 10px !important;
+    row-gap: 7px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 7px 12px 9px !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] {
+    grid-column: 1 !important; grid-row: 1 !important;
+    display: flex !important; width: 42px !important; height: 42px !important;
+    align-items: center !important; justify-content: flex-start !important;
+    visibility: visible !important; opacity: 1 !important;
+  }
+  header.sticky .baxri-header-logo {
+    display: block !important; visibility: visible !important; opacity: 1 !important;
+    width: 40px !important; height: 40px !important; max-width: 40px !important;
+    object-fit: contain !important; flex: 0 0 40px !important;
+  }
+  header.sticky > div > .baxri-nav { display: none !important; }
+  header.sticky > div > .flex.items-center.gap-2.shrink-0 {
+    grid-column: 2 !important; grid-row: 1 !important;
+    justify-self: end !important; gap: 5px !important; min-width: 0 !important;
+  }
+  #savedTabBtn, #themeBtn {
+    min-height: 34px !important; height: 34px !important;
+    padding: 5px 7px !important; font-size: 10px !important;
+    line-height: 1 !important; border-radius: 8px !important;
+  }
+  #baxriMenuToggle {
+    width: 36px !important; height: 36px !important; min-width: 36px !important;
+    flex: 0 0 36px !important; border-radius: 9px !important;
+  }
+  #baxriMenuToggle span { width: 16px !important; }
+  header.sticky > div > .header-search {
+    grid-column: 1 / -1 !important; grid-row: 2 !important;
+    display: block !important; width: 100% !important; max-width: none !important;
+    min-width: 0 !important; margin: 0 !important; justify-self: stretch !important;
+    flex: none !important;
+  }
+  header.sticky > div > .header-search input {
+    display: block !important; width: 100% !important; height: 38px !important;
+    min-height: 38px !important; padding: 7px 11px !important;
+    font-size: 12px !important; line-height: 1.2 !important; border-radius: 10px !important;
+  }
+
+  /* Keep the hero's companion visual on phones, but scale it to the narrow layout. */
+  .sp-hero-art {
+    display: grid !important; visibility: visible !important; opacity: 1 !important;
+    min-height: 178px !important; height: 178px !important; margin: 2px 0 0 !important;
+    overflow: visible !important;
+  }
+  .sp-signal-card {
+    display: block !important; visibility: visible !important; opacity: 1 !important;
+    width: min(210px, 70%) !important; max-width: 210px !important;
+    padding: 14px 16px !important; border-radius: 15px !important;
+    transform: none !important; margin: 0 auto !important;
+  }
+  .sp-signal-card strong { font-size: 23px !important; line-height: 1.02 !important; margin: 9px 0 11px !important; }
+  .sp-signal-label { font-size: 8px !important; }
+  .sp-signal-bars { height: 31px !important; gap: 3px !important; padding-bottom: 5px !important; }
+  .sp-signal-card small { margin-top: 7px !important; font-size: 8px !important; }
+  .sp-orbit { width: 170px !important; height: 170px !important; }
+  .sp-orbit-two { width: 210px !important; height: 210px !important; }
+  .sp-float-tag { padding: 6px 8px !important; font-size: 7px !important; letter-spacing: .07em !important; }
+  .sp-tag-top { top: 4% !important; right: 0 !important; }
+  .sp-tag-bottom { bottom: 2% !important; left: 0 !important; }
+  .sp-trust-line { margin-top: 20px !important; gap: 8px 12px !important; font-size: 8px !important; }
+
+  /* Tighten category filter chips without hiding or truncating their labels. */
+  .sp-category-pills { gap: 6px !important; margin-top: 4px !important; }
+  .sp-category-pills button {
+    min-height: 32px !important; padding: 6px 9px !important;
+    font-size: 10px !important; line-height: 1.15 !important;
+    border-radius: 999px !important;
+  }
+
+  /* Sponsor ticker/slide: prevent narrow vertical text wrapping and reduce footprint. */
+  .baxri-sponsor-ticker {
+    display: grid !important; grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important; min-width: 0 !important; min-height: 0 !important;
+    padding: 16px 14px !important; gap: 9px !important; border-radius: 15px !important;
+    background-size: cover !important; background-position: center !important;
+    overflow: hidden !important;
+  }
+  .baxri-sponsor-ticker .baxri-sponsor-copy {
+    display: flex !important; flex-direction: column !important;
+    width: 100% !important; max-width: 100% !important; min-width: 0 !important;
+    gap: 7px !important; overflow-wrap: break-word !important; word-break: normal !important;
+  }
+  .baxri-sponsor-ticker .baxri-sponsor-brand { display: flex !important; flex-direction: row !important; align-items: center !important; gap: 7px !important; }
+  .baxri-sponsor-ticker .baxri-sponsor-logo { width: 30px !important; height: 30px !important; flex: 0 0 30px !important; object-fit: contain !important; }
+  .baxri-sponsor-ticker .baxri-sponsor-eyebrow { font-size: 8px !important; letter-spacing: .12em !important; }
+  .baxri-sponsor-ticker h2 { width: 100% !important; max-width: 100% !important; font-size: 20px !important; line-height: 1.12 !important; overflow-wrap: normal !important; word-break: normal !important; }
+  .baxri-sponsor-ticker p { width: 100% !important; max-width: 100% !important; font-size: 11px !important; line-height: 1.4 !important; }
+  .baxri-sponsor-ticker .baxri-sponsor-cta { align-self: flex-start !important; margin-top: 3px !important; padding: 8px 11px !important; font-size: 11px !important; }
+}
+
+/* Premium cinematic electric-blue selected states for category filters and Use/primary actions. */
+.sp-category-pills button.bg-blue-600,
+#toolsGrid button.bg-blue-600,
+#toolsGrid a.bg-blue-600,
+button[data-state="active"],
+[aria-pressed="true"] {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  color: #fff !important;
+  border-color: #78d8ff !important;
+  background: linear-gradient(118deg,#0754d8 0%,#1679f5 42%,#2549d8 100%) !important;
+  box-shadow: 0 0 0 1px rgba(92,190,255,.42) inset,
+              0 0 12px rgba(31,126,255,.42),
+              0 0 27px rgba(27,91,255,.22) !important;
+  text-shadow: 0 1px 1px rgba(0,20,70,.35) !important;
+  transition: background .2s ease, box-shadow .22s ease, border-color .2s ease, transform .2s ease !important;
+}
+.sp-category-pills button.bg-blue-600::after,
+#toolsGrid button.bg-blue-600::after,
+#toolsGrid a.bg-blue-600::after,
+button[data-state="active"]::after,
+[aria-pressed="true"]::after {
+  content: "" !important;
+  position: absolute !important; z-index: -1 !important;
+  top: -60% !important; left: -65% !important; width: 42% !important; height: 220% !important;
+  transform: rotate(24deg) !important;
+  background: linear-gradient(90deg,transparent,rgba(255,255,255,.42),rgba(156,231,255,.18),transparent) !important;
+  animation: baxri-blue-light-sweep 2.8s ease-in-out infinite !important;
+  pointer-events: none !important;
+}
+.sp-category-pills button.bg-blue-600:active,
+#toolsGrid button.bg-blue-600:active,
+#toolsGrid a.bg-blue-600:active { transform: scale(.97) !important; }
+@keyframes baxri-blue-light-sweep {
+  0%, 18% { left: -65%; opacity: 0; }
+  35% { opacity: .9; }
+  65%, 100% { left: 125%; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-category-pills button.bg-blue-600::after,
+  #toolsGrid button.bg-blue-600::after,
+  #toolsGrid a.bg-blue-600::after { animation: none !important; }
+}
+
 </style>
 
 </head>
