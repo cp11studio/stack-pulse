@@ -374,6 +374,112 @@ body{background:var(--sp-bg)!important}
 </style>
 <link href="https://baxri.com/" rel="canonical"/><script defer src="/assets/baxri-analytics.js"></script>
 <link rel="stylesheet" href="/assets/responsive-overrides.css">
+
+<style id="baxri-home-mobile-refinements">
+/* Homepage-only responsive corrections. Desktop layout is intentionally untouched. */
+@media (max-width: 760px) {
+  header.sticky > div {
+    display: grid !important;
+    grid-template-columns: auto minmax(0,1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 12px !important;
+    row-gap: 10px !important;
+    height: auto !important;
+    padding: 10px 16px 12px !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+  }
+  header.sticky > div > .baxri-nav { display: none !important; }
+  header.sticky > div > .header-search {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 50% !important;
+    max-width: 50% !important;
+    min-width: 0 !important;
+    justify-self: start;
+    flex: none !important;
+  }
+  header.sticky > div > .header-search input {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 9px 12px !important;
+    font-size: 13px !important;
+  }
+  header.sticky > div > .flex.items-center.gap-2.shrink-0 {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    gap: 7px !important;
+  }
+  #savedTabBtn, #themeBtn {
+    padding: 8px 9px !important;
+    font-size: 11px !important;
+    white-space: nowrap;
+  }
+  #baxriMenuToggle { width: 42px !important; height: 42px !important; }
+
+  /* Compact category filters without changing their functionality. */
+  .sp-category-pills { gap: 6px !important; margin-top: 5px !important; }
+  .sp-category-pills button {
+    padding: 6px 10px !important;
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+    border-radius: 999px !important;
+  }
+
+  /* Reduce the vertical footprint of the workflow finder. */
+  .baxri-workflow-panel { padding: 16px !important; border-radius: 17px !important; }
+  .baxri-workflow-heading { margin-bottom: 13px !important; gap: 12px !important; }
+  .baxri-workflow-heading h2 { font-size: 22px !important; margin: 5px 0 6px !important; }
+  .baxri-workflow-heading p { font-size: 12px !important; line-height: 1.5 !important; margin-bottom: 0 !important; }
+  .baxri-finder-controls { padding: 14px !important; gap: 11px !important; }
+  .baxri-finder-controls label { font-size: 12px !important; gap: 6px !important; }
+  .baxri-finder-controls select { min-height: 42px !important; padding: 9px 11px !important; font-size: 13px !important; }
+  #buildWorkflowBtn, .baxri-finder-controls button { min-height: 44px !important; padding: 10px 14px !important; font-size: 13px !important; }
+
+  /* Compact calculator while retaining all inputs and results. */
+  .sp-calculator { padding: 16px !important; border-radius: 18px !important; }
+  .sp-section-heading { margin-bottom: 14px !important; gap: 10px !important; }
+  .sp-section-heading h2 { font-size: 23px !important; margin: 4px 0 !important; }
+  .sp-section-heading p { font-size: 12px !important; margin-bottom: 0 !important; }
+  .sp-calc-inputs, .sp-calc-results { padding: 13px !important; }
+  .sp-field-grid { gap: 10px !important; }
+  .sp-field-grid label { font-size: 10px !important; }
+  .sp-field-grid input { padding: 9px !important; font-size: 12px !important; }
+
+  /* Prevent sponsor creatives from squeezing text into narrow vertical columns. */
+  .baxri-sponsor-cinema, .baxri-sponsor-editorial, .baxri-sponsor-offer, .baxri-sponsor-category {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    padding: 20px 16px !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+  }
+  .baxri-sponsor-copy { width: 100% !important; max-width: 100% !important; min-width: 0 !important; }
+  .baxri-sponsor-brand { display: flex !important; flex-direction: row !important; align-items: center !important; gap: 8px !important; }
+  .baxri-sponsor-logo { width: 38px !important; height: 38px !important; flex: 0 0 38px !important; }
+  .baxri-sponsor-cinema h2, .baxri-sponsor-editorial h2, .baxri-sponsor-offer h2, .baxri-sponsor-category h2 {
+    max-width: 100% !important; font-size: clamp(21px, 6vw, 28px) !important; line-height: 1.12 !important; overflow-wrap: anywhere !important;
+  }
+  .baxri-sponsor-cinema p, .baxri-sponsor-editorial p, .baxri-sponsor-offer p, .baxri-sponsor-category p {
+    max-width: 100% !important; font-size: 12px !important; line-height: 1.5 !important;
+  }
+  .baxri-sponsor-editorial:after { width: 100% !important; opacity: .18 !important; }
+  .baxri-sponsor-label { top: 10px !important; right: 10px !important; }
+  .baxri-sponsor-cta { display: inline-flex !important; max-width: 100% !important; margin-top: 8px !important; }
+
+  /* Footer legal documents are direct links; no separate Summary buttons. */
+  footer > div > div { display: flex !important; flex-wrap: wrap !important; justify-content: center !important; gap: 10px 14px !important; }
+  footer > div > div a { display: inline-block; }
+}
+</style>
+
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors min-h-screen flex flex-col">
 <!-- Header -->
@@ -397,7 +503,7 @@ body{background:var(--sp-bg)!important}
 <button aria-label="Open navigation menu" aria-controls="baxri-mobile-menu" aria-expanded="false" class="baxri-menu-toggle" id="baxriMenuToggle" type="button"><span></span><span></span><span></span></button>
 </div>
 </div>
-<nav aria-label="Mobile navigation" class="baxri-mobile-menu" hidden id="baxri-mobile-menu"><a href="#workflow-studio">Workflows</a><a href="#directory">AI tools</a><a href="#true-cost">Cost</a><a href="#research">Research</a><a href="/insights/">Insights</a><a href="/advertise/">Advertise</a><a href="/submit-tool/">Submit Your AI Tool</a><a href="/partnerships/">Affiliate &amp; Partnerships</a><a href="/contact/">Contact Us</a> <a href="/insights/">Insights</a></nav>
+<nav aria-label="Mobile navigation" class="baxri-mobile-menu" hidden id="baxri-mobile-menu"><a href="#workflow-studio">Workflows</a><a href="#directory">AI tools</a><a href="#true-cost">Cost</a><a href="#research">Research</a><a href="/insights/">Insights</a><a href="/advertise/">Advertise</a><a href="/submit-tool/">Submit Your AI Tool</a><a href="/partnerships/">Affiliate &amp; Partnerships</a><a href="/contact/">Contact Us</a></nav>
 </header>
 <a class="sp-skip-link" href="#main-content">Skip to main content</a>
 <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 space-y-10" id="main-content">
@@ -573,9 +679,9 @@ body{background:var(--sp-bg)!important}
 <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
 <span>© Baxri. All rights reserved.</span>
 <div class="flex gap-4">
-<a class="hover:underline" href="/contact/">Contact Us</a> <a class="hover:underline" href="/insights/">Insights</a> <a class="hover:underline" href="/privacy/">Privacy Policy</a> <button aria-label="Open privacy summary" class="hover:underline" data-doc="privacy">Summary</button>
-<a class="hover:underline" href="/advertise/">Advertise</a> <a class="hover:underline" href="/affiliate-disclosure/">Affiliate Disclosure</a> <button aria-label="Open affiliate disclosure summary" class="hover:underline" data-doc="disclosure">Summary</button>
-<a class="hover:underline" href="/terms/">Terms</a> <button aria-label="Open terms summary" class="hover:underline" data-doc="terms">Summary</button>
+<a class="hover:underline" href="/contact/">Contact Us</a> <a class="hover:underline" href="/insights/">Insights</a> <a class="hover:underline" href="/privacy/">Privacy Policy</a>
+<a class="hover:underline" href="/advertise/">Advertise</a> <a class="hover:underline" href="/affiliate-disclosure/">Affiliate Disclosure</a>
+<a class="hover:underline" href="/terms/">Terms</a>
 </div>
 </div>
 </footer>
