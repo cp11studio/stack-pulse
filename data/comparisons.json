@@ -1,9 +1,8 @@
 [
   {
     "slug": "cursor-vs-copilot",
-    "title": "Cursor vs GitHub Copilot (2026)",
+    "title": "Cursor vs GitHub Copilot ()",
     "category": "Coding",
-    "updated": "December 2026",
     "summary": "Multi-file repo context and diff UX compared for solo builders and lean teams.",
     "toolA": {
       "name": "Cursor Editor",
@@ -33,7 +32,6 @@
     "slug": "perplexity-vs-chatgpt",
     "title": "Perplexity vs ChatGPT for Research",
     "category": "Research",
-    "updated": "December 2026",
     "summary": "Citation accuracy, speed, and workflow fit for market briefs and daily fact-checking.",
     "toolA": {
       "name": "Perplexity",
@@ -63,7 +61,6 @@
     "slug": "descript-vs-runway",
     "title": "Descript vs Runway for Creators",
     "category": "Video",
-    "updated": "December 2026",
     "summary": "Text-based editing versus generative B-roll and motion control for short-form video.",
     "toolA": {
       "name": "Descript",
