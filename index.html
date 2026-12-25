@@ -626,6 +626,122 @@ button[data-state="active"]::after,
   #toolsGrid a.bg-blue-600::after { animation: none !important; }
 }
 
+/* Explicit mobile logo restoration: reserve a real first-column box and force the image to paint. */
+@media (max-width: 760px) {
+  header.sticky > div > a[aria-label="Baxri home"] {
+    grid-column: 1 !important; grid-row: 1 !important;
+    display: flex !important; visibility: visible !important; opacity: 1 !important;
+    position: relative !important; z-index: 5 !important;
+    width: 42px !important; min-width: 42px !important; max-width: 42px !important;
+    height: 42px !important; min-height: 42px !important;
+    align-items: center !important; justify-content: center !important;
+    overflow: visible !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] img.baxri-header-logo {
+    display: block !important; visibility: visible !important; opacity: 1 !important;
+    position: static !important; width: 40px !important; height: 40px !important;
+    min-width: 40px !important; min-height: 40px !important; max-width: 40px !important;
+    object-fit: contain !important; object-position: center !important;
+    flex: 0 0 40px !important;
+  }
+}
+</style>
+
+
+<style id="baxri-global-menu-and-mobile-logo-fix">
+/* One consistent expandable navigation menu on phones, tablets and desktop. */
+.baxri-menu-toggle {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 40px !important;
+  width: 40px !important;
+  height: 40px !important;
+}
+header.sticky > div > .baxri-nav { display: none !important; }
+.baxri-mobile-menu[hidden] { display: none !important; }
+header.sticky > nav.baxri-mobile-menu:not([hidden]) {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  width: min(100%, 1280px) !important;
+  margin: 0 auto !important;
+  padding: 14px 24px 18px !important;
+  border-top: 1px solid var(--sp-line) !important;
+  background: #0b1018 !important;
+}
+.baxri-mobile-menu a {
+  display: flex !important;
+  align-items: center !important;
+  min-width: 0 !important;
+  min-height: 42px !important;
+  padding: 10px 13px !important;
+  border: 1px solid var(--sp-line) !important;
+  border-radius: 10px !important;
+  color: #dce7f6 !important;
+  text-decoration: none !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+}
+.baxri-mobile-menu a:hover,
+.baxri-mobile-menu a:focus-visible {
+  color: #fff !important;
+  border-color: #78d8ff !important;
+  background: linear-gradient(115deg, rgba(7,84,216,.32), rgba(22,121,245,.18)) !important;
+  box-shadow: 0 0 14px rgba(31,126,255,.2) !important;
+  outline: none !important;
+}
+/* Ensure the existing brand asset is painted in the phone header. */
+header.sticky > div > a[aria-label="Baxri home"] {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  flex: 0 0 42px !important;
+  width: 42px !important;
+  min-width: 42px !important;
+  height: 42px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+  z-index: 6 !important;
+}
+header.sticky > div > a[aria-label="Baxri home"] img.baxri-header-logo {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+@media (min-width: 761px) {
+  header.sticky > div { gap: 14px !important; }
+  header.sticky > div > .header-search { flex: 1 1 auto !important; max-width: 520px !important; min-width: 160px !important; }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  header.sticky > nav.baxri-mobile-menu:not([hidden]) { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+}
+@media (max-width: 760px) {
+  header.sticky > div {
+    display: grid !important;
+    grid-template-columns: 42px minmax(0,1fr) !important;
+    grid-template-rows: 38px 38px !important;
+    align-items: center !important;
+    column-gap: 10px !important;
+    row-gap: 7px !important;
+    padding: 7px 12px 9px !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] { grid-column: 1 !important; grid-row: 1 !important; }
+  header.sticky > div > .flex.items-center.gap-2.shrink-0 { grid-column: 2 !important; grid-row: 1 !important; justify-self: end !important; gap: 5px !important; }
+  header.sticky > div > .header-search { grid-column: 1 / -1 !important; grid-row: 2 !important; width: 100% !important; max-width: none !important; min-width: 0 !important; margin: 0 !important; }
+  header.sticky > nav.baxri-mobile-menu:not([hidden]) { grid-template-columns: repeat(2,minmax(0,1fr)) !important; padding: 10px 12px 14px !important; }
+  .baxri-mobile-menu a { min-height: 38px !important; padding: 9px 10px !important; font-size: 12px !important; }
+}
+@media (max-width: 380px) {
+  header.sticky > nav.baxri-mobile-menu:not([hidden]) { grid-template-columns: 1fr !important; }
+}
 </style>
 
 </head>
