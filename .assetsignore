@@ -1,0 +1,17 @@
+
+**/node_modules
+**/.git
+**/.wrangler
+.git
+node_modules
+.wrangler
+.nvmrc
+.gitignore
+wrangler.jsonc
+package.json
+package-lock.json
+bun.lock
+bun.lockb
+scripts/
+content/articles/README.md
+.assetsignore
