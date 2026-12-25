@@ -876,6 +876,128 @@ header.sticky { position: sticky !important; }
 }
 </style>
 
+
+
+<style id="baxri-mobile-header-authoritative-fix">
+/* Authoritative phone header layout. Flex ordering avoids conflicting legacy grid rules. */
+@media (max-width: 760px) {
+  header.sticky > div {
+    display: flex !important;
+    flex-flow: row wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    column-gap: 8px !important;
+    row-gap: 8px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 8px 12px 10px !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] {
+    order: 1 !important;
+    display: flex !important;
+    flex: 0 0 42px !important;
+    width: 42px !important;
+    min-width: 42px !important;
+    max-width: 42px !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 2 !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] img.baxri-header-logo {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    flex: 0 0 40px !important;
+    width: 40px !important;
+    min-width: 40px !important;
+    max-width: 40px !important;
+    height: 40px !important;
+    min-height: 40px !important;
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+  header.sticky > div > .baxri-nav { display: none !important; }
+  header.sticky > div > .flex.items-center.gap-2.shrink-0 {
+    order: 2 !important;
+    display: flex !important;
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 5px !important;
+  }
+  #savedTabBtn, #themeBtn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    padding: 5px 7px !important;
+    margin: 0 !important;
+    font-size: 10px !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+  }
+  #baxriMenuToggle {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 36px !important;
+    width: 36px !important;
+    min-width: 36px !important;
+    max-width: 36px !important;
+    height: 36px !important;
+    min-height: 36px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 3 !important;
+  }
+  #baxriMenuToggle span {
+    display: block !important;
+    width: 16px !important;
+    height: 2px !important;
+    flex: 0 0 2px !important;
+  }
+  header.sticky > div > .header-search {
+    order: 3 !important;
+    display: block !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  header.sticky > div > .header-search input {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    padding: 7px 11px !important;
+    font-size: 12px !important;
+    line-height: 1.2 !important;
+  }
+}
+</style>
+
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors min-h-screen flex flex-col">
 <!-- Header -->
