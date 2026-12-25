@@ -1,9 +1,8 @@
 {
-  "verifiedOn": "2026-12-20",
-  "methodology": "Research snapshot dated 20 December 2026. Tool capabilities and free/paid plan claims are taken from official vendor product, help or pricing pages. Market-demand statements use explicitly attributed independent marketplace/audience evidence where available. Free means a published free tier or free core product, not unlimited use. Trial-only, usage-based and self-hosted options are labelled. Regional pricing, tax, billing cadence and feature availability may differ. Recheck source before purchase. Expansion pass (20 December 2026): listings were screened against official vendor product/pricing/documentation URLs. Where a stable current quota or price could not be established, the entry explicitly says to verify rather than invent a number. Free access is distinguished from trials, open-source software, hosted usage and paid API consumption. This is a curated discovery catalogue, not a claim that every vendor feature, plan or regional checkout has been exhaustively audited. Further breadth pass: 45 additional named products/frameworks were added with official product/pricing/documentation links. Exact numeric prices/quotas are only shown where verified in the specific listing; otherwise the listing explicitly directs users to current vendor terms. Product availability and regional access must be reconfirmed before publication. Source-date clarification: 2026-12-20 records when this catalogue snapshot was assembled and official source links were attached; it does not guarantee that every numeric price, plan quota, regional checkout or feature was independently re-tested that day. Each record carries an explicit pricingVerification note. Listings with broad or uncertain pricing language are intentionally not presented as exact price claims.",
+  "methodology": "Research snapshot dated . Tool capabilities and free/paid plan claims are taken from official vendor product, help or pricing pages. Market-demand statements use explicitly attributed independent marketplace/audience evidence where available. Free means a published free tier or free core product, not unlimited use. Trial-only, usage-based and self-hosted options are labelled. Regional pricing, tax, billing cadence and feature availability may differ. Recheck source before purchase. Expansion pass (): listings were screened against official vendor product/pricing/documentation URLs. Where a stable current quota or price could not be established, the entry explicitly says to verify rather than invent a number. Free access is distinguished from trials, open-source software, hosted usage and paid API consumption. This is a curated discovery catalogue, not a claim that every vendor feature, plan or regional checkout has been exhaustively audited. Further breadth pass: 45 additional named products/frameworks were added with official product/pricing/documentation links. Exact numeric prices/quotas are only shown where verified in the specific listing; otherwise the listing explicitly directs users to current vendor terms. Product availability and regional access must be reconfirmed before publication. Source-date clarification: records when this catalogue snapshot was assembled and official source links were attached; it does not guarantee that every numeric price, plan quota, regional checkout or feature was independently re-tested that day. Each record carries an explicit pricingVerification note. Listings with broad or uncertain pricing language are intentionally not presented as exact price claims.",
   "categories": {
     "ai-assistants-chatbots": {
-      "demandSignal": "Comscore's US desktop and mobile audience analysis found AI assistants were the largest measured AI category in March 2025. OpenAI's 2026 product announcement also described strong everyday adoption for writing, learning, image creation and problem-solving.",
+      "demandSignal": "Comscore's US desktop and mobile audience analysis found AI assistants were the largest measured AI category in . OpenAI's product announcement also described strong everyday adoption for writing, learning, image creation and problem-solving.",
       "demandSource": [
         {
           "label": "Comscore: AI tool category engagement",
@@ -24,10 +23,8 @@
           "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
           "sourceLabel": "Official Free Tier FAQ",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Perplexity",
@@ -38,10 +35,8 @@
           "source": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
           "sourceLabel": "Official plan comparison",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Claude",
@@ -52,10 +47,8 @@
           "source": "https://www.anthropic.com/pricing",
           "sourceLabel": "Official plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; checkout may be localized",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Google Gemini",
@@ -66,10 +59,8 @@
           "source": "https://one.google.com/about/google-ai-plans/",
           "sourceLabel": "Official Google AI plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional Google One pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Microsoft Copilot",
@@ -80,10 +71,8 @@
           "source": "https://www.microsoft.com/en-in/microsoft-365-copilot/pricing",
           "sourceLabel": "Official India plans",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India and other regional pages",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Grok",
@@ -94,10 +83,8 @@
           "source": "https://x.ai/",
           "sourceLabel": "Official xAI product information",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional subscription availability",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "DeepSeek",
@@ -108,10 +95,8 @@
           "source": "https://api-docs.deepseek.com/quick_start/pricing",
           "sourceLabel": "Official API pricing",
           "type": "Free consumer access / paid API",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; service access may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Meta AI",
@@ -122,10 +107,8 @@
           "source": "https://www.meta.ai/",
           "sourceLabel": "Official product",
           "type": "Free core / regional",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Country and app availability vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Mistral Le Chat",
@@ -136,10 +119,8 @@
           "source": "https://mistral.ai/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; regional tax may apply",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Poe",
@@ -150,10 +131,8 @@
           "source": "https://poe.com/about",
           "sourceLabel": "Official product and subscription information",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional app-store and web billing may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "You.com",
@@ -164,10 +143,8 @@
           "source": "https://you.com/",
           "sourceLabel": "Official product",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional availability varies",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "HuggingChat",
@@ -178,10 +155,8 @@
           "source": "https://huggingface.co/pricing",
           "sourceLabel": "Official Hugging Face pricing",
           "type": "Free access / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; compute costs vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Character.AI",
@@ -192,10 +167,8 @@
           "source": "https://character.ai/",
           "sourceLabel": "Official product",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional availability and age eligibility",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Genspark",
@@ -206,10 +179,8 @@
           "source": "https://www.genspark.ai/",
           "sourceLabel": "Official product",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Manus",
@@ -220,24 +191,22 @@
           "source": "https://manus.im/",
           "sourceLabel": "Official product",
           "type": "Trial / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Choose an assistant by task, not leaderboard score: general work, source-backed search, coding, or long-form analysis have different strengths. Verify important claims against primary sources."
     },
     "coding-development": {
-      "demandSignal": "Upwork's 2026 in-demand skills report found AI-related skills grew 109% year over year; AI integration grew 178%, and AI chatbot development grew 71%. Its September marketplace report also highlighted demand for AI SaaS and agent developers.",
+      "demandSignal": "Upwork's in-demand skills report found AI-related skills grew 109% year over year; AI integration grew 178%, and AI chatbot development grew 71%. Its September marketplace report also highlighted demand for AI SaaS and agent developers.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         },
         {
-          "label": "Upwork: September 2026 hiring insights",
-          "url": "https://www.upwork.com/research/upwork-monthly-hiring-insights-september-2026"
+          "label": "Upwork: hiring insights",
+          "url": "https://www.upwork.com/research/upwork-monthly-hiring-insights-september-"
         }
       ],
       "tools": [
@@ -250,10 +219,8 @@
           "source": "https://github.com/features/copilot/plans",
           "sourceLabel": "Official plans & pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Cursor",
@@ -264,10 +231,8 @@
           "source": "https://cursor.com/en-US/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Windsurf",
@@ -278,10 +243,8 @@
           "source": "https://windsurf.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD and regional checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Claude Code",
@@ -292,10 +255,8 @@
           "source": "https://www.anthropic.com/pricing",
           "sourceLabel": "Official plans",
           "type": "Paid / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional subscription and API billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Amazon Q Developer",
@@ -306,10 +267,8 @@
           "source": "https://aws.amazon.com/q/developer/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "AWS regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "JetBrains AI",
@@ -320,10 +279,8 @@
           "source": "https://www.jetbrains.com/ai/",
           "sourceLabel": "Official product and plans",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Zed",
@@ -334,10 +291,8 @@
           "source": "https://zed.dev/pricing",
           "sourceLabel": "Official pricing",
           "type": "Free editor / paid AI",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; provider API fees may apply",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Cline",
@@ -348,10 +303,8 @@
           "source": "https://docs.cline.bot/",
           "sourceLabel": "Official documentation",
           "type": "Open-source / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; provider billing varies",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Aider",
@@ -362,10 +315,8 @@
           "source": "https://aider.chat/docs/",
           "sourceLabel": "Official documentation",
           "type": "Open-source / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Continue",
@@ -376,10 +327,8 @@
           "source": "https://docs.continue.dev/",
           "sourceLabel": "Official documentation",
           "type": "Open-source / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Replit",
@@ -390,10 +339,8 @@
           "source": "https://replit.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Bolt.new",
@@ -404,10 +351,8 @@
           "source": "https://bolt.new/",
           "sourceLabel": "Official product",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "OpenAI Codex",
@@ -418,10 +363,8 @@
           "source": "https://chatgpt.com/pricing/",
           "sourceLabel": "Official plans",
           "type": "Paid plan / limited access",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "CodeRabbit",
@@ -432,10 +375,8 @@
           "source": "https://www.coderabbit.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Augment Code",
@@ -446,16 +387,14 @@
           "source": "https://www.augmentcode.com/",
           "sourceLabel": "Official product",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional / contract pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Test both tools on the same real task: multi-file change, debugging, and code review. Measure accepted suggestions, time saved, context quality and any usage overage—not just completion speed."
     },
     "writing-content": {
-      "demandSignal": "Writing remains a broad everyday AI workflow. OpenAI's 2026 global Go announcement cited writing among common everyday tasks; Grammarly publishes a free writing plan with a limited AI prompt allowance.",
+      "demandSignal": "Writing remains a broad everyday AI workflow. OpenAI's global Go announcement cited writing among common everyday tasks; Grammarly publishes a free writing plan with a limited AI prompt allowance.",
       "demandSource": [
         {
           "label": "OpenAI: ChatGPT Go global launch",
@@ -476,10 +415,8 @@
           "source": "https://www.grammarly.com/plans?product=service",
           "sourceLabel": "Official plans & pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ChatGPT",
@@ -490,10 +427,8 @@
           "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
           "sourceLabel": "Official Free Tier FAQ",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Jasper",
@@ -504,10 +439,8 @@
           "source": "https://www.jasper.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; taxes may apply",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Copy.ai",
@@ -518,10 +451,8 @@
           "source": "https://www.copy.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Writesonic",
@@ -532,10 +463,8 @@
           "source": "https://writesonic.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "QuillBot",
@@ -546,10 +475,8 @@
           "source": "https://quillbot.com/premium",
           "sourceLabel": "Official Premium plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Wordtune",
@@ -560,10 +487,8 @@
           "source": "https://www.wordtune.com/plans",
           "sourceLabel": "Official plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Rytr",
@@ -574,10 +499,8 @@
           "source": "https://rytr.me/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; taxes may apply",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Sudowrite",
@@ -588,10 +511,8 @@
           "source": "https://sudowrite.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Anyword",
@@ -602,10 +523,8 @@
           "source": "https://www.anyword.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; taxes may apply",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Frase",
@@ -616,10 +535,8 @@
           "source": "https://www.frase.io/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Notion AI",
@@ -630,10 +547,8 @@
           "source": "https://www.notion.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / limited trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "LanguageTool",
@@ -644,10 +559,8 @@
           "source": "https://languagetool.org/premium",
           "sourceLabel": "Official Premium plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Hemingway Editor",
@@ -658,10 +571,8 @@
           "source": "https://hemingwayapp.com/",
           "sourceLabel": "Official product",
           "type": "Free core / paid features",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ProWritingAid",
@@ -672,20 +583,18 @@
           "source": "https://prowritingaid.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Use a writing assistant to improve a draft, not to publish unverified claims. Check factual accuracy, originality, brand voice and disclosure requirements before publishing."
     },
     "image-design": {
-      "demandSignal": "Upwork's 2026 report recorded 95% year-over-year growth in AI image generation and editing skills. Canva's official India pricing page lists a free plan with limited AI allowance; Adobe offers Firefly Free with limited daily generations.",
+      "demandSignal": "Upwork's report recorded 95% year-over-year growth in AI image generation and editing skills. Canva's official India pricing page lists a free plan with limited AI allowance; Adobe offers Firefly Free with limited daily generations.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ],
       "tools": [
@@ -698,10 +607,8 @@
           "source": "https://www.canva.com/en_in/pricing/",
           "sourceLabel": "Official India pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Adobe Firefly",
@@ -712,10 +619,8 @@
           "source": "https://www.adobe.com/in/products/firefly.html",
           "sourceLabel": "Official India plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Midjourney",
@@ -726,10 +631,8 @@
           "source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
           "sourceLabel": "Official plan comparison",
           "type": "Paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Ideogram",
@@ -740,10 +643,8 @@
           "source": "https://ideogram.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Leonardo AI",
@@ -754,10 +655,8 @@
           "source": "https://leonardo.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Recraft",
@@ -768,10 +667,8 @@
           "source": "https://www.recraft.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Krea",
@@ -782,10 +679,8 @@
           "source": "https://www.krea.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Black Forest Labs FLUX",
@@ -796,10 +691,8 @@
           "source": "https://docs.bfl.ai/",
           "sourceLabel": "Official API documentation",
           "type": "Open weights / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; model license varies",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Stable Diffusion",
@@ -810,10 +703,8 @@
           "source": "https://platform.stability.ai/pricing",
           "sourceLabel": "Official API pricing",
           "type": "Open models / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; license-specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Playground",
@@ -824,10 +715,8 @@
           "source": "https://playground.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Magnific",
@@ -838,10 +727,8 @@
           "source": "https://magnific.ai/",
           "sourceLabel": "Official product and plans",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Google ImageFX",
@@ -852,10 +739,8 @@
           "source": "https://labs.google/fx/",
           "sourceLabel": "Official Google Labs",
           "type": "Free experimental / regional",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Country availability varies",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Picsart",
@@ -866,10 +751,8 @@
           "source": "https://picsart.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/app-store billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Fotor",
@@ -880,10 +763,8 @@
           "source": "https://www.fotor.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Clipdrop",
@@ -894,10 +775,8 @@
           "source": "https://clipdrop.co/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Compare output rights, commercial-use terms, editing control, watermark/export restrictions and the number of usable outputs—not just image quality."
@@ -924,10 +803,8 @@
           "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
           "sourceLabel": "Official Free Tier FAQ",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Canva",
@@ -938,10 +815,8 @@
           "source": "https://www.canva.com/en_in/pricing/",
           "sourceLabel": "Official India pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Notion",
@@ -952,10 +827,8 @@
           "source": "https://www.notion.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Google Workspace",
@@ -966,10 +839,8 @@
           "source": "https://workspace.google.com/pricing.html",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Microsoft 365",
@@ -980,10 +851,8 @@
           "source": "https://www.microsoft.com/en-in/microsoft-365/buy/compare-all-microsoft-365-products",
           "sourceLabel": "Official India plan comparison",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India pricing page",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Gamma",
@@ -994,10 +863,8 @@
           "source": "https://gamma.app/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Beautiful.ai",
@@ -1008,10 +875,8 @@
           "source": "https://www.beautiful.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Otter.ai",
@@ -1022,10 +887,8 @@
           "source": "https://otter.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Fireflies.ai",
@@ -1036,10 +899,8 @@
           "source": "https://fireflies.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Fathom",
@@ -1050,10 +911,8 @@
           "source": "https://fathom.video/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ClickUp",
@@ -1064,10 +923,8 @@
           "source": "https://clickup.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Asana",
@@ -1078,10 +935,8 @@
           "source": "https://asana.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Slack AI",
@@ -1092,10 +947,8 @@
           "source": "https://slack.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / bundled",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Zoom AI Companion",
@@ -1106,10 +959,8 @@
           "source": "https://www.zoom.com/en/products/ai-assistant/",
           "sourceLabel": "Official product and plan details",
           "type": "Bundled / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Todoist",
@@ -1120,24 +971,22 @@
           "source": "https://todoist.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "A productivity tool should fit the existing workflow. Check export formats, collaboration, file limits, privacy controls and whether AI usage is shared across features."
     },
     "video-generation-editing": {
-      "demandSignal": "Upwork reported AI video generation and editing skills grew 329% year over year in its 2026 in-demand skills report. In September 2026, AI video became its most-searched AI-related marketplace term.",
+      "demandSignal": "Upwork reported AI video generation and editing skills grew 329% year over year in its in-demand skills report. In , AI video became its most-searched AI-related marketplace term.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         },
         {
-          "label": "Upwork: September 2026 hiring insights",
-          "url": "https://www.upwork.com/research/upwork-monthly-hiring-insights-september-2026"
+          "label": "Upwork: hiring insights",
+          "url": "https://www.upwork.com/research/upwork-monthly-hiring-insights-september-"
         }
       ],
       "tools": [
@@ -1150,10 +999,8 @@
           "source": "https://www.adobe.com/in/products/firefly.html",
           "sourceLabel": "Official India plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Runway",
@@ -1164,10 +1011,8 @@
           "source": "https://runwayml.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Kling AI",
@@ -1178,10 +1023,8 @@
           "source": "https://klingai.com/",
           "sourceLabel": "Official product and membership",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional availability and billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Google Flow",
@@ -1192,10 +1035,8 @@
           "source": "https://one.google.com/about/google-ai-plans/",
           "sourceLabel": "Official Google AI plans",
           "type": "Paid / limited access",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Pika",
@@ -1206,10 +1047,8 @@
           "source": "https://pika.art/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Luma Dream Machine",
@@ -1220,10 +1059,8 @@
           "source": "https://lumalabs.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "HeyGen",
@@ -1234,10 +1071,8 @@
           "source": "https://www.heygen.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Synthesia",
@@ -1248,10 +1083,8 @@
           "source": "https://www.synthesia.io/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "CapCut",
@@ -1262,10 +1095,8 @@
           "source": "https://www.capcut.com/",
           "sourceLabel": "Official product",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/app-store pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Descript",
@@ -1276,10 +1107,8 @@
           "source": "https://www.descript.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "D-ID",
@@ -1290,10 +1119,8 @@
           "source": "https://www.d-id.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "InVideo AI",
@@ -1304,10 +1131,8 @@
           "source": "https://invideo.io/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "VEED",
@@ -1318,10 +1143,8 @@
           "source": "https://www.veed.io/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "OpusClip",
@@ -1332,16 +1155,14 @@
           "source": "https://www.opus.pro/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Video tools are especially sensitive to credit burn. Compare cost per finished usable second, generation retries, resolution, watermark, commercial rights and export limits before choosing."
     },
     "ai-search-research": {
-      "demandSignal": "Comscore's March 2025 US audience analysis found AI assistants had the largest measured AI category engagement. Perplexity's current official help page describes a free Standard tier with practically unlimited basic searches but limited Pro Search and research features.",
+      "demandSignal": "Comscore's US audience analysis found AI assistants had the largest measured AI category engagement. Perplexity's current official help page describes a free Standard tier with practically unlimited basic searches but limited Pro Search and research features.",
       "demandSource": [
         {
           "label": "Comscore: AI tool category engagement",
@@ -1358,10 +1179,8 @@
           "source": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
           "sourceLabel": "Official plan comparison",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ChatGPT",
@@ -1372,10 +1191,8 @@
           "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
           "sourceLabel": "Official Free Tier FAQ",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Google Search AI features",
@@ -1386,10 +1203,8 @@
           "source": "https://support.google.com/websearch/",
           "sourceLabel": "Official Search Help",
           "type": "Free core / regional",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Country and language availability",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "You.com",
@@ -1400,10 +1215,8 @@
           "source": "https://you.com/",
           "sourceLabel": "Official product",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional availability",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Elicit",
@@ -1414,10 +1227,8 @@
           "source": "https://elicit.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Consensus",
@@ -1428,10 +1239,8 @@
           "source": "https://consensus.app/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ResearchRabbit",
@@ -1442,10 +1251,8 @@
           "source": "https://www.researchrabbit.ai/",
           "sourceLabel": "Official product",
           "type": "Free core",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Connected Papers",
@@ -1456,10 +1263,8 @@
           "source": "https://www.connectedpapers.com/about",
           "sourceLabel": "Official product information",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/institutional",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Semantic Scholar",
@@ -1470,10 +1275,8 @@
           "source": "https://www.semanticscholar.org/product/api",
           "sourceLabel": "Official API information",
           "type": "Free core / API limits",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "NotebookLM",
@@ -1484,10 +1287,8 @@
           "source": "https://one.google.com/about/google-ai-plans/",
           "sourceLabel": "Official Google AI plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional availability",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Exa",
@@ -1498,10 +1299,8 @@
           "source": "https://exa.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Usage-based / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; taxes may apply",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Tavily",
@@ -1512,10 +1311,8 @@
           "source": "https://tavily.com/#pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Glean",
@@ -1526,10 +1323,8 @@
           "source": "https://www.glean.com/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Scite",
@@ -1540,10 +1335,8 @@
           "source": "https://scite.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/institutional",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "OpenAlex",
@@ -1554,20 +1347,18 @@
           "source": "https://docs.openalex.org/",
           "sourceLabel": "Official documentation",
           "type": "Open data / API limits",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Treat citations as leads, not proof. Open the primary source, verify dates and methodology, and distinguish original evidence from AI-generated summaries."
     },
     "marketing-seo-social": {
-      "demandSignal": "Upwork’s 2026 marketplace report found continued demand across sales and marketing, including social media strategy (+36%), display advertising (+26%) and brand strategy (+26%). This is a freelance-marketplace signal, not a global search-volume estimate.",
+      "demandSignal": "Upwork’s marketplace report found continued demand across sales and marketing, including social media strategy (+36%), display advertising (+26%) and brand strategy (+26%). This is a freelance-marketplace signal, not a global search-volume estimate.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ],
       "tools": [
@@ -1580,10 +1371,8 @@
           "source": "https://www.semrush.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "HubSpot",
@@ -1594,10 +1383,8 @@
           "source": "https://www.hubspot.in/pricing/crm",
           "sourceLabel": "Official India pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Ahrefs",
@@ -1608,10 +1395,8 @@
           "source": "https://ahrefs.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Surfer SEO",
@@ -1622,10 +1407,8 @@
           "source": "https://surferseo.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Frase",
@@ -1636,10 +1419,8 @@
           "source": "https://www.frase.io/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Moz Pro",
@@ -1650,10 +1431,8 @@
           "source": "https://moz.com/products/pro/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "SE Ranking",
@@ -1664,10 +1443,8 @@
           "source": "https://seranking.com/pricing.html",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Buffer",
@@ -1678,10 +1455,8 @@
           "source": "https://buffer.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Metricool",
@@ -1692,10 +1467,8 @@
           "source": "https://metricool.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Hootsuite",
@@ -1706,10 +1479,8 @@
           "source": "https://www.hootsuite.com/plans",
           "sourceLabel": "Official plans",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Mailchimp",
@@ -1720,10 +1491,8 @@
           "source": "https://mailchimp.com/pricing/marketing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "HubSpot Marketing Hub",
@@ -1734,10 +1503,8 @@
           "source": "https://www.hubspot.com/pricing/marketing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Localized currency and tax",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Later",
@@ -1748,10 +1515,8 @@
           "source": "https://later.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Sprout Social",
@@ -1762,10 +1527,8 @@
           "source": "https://sproutsocial.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Similarweb",
@@ -1776,20 +1539,18 @@
           "source": "https://www.similarweb.com/corp/marketing/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/contract pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Separate SEO research from campaign execution. Compare keyword/database limits, tracked projects, contact caps, attribution, export access and whether AI features are bundled or metered."
     },
     "agents-automation": {
-      "demandSignal": "Upwork’s 2026 report found AI integration skills grew 178% year over year and AI chatbot development grew 71%. These are marketplace hiring signals for implementation skills, not proof that every automation platform has equal demand.",
+      "demandSignal": "Upwork’s report found AI integration skills grew 178% year over year and AI chatbot development grew 71%. These are marketplace hiring signals for implementation skills, not proof that every automation platform has equal demand.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ],
       "tools": [
@@ -1802,10 +1563,8 @@
           "source": "https://www.make.com/pricing",
           "sourceLabel": "Official pricing & credit rules",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "n8n",
@@ -1816,10 +1575,8 @@
           "source": "https://n8n.io/pricing/",
           "sourceLabel": "Official plans and Community Edition",
           "type": "Open-source / Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Zapier",
@@ -1830,10 +1587,8 @@
           "source": "https://zapier.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / task-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional currency conversion may apply",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Activepieces",
@@ -1844,10 +1599,8 @@
           "source": "https://www.activepieces.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Open-source / freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Pipedream",
@@ -1858,10 +1611,8 @@
           "source": "https://pipedream.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Lindy",
@@ -1872,10 +1623,8 @@
           "source": "https://www.lindy.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Trial / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Gumloop",
@@ -1886,10 +1635,8 @@
           "source": "https://www.gumloop.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Microsoft Power Automate",
@@ -1900,10 +1647,8 @@
           "source": "https://www.microsoft.com/en-in/power-platform/products/power-automate/pricing",
           "sourceLabel": "Official India pricing",
           "type": "Trial / bundled / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India pricing page",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Workato",
@@ -1914,10 +1659,8 @@
           "source": "https://www.workato.com/pricing",
           "sourceLabel": "Official pricing information",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract and region specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Dify",
@@ -1928,10 +1671,8 @@
           "source": "https://dify.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Open-source / freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; hosting costs vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Flowise",
@@ -1942,10 +1683,8 @@
           "source": "https://flowiseai.com/",
           "sourceLabel": "Official product and docs",
           "type": "Open-source / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Langflow",
@@ -1956,10 +1695,8 @@
           "source": "https://docs.langflow.org/",
           "sourceLabel": "Official documentation",
           "type": "Open-source / self-hosted",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; hosting and model-provider costs vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "LangChain",
@@ -1970,10 +1707,8 @@
           "source": "https://www.langchain.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Open-source / freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "CrewAI",
@@ -1984,10 +1719,8 @@
           "source": "https://www.crewai.com/",
           "sourceLabel": "Official product",
           "type": "Open-source / paid platform",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; hosted pricing varies",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "AutoGen",
@@ -1998,16 +1731,14 @@
           "source": "https://microsoft.github.io/autogen/",
           "sourceLabel": "Official documentation",
           "type": "Open-source / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Count complete workflow runs and per-step credits before estimating cost. Self-hosted software is not the same as zero-cost hosting; include compute, monitoring, credentials and maintenance."
     },
     "audio-voice-music": {
-      "demandSignal": "AI audio spans creator, accessibility, localization and business workflows. Upwork’s 2026 report shows AI adoption across established creative work, but the sources reviewed here do not establish a reliable global audio-tool search-volume ranking.",
+      "demandSignal": "AI audio spans creator, accessibility, localization and business workflows. Upwork’s report shows AI adoption across established creative work, but the sources reviewed here do not establish a reliable global audio-tool search-volume ranking.",
       "tools": [
         {
           "name": "ElevenLabs",
@@ -2018,10 +1749,8 @@
           "source": "https://elevenlabs.io/pricing",
           "sourceLabel": "Official pricing and credit allowance",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Descript",
@@ -2032,10 +1761,8 @@
           "source": "https://www.descript.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Murf AI",
@@ -2046,10 +1773,8 @@
           "source": "https://murf.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "PlayHT",
@@ -2060,10 +1785,8 @@
           "source": "https://play.ht/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Speechify",
@@ -2074,10 +1797,8 @@
           "source": "https://speechify.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional app-store billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Suno",
@@ -2088,10 +1809,8 @@
           "source": "https://suno.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Udio",
@@ -2102,10 +1821,8 @@
           "source": "https://www.udio.com/",
           "sourceLabel": "Official product and terms",
           "type": "Freemium / status-dependent",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional availability",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "AIVA",
@@ -2116,10 +1833,8 @@
           "source": "https://www.aiva.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Adobe Podcast",
@@ -2130,10 +1845,8 @@
           "source": "https://podcast.adobe.com/",
           "sourceLabel": "Official product",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional availability",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Krisp",
@@ -2144,10 +1857,8 @@
           "source": "https://krisp.ai/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Otter.ai",
@@ -2158,10 +1869,8 @@
           "source": "https://otter.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Fathom",
@@ -2172,10 +1881,8 @@
           "source": "https://fathom.video/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Resemble AI",
@@ -2186,10 +1893,8 @@
           "source": "https://www.resemble.ai/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/contract pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Auphonic",
@@ -2200,10 +1905,8 @@
           "source": "https://auphonic.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Podcastle",
@@ -2214,17 +1917,15 @@
           "source": "https://podcastle.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Compare monthly credits, generated minutes, voice-cloning consent rules, commercial rights, pronunciation quality, language coverage, export formats and overage pricing. Never clone a voice without authorization.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026 (broader creative-work context; not an audio-specific ranking)",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills (broader creative-work context; not an audio-specific ranking)",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ]
     },
@@ -2240,10 +1941,8 @@
           "source": "https://www.khanacademy.org/",
           "sourceLabel": "Official learning platform",
           "type": "Free core learning",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ChatGPT",
@@ -2254,10 +1953,8 @@
           "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
           "sourceLabel": "Official Free Tier FAQ",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Duolingo",
@@ -2268,10 +1965,8 @@
           "source": "https://www.duolingo.com/super",
           "sourceLabel": "Official subscription information",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/app-store pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Quizlet",
@@ -2282,10 +1977,8 @@
           "source": "https://quizlet.com/upgrade",
           "sourceLabel": "Official plan information",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Photomath",
@@ -2296,10 +1989,8 @@
           "source": "https://photomath.com/",
           "sourceLabel": "Official product",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/app-store pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Wolfram Alpha",
@@ -2310,10 +2001,8 @@
           "source": "https://www.wolframalpha.com/pro/",
           "sourceLabel": "Official Pro plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Desmos",
@@ -2324,10 +2013,8 @@
           "source": "https://www.desmos.com/",
           "sourceLabel": "Official product",
           "type": "Free core",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Brilliant",
@@ -2338,10 +2025,8 @@
           "source": "https://brilliant.org/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Coursera",
@@ -2352,10 +2037,8 @@
           "source": "https://www.coursera.org/courseraplus",
           "sourceLabel": "Official subscription",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Khanmigo",
@@ -2366,10 +2049,8 @@
           "source": "https://www.khanacademy.org/khan-labs",
           "sourceLabel": "Official Khan Labs",
           "type": "Regional / paid / eligible free",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Country and eligibility specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Brainly",
@@ -2380,10 +2061,8 @@
           "source": "https://brainly.com/",
           "sourceLabel": "Official product",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/app-store pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Anki",
@@ -2394,10 +2073,8 @@
           "source": "https://apps.ankiweb.net/",
           "sourceLabel": "Official downloads and pricing",
           "type": "Free core / paid iOS app",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Platform-specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Mathway",
@@ -2408,10 +2085,8 @@
           "source": "https://www.mathway.com/",
           "sourceLabel": "Official product",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/app-store pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ALEKS",
@@ -2422,10 +2097,8 @@
           "source": "https://www.aleks.com/",
           "sourceLabel": "Official product",
           "type": "Paid / institutional",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Institution and region specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Socratic by Google",
@@ -2436,10 +2109,8 @@
           "source": "https://socratic.org/",
           "sourceLabel": "Official product",
           "type": "Free / availability-dependent",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Platform and country availability",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Look for curriculum alignment, age-appropriate safeguards, transparent citations, teacher/parent controls, accessibility and the ability to distinguish a hint from a complete answer.",
@@ -2451,11 +2122,11 @@
       ]
     },
     "data-analytics-bi": {
-      "demandSignal": "Upwork’s 2026 report lists AI data annotation and labeling as growing 154% year over year and generative AI modeling 21%. This supports growing data-work demand but does not directly measure BI software adoption.",
+      "demandSignal": "Upwork’s report lists AI data annotation and labeling as growing 154% year over year and generative AI modeling 21%. This supports growing data-work demand but does not directly measure BI software adoption.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ],
       "tools": [
@@ -2468,10 +2139,8 @@
           "source": "https://www.microsoft.com/en-in/microsoft-fabric/features/power-bi/pricing",
           "sourceLabel": "Official India pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Tableau",
@@ -2482,10 +2151,8 @@
           "source": "https://www.tableau.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / limited free options",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Julius AI",
@@ -2496,10 +2163,8 @@
           "source": "https://julius.ai/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Looker Studio",
@@ -2510,10 +2175,8 @@
           "source": "https://cloud.google.com/looker/pricing",
           "sourceLabel": "Official Google Cloud pricing",
           "type": "Free core / paid Pro",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional Google Cloud billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Metabase",
@@ -2524,10 +2187,8 @@
           "source": "https://www.metabase.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Open-source / freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Apache Superset",
@@ -2538,10 +2199,8 @@
           "source": "https://superset.apache.org/",
           "sourceLabel": "Official project documentation",
           "type": "Open-source / self-hosted",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Hex",
@@ -2552,10 +2211,8 @@
           "source": "https://hex.tech/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Akkio",
@@ -2566,10 +2223,8 @@
           "source": "https://www.akkio.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Rows",
@@ -2580,10 +2235,8 @@
           "source": "https://rows.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "KNIME",
@@ -2594,10 +2247,8 @@
           "source": "https://www.knime.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Free core / paid enterprise",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/quote-based",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Dataiku",
@@ -2608,10 +2259,8 @@
           "source": "https://www.dataiku.com/pricing/",
           "sourceLabel": "Official pricing information",
           "type": "Enterprise / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Quote and region specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Observable",
@@ -2622,10 +2271,8 @@
           "source": "https://observablehq.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Sigma Computing",
@@ -2636,10 +2283,8 @@
           "source": "https://www.sigmacomputing.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "ThoughtSpot",
@@ -2650,10 +2295,8 @@
           "source": "https://www.thoughtspot.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional/contract pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Redash",
@@ -2664,20 +2307,18 @@
           "source": "https://github.com/getredash/redash",
           "sourceLabel": "Official repository",
           "type": "Open-source / self-hosted",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Compare connector availability, refresh frequency, row/model limits, sharing licenses, governance, export rights and total viewer/creator seat cost—not just the authoring price."
     },
     "website-app-builders": {
-      "demandSignal": "Upwork’s 2026 report identifies full-stack, web design, front-end and mobile app development among high-demand work categories; AI integration grew 178%. This supports builder use cases but is not a direct ranking of individual app-builder products.",
+      "demandSignal": "Upwork’s report identifies full-stack, web design, front-end and mobile app development among high-demand work categories; AI integration grew 178%. This supports builder use cases but is not a direct ranking of individual app-builder products.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ],
       "tools": [
@@ -2690,10 +2331,8 @@
           "source": "https://lovable.dev/pricing",
           "sourceLabel": "Official pricing and credit rules",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Replit",
@@ -2704,10 +2343,8 @@
           "source": "https://replit.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD/EUR vendor page; regional checkout may differ",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Vercel v0",
@@ -2718,10 +2355,8 @@
           "source": "https://v0.app/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Bolt.new",
@@ -2732,10 +2367,8 @@
           "source": "https://bolt.new/",
           "sourceLabel": "Official product",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Framer",
@@ -2746,10 +2379,8 @@
           "source": "https://www.framer.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Webflow",
@@ -2760,10 +2391,8 @@
           "source": "https://webflow.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Bubble",
@@ -2774,10 +2403,8 @@
           "source": "https://bubble.io/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Softr",
@@ -2788,10 +2415,8 @@
           "source": "https://www.softr.io/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Glide",
@@ -2802,10 +2427,8 @@
           "source": "https://www.glideapps.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Webstudio",
@@ -2816,10 +2439,8 @@
           "source": "https://webstudio.is/",
           "sourceLabel": "Official project",
           "type": "Open-source / freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "WordPress.com",
@@ -2830,10 +2451,8 @@
           "source": "https://wordpress.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Wix",
@@ -2844,10 +2463,8 @@
           "source": "https://www.wix.com/plans",
           "sourceLabel": "Official plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Durable",
@@ -2858,10 +2475,8 @@
           "source": "https://durable.co/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "10Web",
@@ -2872,10 +2487,8 @@
           "source": "https://10web.io/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Dorik",
@@ -2886,20 +2499,18 @@
           "source": "https://dorik.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Before committing, test code export, Git integration, custom domains, database/auth costs, hosting sleep limits, build-credit burn, data portability and whether production deployment is included."
     },
     "business-sales": {
-      "demandSignal": "Upwork’s 2026 report found demand growth across AI chatbot development (+71%) and continued strength in sales, customer support and ecommerce-related work. Marketplace hiring is a useful demand signal, not a full global CRM market measure.",
+      "demandSignal": "Upwork’s report found demand growth across AI chatbot development (+71%) and continued strength in sales, customer support and ecommerce-related work. Marketplace hiring is a useful demand signal, not a full global CRM market measure.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ],
       "tools": [
@@ -2912,10 +2523,8 @@
           "source": "https://www.hubspot.in/pricing/crm",
           "sourceLabel": "Official India pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Intercom",
@@ -2926,10 +2535,8 @@
           "source": "https://www.intercom.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "India page where linked; taxes and checkout may vary",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Salesforce",
@@ -2940,10 +2547,8 @@
           "source": "https://www.salesforce.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional and contract pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Zoho CRM",
@@ -2954,10 +2559,8 @@
           "source": "https://www.zoho.com/crm/zohocrm-pricing.html",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Freshsales",
@@ -2968,10 +2571,8 @@
           "source": "https://www.freshworks.com/crm/sales/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Apollo.io",
@@ -2982,10 +2583,8 @@
           "source": "https://www.apollo.io/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Clay",
@@ -2996,10 +2595,8 @@
           "source": "https://www.clay.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / credit-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Zendesk",
@@ -3010,10 +2607,8 @@
           "source": "https://www.zendesk.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Freshdesk",
@@ -3024,10 +2619,8 @@
           "source": "https://www.freshworks.com/customer-service/helpdesk/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / paid / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Help Scout",
@@ -3038,10 +2631,8 @@
           "source": "https://www.helpscout.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Gorgias",
@@ -3052,10 +2643,8 @@
           "source": "https://www.gorgias.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Close CRM",
@@ -3066,10 +2655,8 @@
           "source": "https://www.close.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Pipedrive",
@@ -3080,10 +2667,8 @@
           "source": "https://www.pipedrive.com/en/pricing",
           "sourceLabel": "Official pricing",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Zoho Desk",
@@ -3094,10 +2679,8 @@
           "source": "https://www.zoho.com/desk/pricing.html",
           "sourceLabel": "Official pricing",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional pricing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Tidio",
@@ -3108,16 +2691,14 @@
           "source": "https://www.tidio.com/pricing/",
           "sourceLabel": "Official pricing",
           "type": "Freemium / usage-based",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "Model total cost using seats, contacts, messages, AI resolutions, onboarding and integrations. Check data export, consent, retention and whether the free tier is a trial or a permanent plan."
     },
     "specialized-ai": {
-      "demandSignal": "Specialized AI spans regulated and high-consequence workflows. Upwork’s 2026 report highlights growing AI data and integration work, but no single source establishes a comparable demand rank across healthcare, legal, finance, cybersecurity, HR, real estate and commerce.",
+      "demandSignal": "Specialized AI spans regulated and high-consequence workflows. Upwork’s report highlights growing AI data and integration work, but no single source establishes a comparable demand rank across healthcare, legal, finance, cybersecurity, HR, real estate and commerce.",
       "tools": [
         {
           "name": "Microsoft Copilot",
@@ -3128,10 +2709,8 @@
           "source": "https://www.microsoft.com/en-in/copilot/pricing/business",
           "sourceLabel": "Official India business pricing",
           "type": "Freemium / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Adobe Acrobat AI Assistant",
@@ -3142,10 +2721,8 @@
           "source": "https://www.adobe.com/acrobat/generative-ai-pdf.html",
           "sourceLabel": "Official product information",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Global; see vendor page for country-specific checkout",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "GitHub Advanced Security",
@@ -3156,10 +2733,8 @@
           "source": "https://github.com/pricing",
           "sourceLabel": "Official plans",
           "type": "Free limited / paid",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "USD; regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Snyk",
@@ -3170,10 +2745,8 @@
           "source": "https://snyk.io/plans/",
           "sourceLabel": "Official plans",
           "type": "Freemium",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Regional billing",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Harvey",
@@ -3184,10 +2757,8 @@
           "source": "https://www.harvey.ai/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Spellbook",
@@ -3198,10 +2769,8 @@
           "source": "https://www.spellbook.legal/",
           "sourceLabel": "Official product",
           "type": "Paid / trial",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract and region specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Abridge",
@@ -3212,10 +2781,8 @@
           "source": "https://www.abridge.com/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Country and clinical eligibility",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Hippocratic AI",
@@ -3226,10 +2793,8 @@
           "source": "https://www.hippocraticai.com/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Country and regulatory scope",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "AlphaSense",
@@ -3240,10 +2805,8 @@
           "source": "https://www.alpha-sense.com/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "C3 AI",
@@ -3254,10 +2817,8 @@
           "source": "https://c3.ai/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Lexis+ AI",
@@ -3268,10 +2829,8 @@
           "source": "https://www.lexisnexis.com/en-us/products/lexis-plus-ai.page",
           "sourceLabel": "Official product",
           "type": "Paid / institutional",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Jurisdiction specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Wolters Kluwer CCH",
@@ -3282,10 +2841,8 @@
           "source": "https://www.wolterskluwer.com/en/solutions",
           "sourceLabel": "Official product portfolio",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Jurisdiction specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Wiz",
@@ -3296,10 +2853,8 @@
           "source": "https://www.wiz.io/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Ramp",
@@ -3310,10 +2865,8 @@
           "source": "https://ramp.com/pricing",
           "sourceLabel": "Official pricing",
           "type": "Freemium / region-limited",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Country and eligibility specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         },
         {
           "name": "Vic.ai",
@@ -3324,17 +2877,15 @@
           "source": "https://www.vic.ai/",
           "sourceLabel": "Official product",
           "type": "Enterprise / quote",
-          "verifiedOn": "2026-12-20",
           "pricingRegion": "Contract specific",
-          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot.",
-          "sourceCheckedOn": "2026-12-20"
+          "pricingVerification": "Official product/pricing/documentation source linked; exact current checkout, quota and tax should be reconfirmed unless explicitly stated in the cost snapshot."
         }
       ],
       "decisionTip": "For legal, medical, financial, hiring and security use, require human expert review, privacy/security assessment, jurisdictional compliance and clear limits. Never present an AI tool as a substitute for a qualified professional.",
       "demandSource": [
         {
-          "label": "Upwork: In-Demand Skills 2026 (broad AI-work demand; not a vertical-specific ranking)",
-          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
+          "label": "Upwork: In-Demand Skills (broad AI-work demand; not a vertical-specific ranking)",
+          "url": "https://www.upwork.com/press/releases/upworks-in-demand-skills--demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work"
         }
       ]
     }
@@ -3344,7 +2895,7 @@
     "categoryCount": 15,
     "uniqueToolNames": 208,
     "expansionAdded": 195,
-    "snapshot": "2026-12-20",
+    "snapshot": "",
     "status": "curated research catalogue; verify live vendor terms before purchase"
   }
 }
