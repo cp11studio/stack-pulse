@@ -1,0 +1,9 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "baxri",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "."
+  }
+}
