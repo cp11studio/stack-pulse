@@ -62,3 +62,40 @@ html:not(.dark) footer{color:#52647a}
 .baxri-tool-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-auto-rows:minmax(54px,auto)!important}
 @media(max-width:760px){.baxri-tool-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-auto-rows:minmax(54px,auto)!important;gap:7px!important}.baxri-tool-row{padding:7px!important;gap:6px!important}.baxri-tool-logo{width:26px!important;height:26px!important;flex-basis:26px!important}.baxri-tool-name{font-size:10px!important}.baxri-tool-arrow{font-size:13px}}
 @media(max-width:390px){.baxri-tool-row{gap:4px!important;padding:6px!important}.baxri-tool-logo{width:22px!important;height:22px!important;flex-basis:22px!important}.baxri-tool-name{font-size:9px!important}}
+
+
+/* V3 approved light-theme and phone-header refinements. */
+/* Only the first phrase of the hero headline is orange in light theme. */
+html:not(.dark) .sp-hero h1 { color:#172235 !important; }
+html:not(.dark) .sp-hero h1 span { color:#285fae !important; }
+html:not(.dark) .sp-hero h1 { --baxri-light-hero-first:#e87518; }
+html:not(.dark) .sp-hero h1 .baxri-hero-first-phrase { color:#e87518 !important; background:none !important; -webkit-text-fill-color:#e87518 !important; }
+/* The hamburger strokes are orange only in light theme; retain a visible hit area. */
+html:not(.dark) #baxriMenuToggle { background:#fff7ed !important; border-color:#f2b477 !important; color:#e87518 !important; }
+html:not(.dark) #baxriMenuToggle span { background:#e87518 !important; }
+/* Correct logo lockup: original square icon followed immediately by supplied wordmark image. */
+header.sticky > div > a[aria-label="Baxri home"] { display:flex !important; align-items:center !important; gap:7px !important; }
+.baxri-wordmark-image { display:block !important; width:clamp(66px,8vw,104px) !important; height:auto !important; max-height:36px !important; object-fit:contain !important; flex:0 0 auto !important; }
+@media(max-width:760px) {
+  header.sticky > div { display:grid !important; grid-template-columns:minmax(0,1fr) auto !important; grid-template-rows:42px 38px !important; align-items:center !important; column-gap:7px !important; row-gap:7px !important; padding:7px 10px 9px !important; }
+  header.sticky > div > a[aria-label="Baxri home"] { grid-column:1 !important; grid-row:1 !important; justify-self:start !important; width:auto !important; min-width:0 !important; height:42px !important; display:flex !important; flex-direction:row !important; gap:6px !important; }
+  header.sticky > div > a[aria-label="Baxri home"] img.baxri-header-logo { display:block !important; opacity:1 !important; visibility:visible !important; width:38px !important; height:38px !important; min-width:38px !important; min-height:38px !important; flex:0 0 38px !important; object-fit:contain !important; }
+  .baxri-wordmark-image { width:76px !important; max-width:76px !important; max-height:29px !important; }
+  header.sticky > div > .flex.items-center.gap-2.shrink-0 { grid-column:2 !important; grid-row:1 !important; justify-self:end !important; display:flex !important; align-items:center !important; gap:4px !important; }
+  #savedTabBtn,#themeBtn { height:30px !important; min-height:30px !important; padding:4px 6px !important; font-size:9px !important; line-height:1 !important; }
+  #baxriMenuToggle { width:32px !important; min-width:32px !important; height:32px !important; min-height:32px !important; flex:0 0 32px !important; padding:0 !important; gap:3px !important; }
+  #baxriMenuToggle span { width:15px !important; height:2px !important; }
+  header.sticky > div > .header-search { grid-column:1/-1 !important; grid-row:2 !important; width:100% !important; max-width:none !important; min-width:0 !important; margin:0 !important; }
+  /* Phone directory: exactly two columns; six visible items form three rows when page size is six. */
+  .baxri-tool-list { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:8px !important; }
+  .baxri-tool-row { min-width:0 !important; padding:8px !important; gap:6px !important; }
+  .baxri-tool-logo { width:25px !important; height:25px !important; flex:0 0 25px !important; }
+  .baxri-tool-name { font-size:11px !important; }
+}
+/* Restore legibility of dark-styled comparison/research panels when light theme is active. */
+html:not(.dark) .sp-compare, html:not(.dark) #compareTools, html:not(.dark) .baxri-compare-section { background:#fff !important; color:#172235 !important; border-color:#dbe4ef !important; }
+html:not(.dark) .sp-compare h1, html:not(.dark) .sp-compare h2, html:not(.dark) .sp-compare h3,
+html:not(.dark) #compareTools h1, html:not(.dark) #compareTools h2, html:not(.dark) #compareTools h3,
+html:not(.dark) .baxri-compare-section h1, html:not(.dark) .baxri-compare-section h2, html:not(.dark) .baxri-compare-section h3 { color:#172235 !important; }
+html:not(.dark) .sp-compare p, html:not(.dark) #compareTools p, html:not(.dark) .baxri-compare-section p,
+html:not(.dark) .sp-compare td, html:not(.dark) #compareTools td, html:not(.dark) .baxri-compare-section td { color:#52647a !important; }
