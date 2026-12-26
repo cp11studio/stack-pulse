@@ -99,3 +99,153 @@ html:not(.dark) #compareTools h1, html:not(.dark) #compareTools h2, html:not(.da
 html:not(.dark) .baxri-compare-section h1, html:not(.dark) .baxri-compare-section h2, html:not(.dark) .baxri-compare-section h3 { color:#172235 !important; }
 html:not(.dark) .sp-compare p, html:not(.dark) #compareTools p, html:not(.dark) .baxri-compare-section p,
 html:not(.dark) .sp-compare td, html:not(.dark) #compareTools td, html:not(.dark) .baxri-compare-section td { color:#52647a !important; }
+
+/* V4 final corrections: comparison light theme, phone header, premium dark hero phrase. */
+@media (max-width:760px) {
+  /* Keep the brand lockup on the left and the three compact controls on the right. */
+  header.sticky > div {
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) auto !important;
+    grid-template-rows:40px 40px !important;
+    align-items:center !important;
+    column-gap:8px !important;
+    row-gap:8px !important;
+    height:auto !important;
+    min-height:0 !important;
+    padding:8px 10px 10px !important;
+    box-sizing:border-box !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] {
+    grid-column:1 !important;
+    grid-row:1 !important;
+    justify-self:start !important;
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    gap:6px !important;
+    width:max-content !important;
+    max-width:100% !important;
+    min-width:0 !important;
+    height:40px !important;
+    overflow:visible !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] .baxri-header-logo {
+    display:block !important;
+    width:36px !important;
+    height:36px !important;
+    min-width:36px !important;
+    max-width:36px !important;
+    flex:0 0 36px !important;
+    object-fit:contain !important;
+  }
+  header.sticky > div > a[aria-label="Baxri home"] .baxri-wordmark-image {
+    display:block !important;
+    width:76px !important;
+    max-width:76px !important;
+    height:auto !important;
+    max-height:27px !important;
+    flex:0 0 76px !important;
+    object-fit:contain !important;
+  }
+  header.sticky > div > .baxri-nav { display:none !important; }
+  header.sticky > div > .flex.items-center.gap-2.shrink-0 {
+    grid-column:2 !important;
+    grid-row:1 !important;
+    justify-self:end !important;
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    justify-content:flex-end !important;
+    gap:4px !important;
+    width:max-content !important;
+    min-width:0 !important;
+    max-width:100% !important;
+    margin:0 !important;
+  }
+  #savedTabBtn,#themeBtn {
+    display:inline-flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    white-space:nowrap !important;
+    width:auto !important;
+    min-width:0 !important;
+    height:29px !important;
+    min-height:29px !important;
+    padding:0 6px !important;
+    margin:0 !important;
+    font-size:9px !important;
+    line-height:1 !important;
+    border-radius:7px !important;
+  }
+  #baxriMenuToggle {
+    display:flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    width:31px !important;
+    min-width:31px !important;
+    max-width:31px !important;
+    height:31px !important;
+    min-height:31px !important;
+    flex:0 0 31px !important;
+    padding:0 !important;
+    margin:0 !important;
+    gap:3px !important;
+  }
+  #baxriMenuToggle span { display:block !important; width:14px !important; height:2px !important; }
+  header.sticky > div > .header-search {
+    grid-column:1 / -1 !important;
+    grid-row:2 !important;
+    display:block !important;
+    width:100% !important;
+    max-width:none !important;
+    min-width:0 !important;
+    margin:0 !important;
+  }
+}
+@media (max-width:370px) {
+  header.sticky > div { column-gap:5px !important; padding-left:7px !important; padding-right:7px !important; }
+  header.sticky > div > a[aria-label="Baxri home"] { gap:4px !important; }
+  header.sticky > div > a[aria-label="Baxri home"] .baxri-wordmark-image { width:66px !important; max-width:66px !important; flex-basis:66px !important; }
+  #savedTabBtn,#themeBtn { padding-left:4px !important; padding-right:4px !important; font-size:8px !important; }
+  header.sticky > div > .flex.items-center.gap-2.shrink-0 { gap:3px !important; }
+}
+
+/* The comparison card must become a genuinely light card in light mode. */
+html:not(.dark) main section:has(#vsTable) {
+  background:#ffffff !important;
+  color:#172235 !important;
+  border-color:#dbe4ef !important;
+  box-shadow:0 12px 32px rgba(23,34,53,.06) !important;
+}
+html:not(.dark) main section:has(#vsTable) h2 { color:#172235 !important; }
+html:not(.dark) main section:has(#vsTable) p { color:#52647a !important; }
+html:not(.dark) main section:has(#vsTable) select {
+  background:#f8fafc !important;
+  color:#172235 !important;
+  border-color:#cbd5e1 !important;
+}
+html:not(.dark) #vsTable,
+html:not(.dark) #vsTable table,
+html:not(.dark) #vsTable thead,
+html:not(.dark) #vsTable tbody,
+html:not(.dark) #vsTable tr,
+html:not(.dark) #vsTable th,
+html:not(.dark) #vsTable td {
+  background-color:transparent !important;
+  color:#334155 !important;
+  border-color:#dbe4ef !important;
+}
+html:not(.dark) #vsTable thead th { color:#172235 !important; }
+html:not(.dark) #vsTable td:first-child { color:#172235 !important; }
+
+/* Dark theme: soft mint, restrained premium 4D depth for the first hero phrase only. */
+.dark .sp-hero h1 .baxri-hero-first-phrase {
+  background:none !important;
+  color:#A8DCC2 !important;
+  -webkit-text-fill-color:#A8DCC2 !important;
+  text-shadow:
+    1px 1px 0 rgba(117,174,145,.82),
+    2px 2px 0 rgba(83,139,111,.72),
+    3px 3px 0 rgba(53,101,79,.56),
+    0 5px 12px rgba(0,0,0,.16) !important;
+}
