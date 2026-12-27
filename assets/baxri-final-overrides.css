@@ -577,3 +577,23 @@ html:not(.dark) #baxriMenuToggle span { background:#e87518 !important; }
 @media (max-width:760px) {
   html:not(.dark) #baxriHeaderControls #baxriMenuToggle span { background:#e87518 !important; }
 }
+
+
+/* User-approved category filter pills only: compact phone sizing. */
+@media (max-width: 759px) {
+  #categoryPills.sp-category-pills,
+  .sp-category-pills#categoryPills {
+    display:flex !important;
+    flex-wrap:wrap !important;
+    gap:5px !important;
+    margin-top:5px !important;
+  }
+  #categoryPills .cat-btn {
+    min-height:28px !important;
+    padding:5px 9px !important;
+    font-size:10px !important;
+    line-height:1.15 !important;
+    letter-spacing:0 !important;
+    border-radius:999px !important;
+  }
+}
