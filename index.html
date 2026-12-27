@@ -1529,7 +1529,7 @@ header.sticky { position: sticky !important; }
         }
         return t.category === activeCategory;
       });
-      const perPage = getToolsPerPage();
+      const perPage = window.innerWidth < 760 ? 4 : 6; // Category results only: phone 2x2, tablet/laptop 3x2.
       const pages = Math.max(1, Math.ceil(list.length / perPage));
       categoryResultsPage = Math.min(categoryResultsPage, pages - 1);
       const visible = list.slice(categoryResultsPage * perPage, (categoryResultsPage + 1) * perPage);
