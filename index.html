@@ -1349,7 +1349,26 @@ header.sticky { position: sticky !important; }
       {slug:'business-sales',name:'Business & Sales Tools',group:'Grow a business',desc:'Support sales, customer service, operations, CRM and lead generation.',icon:'◎'},
       {slug:'specialized-ai',name:'Specialized AI Solutions',group:'Specialist workflows',desc:'Explore focused tools for finance, legal, healthcare, security, HR, real estate and commerce.',icon:'＋'}
     ];
-    const CATEGORIES = ['All', ...CATEGORY_CATALOG.map(c => c.name), 'Coding', 'Research', 'Video', 'Free Tools'];
+    // Filter pills: user-approved order. The visual "Explore AI by task" cards
+    // and all other homepage sections remain unchanged.
+    const CATEGORIES = [
+      'AI Assistants & Chatbots',
+      'Writing & Content Creation',
+      'Image Generation & Design',
+      'Video Generation & Editing',
+      'Marketing, SEO & Social Media',
+      'Productivity & Office',
+      'Business & Sales Tools',
+      'Data Analytics & Business Intelligence',
+      'Coding & Development',
+      'AI Search & Research',
+      'AI Agents & Automation',
+      'Audio, Voice & Music',
+      'Education & Learning',
+      'Website, App & No-Code Builders',
+      'Free Tools',
+      'Earning Sources'
+    ];
     let activeCategory = 'All', showSavedOnly = false;
     // Research catalogue is embedded at build time; no runtime API or paid service is required.
     const RESEARCH_TOOL_DATA = (window.BAXRI_RESEARCH_TOOL_DATA || {});
@@ -1499,8 +1518,15 @@ header.sticky { position: sticky !important; }
 
     const renderPills = () => {
       const el = document.getElementById('categoryPills');
-      el.innerHTML = CATEGORIES.map(c => `<button data-cat="${escapeHTML(c)}" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border ${!showSavedOnly && activeCategory===c ? 'bg-blue-600 text-white border-blue-600' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'}">${escapeHTML(c)}</button>`).join('');
-      el.querySelectorAll('.cat-btn').forEach(b => b.addEventListener('click', () => { showSavedOnly = false; activeCategory = b.dataset.cat; renderAll(); }));
+      if (!el) return;
+      el.innerHTML = CATEGORIES.map(c => `<button type="button" data-cat="${escapeHTML(c)}" aria-pressed="${!showSavedOnly && activeCategory===c}" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border ${!showSavedOnly && activeCategory===c ? 'bg-blue-600 text-white border-blue-600' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'}">${escapeHTML(c)}</button>`).join('');
+      el.querySelectorAll('.cat-btn').forEach(b => b.addEventListener('click', () => {
+        showSavedOnly = false;
+        activeCategory = b.dataset.cat;
+        directoryPage = 0;
+        renderPills();
+        renderDirectory();
+      }));
     };
 
     const renderToolOfDay = () => {
@@ -1557,7 +1583,8 @@ header.sticky { position: sticky !important; }
     };
 
     let directoryPage = 0;
-    const getToolsPerPage = () => window.innerWidth < 760 ? 6 : window.innerWidth < 980 ? 9 : 15;
+    // Four results on phones (2 columns x 2 rows); tablet/desktop unchanged.
+    const getToolsPerPage = () => window.innerWidth < 760 ? 4 : window.innerWidth < 980 ? 9 : 15;
     let toolsPerPage = getToolsPerPage();
     const getToolDomain = (url) => { try { return new URL(url).hostname.replace(/^www\./,''); } catch { return ''; } };
     const toolInitials = (name) => name.split(/\s+/).slice(0,2).map(x => x[0] || '').join('').toUpperCase();
@@ -1612,7 +1639,16 @@ header.sticky { position: sticky !important; }
     const renderDirectory = () => {
       const q = document.getElementById('searchInput').value.trim();
       const matches = q ? getSearchMatches(q) : [];
-      const list = q ? matches : TOOLS.filter(t => showSavedOnly ? savedIds.includes(t.id) : (activeCategory === 'All' || t.category === activeCategory));
+      const list = q ? matches : TOOLS.filter(t => {
+        if (showSavedOnly) return savedIds.includes(t.id);
+        if (activeCategory === 'All') return true;
+        if (activeCategory === 'Free Tools') return t.tier === 'Free' || /free|freemium|open.source/i.test(String(t.free || ''));
+        if (activeCategory === 'Earning Sources') {
+          const earningText = [t.name, t.category, t.tagline, t.pricing, t.free, ...(Array.isArray(t.roles) ? t.roles : [])].join(' ').toLowerCase();
+          return Boolean(t.affiliate) || /affiliate|monetiz|creator income|revenue|sell|sales|lead generation|e.?commerce|payment|payout|earning|business growth|customer acquisition/i.test(earningText);
+        }
+        return t.category === activeCategory;
+      });
       const pages = Math.max(1, Math.ceil(list.length / toolsPerPage));
       directoryPage = Math.min(directoryPage, pages - 1);
       const visible = list.slice(directoryPage * toolsPerPage, (directoryPage + 1) * toolsPerPage);
