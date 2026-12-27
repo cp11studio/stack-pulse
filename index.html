@@ -1136,6 +1136,7 @@ header.sticky { position: sticky !important; }
 <span class="sp-float-tag sp-tag-top">SMARTER WORKFLOWS</span><span class="sp-float-tag sp-tag-bottom">NO SIGN-UP NEEDED</span>
 </div>
 <div aria-label="Filter by AI tool category" class="sp-category-pills" id="categoryPills"></div>
+<div class="baxri-category-results" id="categoryResults" hidden aria-live="polite"><div class="baxri-category-results-head"><h2 id="categoryResultsTitle"></h2><span id="categoryResultsCount"></span></div><div class="baxri-tool-list" id="categoryResultsGrid"></div><div class="baxri-pagination" id="categoryResultsPagination"><button class="sp-secondary" disabled id="categoryResultsPrev" type="button">← Previous</button><span aria-live="polite" id="categoryResultsPageLabel"></span><button class="sp-secondary" id="categoryResultsNext" type="button">Next →</button></div></div>
 </section>
 <!-- Workflow Finder: deterministic recommendations from the curated catalogue -->
 <div data-sponsor-slot="hero" id="sponsorHero"></div>
@@ -1516,16 +1517,46 @@ header.sticky { position: sticky !important; }
       }).join('');
     };
 
+    let categoryResultsPage = 0;
+    const renderCategoryResults = () => {
+      const panel = document.getElementById('categoryResults');
+      if (!panel) return;
+      const list = TOOLS.filter(t => {
+        if (activeCategory === 'Free Tools') return t.tier === 'Free' || /free|freemium|open.source/i.test(String(t.free || ''));
+        if (activeCategory === 'Earning Sources') {
+          const earningText = [t.name, t.category, t.tagline, t.pricing, t.free, ...(Array.isArray(t.roles) ? t.roles : [])].join(' ').toLowerCase();
+          return Boolean(t.affiliate) || /affiliate|monetiz|creator income|revenue|sell|sales|lead generation|e.?commerce|payment|payout|earning|business growth|customer acquisition/i.test(earningText);
+        }
+        return t.category === activeCategory;
+      });
+      const perPage = getToolsPerPage();
+      const pages = Math.max(1, Math.ceil(list.length / perPage));
+      categoryResultsPage = Math.min(categoryResultsPage, pages - 1);
+      const visible = list.slice(categoryResultsPage * perPage, (categoryResultsPage + 1) * perPage);
+      document.getElementById('categoryResultsTitle').textContent = activeCategory;
+      document.getElementById('categoryResultsCount').textContent = `${list.length} tools`;
+      document.getElementById('categoryResultsPageLabel').textContent = list.length ? `Showing ${categoryResultsPage * perPage + 1}–${Math.min((categoryResultsPage + 1) * perPage, list.length)} of ${list.length}` : 'No matching tools';
+      document.getElementById('categoryResultsPrev').disabled = categoryResultsPage === 0;
+      document.getElementById('categoryResultsNext').disabled = categoryResultsPage >= pages - 1;
+      document.getElementById('categoryResultsGrid').innerHTML = visible.map(t => {
+        const domain = getToolDomain(t.url);
+        const iconUrl = domain ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64` : '';
+        return `<button type="button" data-category-open="${escapeHTML(t.id)}" class="baxri-tool-row" aria-label="View ${escapeHTML(t.name)} details"><span class="baxri-tool-logo"><img src="${iconUrl}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="baxri-tool-fallback" style="display:none">${escapeHTML(toolInitials(t.name))}</span></span><span class="baxri-tool-name">${escapeHTML(t.name)}</span><span class="baxri-tool-arrow" aria-hidden="true">↗</span></button>`;
+      }).join('') || `<p class="baxri-no-tools">No matching tools are currently listed in this category.</p>`;
+      panel.hidden = false;
+    };
+
     const renderPills = () => {
       const el = document.getElementById('categoryPills');
       if (!el) return;
-      el.innerHTML = CATEGORIES.map(c => `<button type="button" data-cat="${escapeHTML(c)}" aria-pressed="${!showSavedOnly && activeCategory===c}" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border ${!showSavedOnly && activeCategory===c ? 'bg-blue-600 text-white border-blue-600' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'}">${escapeHTML(c)}</button>`).join('');
+      el.innerHTML = CATEGORIES.map(c => `<button type="button" data-cat="${escapeHTML(c)}" aria-pressed="${activeCategory===c}" class="cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border ${activeCategory===c ? 'bg-blue-600 text-white border-blue-600' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'}">${escapeHTML(c)}</button>`).join('');
       el.querySelectorAll('.cat-btn').forEach(b => b.addEventListener('click', () => {
         showSavedOnly = false;
         activeCategory = b.dataset.cat;
         directoryPage = 0;
+        categoryResultsPage = 0;
         renderPills();
-        renderDirectory();
+        renderCategoryResults();
       }));
     };
 
@@ -1772,7 +1803,10 @@ header.sticky { position: sticky !important; }
     searchInputEl.addEventListener('focus', () => { if(searchInputEl.value.trim()) renderSearchSuggestions(); });
     document.getElementById('toolsPrev').addEventListener('click', () => { directoryPage = Math.max(0, directoryPage - 1); renderDirectory(); });
     document.getElementById('toolsNext').addEventListener('click', () => { directoryPage += 1; renderDirectory(); });
-    window.addEventListener('resize', () => { const nextSize = getToolsPerPage(); if (nextSize !== toolsPerPage) { toolsPerPage = nextSize; directoryPage = 0; renderDirectory(); } }, { passive:true });
+    document.getElementById('categoryResultsPrev').addEventListener('click', () => { categoryResultsPage = Math.max(0, categoryResultsPage - 1); renderCategoryResults(); });
+    document.getElementById('categoryResultsNext').addEventListener('click', () => { categoryResultsPage += 1; renderCategoryResults(); });
+    document.getElementById('categoryResultsGrid').addEventListener('click', (event) => { const button = event.target.closest('[data-category-open]'); if (button) openToolModal(button.dataset.categoryOpen); });
+    window.addEventListener('resize', () => { const nextSize = getToolsPerPage(); if (nextSize !== toolsPerPage) { toolsPerPage = nextSize; directoryPage = 0; renderDirectory(); if (!document.getElementById('categoryResults').hidden) { categoryResultsPage = 0; renderCategoryResults(); } } }, { passive:true });
     document.getElementById('roleSelect').addEventListener('change', renderStack);
     document.getElementById('budgetSelect').addEventListener('change', renderStack);
     document.getElementById('findWorkflowBtn').addEventListener('click', buildWorkflow);
