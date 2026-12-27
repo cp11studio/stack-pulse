@@ -597,3 +597,21 @@ html:not(.dark) #baxriMenuToggle span { background:#e87518 !important; }
     border-radius:999px !important;
   }
 }
+
+/* Category-filter results: rendered immediately below the category pills only. */
+#categoryResults[hidden] { display:none !important; }
+#categoryResults { margin-top:16px; padding:16px; border:1px solid var(--sp-line); border-radius:16px; background:rgba(9,18,31,.42); }
+#categoryResults .baxri-category-results-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; }
+#categoryResults .baxri-category-results-head h2 { margin:0; font-size:16px; font-weight:800; color:inherit; }
+#categoryResults .baxri-category-results-head span { color:var(--sp-muted); font-size:12px; }
+#categoryResults .baxri-tool-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+#categoryResults .baxri-tool-row { min-width:0; }
+@media (max-width:759px) {
+  #categoryResults { margin-top:12px; padding:10px; }
+  #categoryResults .baxri-tool-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+  #categoryResults .baxri-tool-row { min-height:56px; padding:8px; }
+}
+@media (min-width:760px) {
+  html:not(.dark) #categoryResults { background:#fff; color:#172235; border-color:#dbe4ef; }
+}
+html.dark #categoryResults { background:#101b29; color:#e7effb; border-color:var(--sp-line); }
