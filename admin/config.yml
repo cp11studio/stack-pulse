@@ -13,9 +13,8 @@ logo_url: /assets/baxri-logo.webp
 media_folder: assets/articles
 public_folder: /assets/articles
 editor:
-  # Keep the live preview disabled in the editor to reduce expensive re-renders
-  # when large Markdown articles are pasted on tablets and lower-memory devices.
-  preview: false
+  # Enable the editor preview pane. Large articles may take longer to render.
+  preview: true
 collections:
   - name: articles
     label: Articles
