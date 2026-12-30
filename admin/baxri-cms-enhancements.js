@@ -40,14 +40,26 @@
   const writeBackup = () => {
     try {
       const value = snapshot();
-      if (!value) return;
+      if (!value) {
+        updatePanelStatus('No article body detected yet. Enter article content before creating a backup.');
+        return false;
+      }
       const encoded = JSON.stringify(value);
-      if (encoded === lastSnapshot) return;
-      localStorage.setItem(BACKUP_KEY, encoded);
-      lastSnapshot = encoded;
-      updatePanelStatus(`Local backup saved · ${new Date(value.savedAt).toLocaleTimeString()}`);
+      if (encoded !== lastSnapshot) {
+        localStorage.setItem(BACKUP_KEY, encoded);
+        lastSnapshot = encoded;
+      }
+      // Verify the value can be read back; do not report success on a failed write.
+      const stored = localStorage.getItem(BACKUP_KEY);
+      if (stored !== encoded) {
+        updatePanelStatus('Backup could not be verified. Keep this editor open and copy your article text somewhere safe.');
+        return false;
+      }
+      updatePanelStatus(`Backup saved and verified · ${new Date(value.savedAt).toLocaleTimeString()}`);
+      return true;
     } catch (err) {
-      updatePanelStatus('Local backup unavailable (browser storage may be full).');
+      updatePanelStatus('Backup failed: browser storage is unavailable or full. Keep this editor open and copy your article text somewhere safe.');
+      return false;
     }
   };
   const scheduleBackup = () => {
@@ -105,7 +117,7 @@
     panel.innerHTML = `<div class="baxri-cms-panel-title">Baxri Draft Safety</div><div data-baxri-status aria-live="polite">Local backup activates when you start writing.</div><div class="baxri-cms-panel-actions"><button type="button" data-baxri-restore>Restore backup</button><button type="button" data-baxri-backup>Backup now</button><button type="button" data-baxri-delete>Delete backup</button></div><small>Backup stays in this browser on this device. CMS Save is still required to publish or commit.</small>`;
     document.body.appendChild(panel);
     panel.querySelector('[data-baxri-restore]').addEventListener('click', restoreBackup);
-    panel.querySelector('[data-baxri-backup]').addEventListener('click', () => { writeBackup(); updatePanelStatus('Backup checked.'); });
+    panel.querySelector('[data-baxri-backup]').addEventListener('click', () => { writeBackup(); });
     panel.querySelector('[data-baxri-delete]').addEventListener('click', removeBackup);
     const saved = readBackup();
     if (saved) updatePanelStatus(`Backup found · ${new Date(saved.savedAt).toLocaleString()}`);
