@@ -65,6 +65,22 @@ renderer.heading = function(token) {
   const level = Math.min(6, Math.max(1, token.depth || 2));
   return `<h${level} id="${esc(id)}">${this.parser.parseInline(token.tokens)}</h${level}>\n`;
 };
+// Baxri inline text-colour syntax: [[color=#8db5ff]]important text[[/color]].
+// Only a validated six-digit hex colour is emitted; text is HTML-escaped.
+const baxriColorExtension = {
+  name: 'baxriColor',
+  level: 'inline',
+  start(src) { return src.indexOf('[[color='); },
+  tokenizer(src) {
+    const match = /^\[\[color=(#[0-9a-fA-F]{6})\]\]([\s\S]+?)\[\[\/color\]\]/.exec(src);
+    if (!match) return;
+    return { type: 'baxriColor', raw: match[0], color: match[1], text: match[2] };
+  },
+  renderer(token) {
+    return `<span style=\"color:${token.color}\">${esc(token.text)}</span>`;
+  }
+};
+marked.use({ extensions: [baxriColorExtension] });
 const markdownOptions = { gfm: true, breaks: false, headerIds: false, mangle: false, renderer };
 
 function parseHeadings(markdown) {
