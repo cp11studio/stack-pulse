@@ -1138,39 +1138,6 @@ header.sticky { position: sticky !important; }
 <div aria-label="Filter by AI tool category" class="sp-category-pills" id="categoryPills"></div>
 <div class="baxri-category-results" id="categoryResults" hidden aria-live="polite"><div class="baxri-category-results-head"><h2 id="categoryResultsTitle"></h2><span id="categoryResultsCount"></span></div><div class="baxri-tool-list" id="categoryResultsGrid"></div><div class="baxri-pagination" id="categoryResultsPagination"><button class="sp-secondary" disabled id="categoryResultsPrev" type="button">← Previous</button><span aria-live="polite" id="categoryResultsPageLabel"></span><button class="sp-secondary" id="categoryResultsNext" type="button">Next →</button></div></div>
 </section>
-<!-- Workflow Finder: deterministic recommendations from the curated catalogue -->
-<div data-sponsor-slot="hero" id="sponsorHero"></div>
-<section class="baxri-workflow-panel" id="workflow-finder">
-<div class="baxri-workflow-heading">
-<div><div class="sp-kicker">BAXRI WORKFLOW INTELLIGENCE / 001</div><h2>Find a workflow for your next task</h2><p>Choose an outcome and budget. Baxri maps the work into practical steps and suggests tools from its catalogue.</p></div>
-</div>
-<div class="baxri-finder-controls">
-<label>What are you trying to do?
-          <select id="workflowGoal">
-<option value="social-video">Create and publish a social video</option>
-<option value="research-report">Research a topic and write a report</option>
-<option value="launch-website">Build and launch a website</option>
-<option value="marketing-campaign">Plan a marketing campaign</option>
-<option value="productivity">Turn meetings and notes into action</option>
-<option value="data-insights">Analyse data and present insights</option>
-<option value="visual-brand">Create a visual brand package</option>
-<option value="software-project">Build and ship a software feature</option>
-</select>
-</label>
-<label>Monthly tool budget
-          <select id="workflowBudget"><option value="free">Free / freemium first</option><option value="mixed">Free tools plus selective paid</option><option value="paid">Paid tools acceptable</option></select>
-</label>
-<label>Workflow detail
-          <select id="workflowDepth"><option value="simple">Simple · beginner friendly</option><option value="detailed">Detailed · include quality checks</option></select>
-</label>
-<button class="sp-primary" id="findWorkflowBtn" type="button">Build my workflow ↗</button>
-</div>
-<div aria-live="polite" class="baxri-workflow-result" id="workflowResult">
-<div class="baxri-empty-state"><span>✦</span><strong>Your workflow will appear here</strong><p>Pick a task above to get a sequence of steps, tool suggestions and practical hand-off notes.</p></div>
-</div>
-<div class="baxri-workflow-actions"><button class="sp-secondary" disabled="" id="copyWorkflowBtn" type="button">Copy workflow</button><button class="sp-secondary" disabled="" id="saveWorkflowBtn" type="button">Save in this browser</button><span id="workflowSaveStatus" role="status"></span></div>
-<div aria-live="polite" class="baxri-saved-workflows" id="savedWorkflows"></div>
-</section>
 <!-- Category discovery: ordered by initial global demand hypothesis -->
 <section class="sp-category-section" id="explore-categories">
 <div class="sp-category-heading"><div><div class="sp-kicker">EXPLORE BY NEED</div><h2>Explore AI by task</h2><p>Choose a category to discover tools for your work.</p></div><span class="sp-category-note">Explore by use case</span></div>
@@ -1273,6 +1240,59 @@ header.sticky { position: sticky !important; }
 <h2 class="text-2xl font-bold">AI Benchmark Lab</h2>
 <p class="text-sm text-slate-600 dark:text-slate-400 max-w-3xl">Repeatable task protocols, transparent scoring rubrics and cost-per-usable-result calculations. Protocols are published separately from measured results—no invented scores.</p>
 <a class="inline-flex rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-500" href="/benchmarks/">Explore benchmark protocols →</a>
+</section>
+<!-- Insights Articles: populated from the published CMS-generated Insights index -->
+<section class="home-insights-section" aria-labelledby="homeInsightsTitle">
+  <div class="home-insights-heading">
+    <h2 id="homeInsightsTitle">INSIGHTS ARTICLES</h2>
+    <a href="/insights/">View all insights <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="home-insights-viewport">
+    <div class="home-insights-track" id="homeInsightsTrack" aria-live="polite">
+      <p class="home-insights-loading">Loading articles…</p>
+    </div>
+  </div>
+</section>
+<script>
+(()=>{const track=document.getElementById('homeInsightsTrack');if(!track)return;
+fetch('/insights/',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('Insights unavailable');return r.text()})
+.then(html=>{const doc=new DOMParser().parseFromString(html,'text/html');const cards=[...doc.querySelectorAll('.insight-card')];if(!cards.length){track.innerHTML='<p class="home-insights-loading">New articles will appear here soon.</p>';return;}
+track.innerHTML=cards.map(card=>{const link=card.querySelector('h2 a')||card.querySelector('.insight-image-link');const img=card.querySelector('img');const cat=card.querySelector('.insight-category');const title=card.querySelector('h2');const meta=card.querySelector('.insight-card-meta');if(!link||!title)return '';return `<a class="home-insight-card" href="${link.getAttribute('href')}">${img?`<img src="${img.getAttribute('src')}" alt="${img.getAttribute('alt')||''}" loading="lazy">`:''}<span class="home-insight-category">${cat?cat.textContent:''}</span><strong>${title.textContent}</strong>${meta?`<small>${meta.textContent}</small>`:''}</a>`}).join('');})
+.catch(()=>{track.innerHTML='<a class="home-insights-loading" href="/insights/">Explore Baxri Insights →</a>';});
+})();
+</script>
+<!-- Workflow Finder: deterministic recommendations from the curated catalogue -->
+<div data-sponsor-slot="hero" id="sponsorHero"></div>
+<section class="baxri-workflow-panel" id="workflow-finder">
+<div class="baxri-workflow-heading">
+<div><div class="sp-kicker">BAXRI WORKFLOW INTELLIGENCE / 001</div><h2>Find a workflow for your next task</h2><p>Choose an outcome and budget. Baxri maps the work into practical steps and suggests tools from its catalogue.</p></div>
+</div>
+<div class="baxri-finder-controls">
+<label>What are you trying to do?
+          <select id="workflowGoal">
+<option value="social-video">Create and publish a social video</option>
+<option value="research-report">Research a topic and write a report</option>
+<option value="launch-website">Build and launch a website</option>
+<option value="marketing-campaign">Plan a marketing campaign</option>
+<option value="productivity">Turn meetings and notes into action</option>
+<option value="data-insights">Analyse data and present insights</option>
+<option value="visual-brand">Create a visual brand package</option>
+<option value="software-project">Build and ship a software feature</option>
+</select>
+</label>
+<label>Monthly tool budget
+          <select id="workflowBudget"><option value="free">Free / freemium first</option><option value="mixed">Free tools plus selective paid</option><option value="paid">Paid tools acceptable</option></select>
+</label>
+<label>Workflow detail
+          <select id="workflowDepth"><option value="simple">Simple · beginner friendly</option><option value="detailed">Detailed · include quality checks</option></select>
+</label>
+<button class="sp-primary" id="findWorkflowBtn" type="button">Build my workflow ↗</button>
+</div>
+<div aria-live="polite" class="baxri-workflow-result" id="workflowResult">
+<div class="baxri-empty-state"><span>✦</span><strong>Your workflow will appear here</strong><p>Pick a task above to get a sequence of steps, tool suggestions and practical hand-off notes.</p></div>
+</div>
+<div class="baxri-workflow-actions"><button class="sp-secondary" disabled="" id="copyWorkflowBtn" type="button">Copy workflow</button><button class="sp-secondary" disabled="" id="saveWorkflowBtn" type="button">Save in this browser</button><span id="workflowSaveStatus" role="status"></span></div>
+<div aria-live="polite" class="baxri-saved-workflows" id="savedWorkflows"></div>
 </section>
 <!-- Static comparison links: crawlable routes generated at build time -->
 <section class="space-y-4">
