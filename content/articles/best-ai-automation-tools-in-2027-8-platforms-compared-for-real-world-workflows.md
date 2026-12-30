@@ -84,7 +84,7 @@ Zapier connects thousands of applications through automated triggers and actions
 
 **2. Make — Best for Visual, Multi-Step Automation**
 
-![Visual workflow connecting applications with conditional routing](/assets/articles/b2586cef-11ad-4c2c-b8ce-dad7f64805ad.png)
+![](https://baxri.com/assets/03-make-workflow.webp)
 
 Make provides a visual workflow builder for connecting applications, processing data and designing complex automation scenarios. Its branching routes and filters offer more control over how information moves through a workflow.
 
@@ -108,7 +108,7 @@ Practical Example: A new enquiry can be classified, added to a CRM and routed to
 
 **3. n8n — Best for Advanced AI Workflows**
 
-![n8n workflow editor showing connected automation nodes](/assets/articles/b99a460c-169f-4f6f-b887-3f5f3a28704c.png)
+![](https://baxri.com/assets/04-n8n-workflow.webp)
 
 n8n combines a visual workflow editor with custom code, APIs and AI integrations. It also offers a self-hosted Community Edition, giving technical users greater control over deployment.
 
@@ -132,7 +132,7 @@ Practical Example: An AI workflow can classify customer enquiries, update a data
 
 **4. Microsoft Power Automate — Best for Microsoft 365 Automation**
 
-![Microsoft Power Automate workflow for business approvals](/assets/articles/614bccf3-27d7-4b49-a550-be994c87fdd7.png)
+![](https://baxri.com/assets/05-power-automate.webp)
 
 Power Automate helps organisations automate workflows across Microsoft 365, desktop applications and connected services. It is especially useful for businesses already using Excel, Outlook, Teams and SharePoint.
 
@@ -158,7 +158,7 @@ Practical Example: An employee submits a leave request. Power Automate can notif
 
 **5. Activepieces — Best for Open-Source No-Code Automation**
 
-![Activepieces visual automation workflow with connected integrations](/assets/articles/6d67bf7a-533f-4463-91c0-b9554f7b7cf5.png)
+![](https://baxri.com/assets/06-activepieces-workflow.webp)
 
 Activepieces offers a visual automation platform with integrations, AI agents and a self-hostable Community Edition. It is an alternative for teams that want a more accessible workflow builder with open-source flexibility.
 
@@ -184,7 +184,7 @@ Practical Example: A business can process incoming form submissions, use AI to c
 
 **6. Pipedream Connect — Best for Developer Integrations**
 
-![Pipedream Connect developer integration with APIs and AI tools](/assets/articles/6386cf5c-053e-4f8e-bad6-88f1a508952e.png)
+![](https://baxri.com/assets/07-pipedream-workflow.webp)
 
 Pipedream Connect helps developers add integrations to their own applications and AI agents. It provides managed authentication, API access, SDKs and MCP servers for connecting external services.
 
@@ -210,7 +210,7 @@ Practical Example: A SaaS product can let users connect their Google, Slack or C
 
 **7. Bardeen — Best for Browser-Based Automation**
 
-![Browser automation workflow for web research and data extraction](/assets/articles/220c6abb-df8f-4ee2-ae51-7f20a33e2d38.png)
+![](https://baxri.com/assets/08-bardeen-workflow.webp)
 
 Bardeen focuses on automating repetitive browser activities, research and data collection. It can help users move information between websites and business applications without manually repeating the same steps.
 
@@ -236,7 +236,7 @@ Practical Example: A sales researcher can collect information from relevant web 
 
 **8. UiPath — Best for Enterprise Robotic Process Automation**
 
-![UiPath robotic process automation for enterprise business processes](/assets/articles/620c3a57-4fa9-43b3-b46f-c5dbe8f48063.png)
+![](https://baxri.com/assets/10-uipath-workflow.webp)
 
 UiPath is designed for automating complex business processes, including tasks involving desktop software, documents and legacy systems. It combines software robots, AI capabilities and process orchestration.
 
@@ -279,7 +279,7 @@ The right platform depends on the work you need to automate, your technical skil
 
 🔸For enterprise operations: UiPath supports complex RPA processes.
 
-![Business automation process from website enquiry to team notification and follow-up](/assets/articles/c9df469c-aab0-4e3e-8ae1-e4f304b78933.png)
+![](https://baxri.com/assets/09-end-to-end-workflow.webp)
 
 **A Practical Business Automation Workflow**
 
