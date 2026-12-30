@@ -19,3 +19,57 @@ html.dark{--ins-bg:#0b1020;--ins-card:#111827;--ins-ink:#e5edf8;--ins-muted:#aab
 .baxri-mobile-menu a[href="/insights/"]{color:#f97316!important}
 
 .insights-theme-toggle{height:32px;padding:5px 9px;border:1px solid var(--ins-border);border-radius:8px;background:var(--ins-card);color:var(--ins-ink);font:inherit;font-size:11px;cursor:pointer;white-space:nowrap}
+
+
+/* Final responsive + theme synchronization layer */
+:root{
+ --ins-bg:#f6f8fc;--ins-card:#ffffff;--ins-ink:#172235;--ins-muted:#60738b;
+ --ins-border:#d7e1ec;--ins-field:#ffffff;--ins-accent:#f97316;
+ --article-bg:#f6f8fc;--article-fg:#172235;--article-muted:#60738b;--article-panel:#eef2f7;
+}
+html.dark{
+ --ins-bg:#0b1020;--ins-card:#111827;--ins-ink:#e5edf8;--ins-muted:#aab7ca;
+ --ins-border:#334155;--ins-field:#111827;--ins-accent:#f97316;
+ --article-bg:#0b1020;--article-fg:#e5edf8;--article-muted:#aab7ca;--article-panel:#111b2d;
+}
+.insights-wrap{background:var(--ins-bg);color:var(--ins-ink)}
+.baxri-article{background:var(--article-bg)!important;color:var(--article-fg)!important;transition:background-color .18s ease,color .18s ease}
+.baxri-article .article-header h1,.baxri-article .article-body h2,.baxri-article .article-body h3,.baxri-article .article-body h4{color:var(--article-fg)}
+.baxri-article .article-deck,.baxri-article .article-byline,.baxri-article .article-breadcrumb,.baxri-article .article-hero-wrap figcaption{color:var(--article-muted)}
+.baxri-article .article-body{color:var(--article-fg)}
+.baxri-article .article-body p,.baxri-article .article-body li,.baxri-article .article-body td{color:inherit}
+.article-category,.insight-category,.insights-eyebrow{color:#f97316!important}
+.article-body a,.article-breadcrumb a,.article-end a{color:#f97316}
+.article-toc,.article-end,.article-body blockquote,.article-body th{background:var(--article-panel);color:var(--article-fg)}
+.article-body table{display:block;max-width:100%;overflow-x:auto;white-space:normal}
+.article-body td,.article-body th{word-break:normal;overflow-wrap:normal}
+.insights-controls input,.insights-controls select{height:32px;min-height:32px;padding:5px 9px;font-size:11px}
+.insights-controls input{flex:0 1 210px;width:210px;min-width:130px}
+.insights-controls select{max-width:155px}
+.insight-card p{display:none!important}
+
+/* Tablet navigation uses the same icon-led dropdown pattern as mobile. */
+@media (min-width:761px) and (max-width:1100px){
+ #baxriMenuToggle{display:inline-flex!important;align-items:center;justify-content:center}
+ #baxri-mobile-menu:not([hidden]){display:flex!important;flex-direction:column;position:absolute;right:18px;top:calc(100% + 8px);z-index:1000;width:min(340px,calc(100vw - 36px));max-height:75vh;overflow:auto;padding:12px;border:1px solid var(--ins-border);border-radius:16px;background:var(--ins-card);box-shadow:0 18px 48px rgba(0,0,0,.22)}
+ #baxri-mobile-menu a{display:flex;align-items:center;gap:10px;padding:12px 13px;border:1px solid var(--ins-border);border-radius:10px;color:var(--ins-ink);text-decoration:none;font-weight:650}
+ #baxri-mobile-menu a::before{display:inline-flex;align-items:center;justify-content:center;width:20px;flex:0 0 20px;color:var(--ins-muted);font-size:1.05em}
+ #baxri-mobile-menu a[href="#workflow-studio"]::before{content:"↗"}
+ #baxri-mobile-menu a[href="#directory"]::before{content:"✦"}
+ #baxri-mobile-menu a[href="#true-cost"]::before{content:"$"}
+ #baxri-mobile-menu a[href="#research"]::before{content:"⌕"}
+ #baxri-mobile-menu a[href="/insights/"]::before{content:"◈";color:#f97316}
+ #baxri-mobile-menu a[href="/insights/"]{color:#f97316}
+ #baxri-mobile-menu a[href="/advertise/"]::before{content:"▣"}
+ #baxri-mobile-menu a[href="/submit-tool/"]::before{content:"＋"}
+ #baxri-mobile-menu a[href="/partnerships/"]::before{content:"⇄"}
+ #baxri-mobile-menu a[href="/contact/"]::before{content:"✉"}
+}
+@media(max-width:760px){
+ .insights-wrap{width:calc(100% - 28px)}
+ .insights-controls input{flex:1 1 100%;width:100%;height:32px;min-height:32px}
+ .insights-controls select{height:30px;min-height:30px}
+ .baxri-article{width:100%;max-width:100%;padding:22px 16px 52px}
+ .article-layout{grid-template-columns:minmax(0,1fr);gap:18px}
+ .article-body{font-size:1rem;line-height:1.78}
+}

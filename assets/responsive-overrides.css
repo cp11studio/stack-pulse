@@ -38,3 +38,55 @@ table{max-width:100%;border-collapse:collapse}
   .grid>*{min-width:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Homepage Insights Articles horizontal carousel */
+.home-insights-section{width:100%;margin:34px 0 12px;min-width:0}
+.home-insights-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.home-insights-heading h2{margin:0;font-size:1.2rem;font-weight:800;letter-spacing:.045em}
+.home-insights-heading>a{font-size:.82rem;font-weight:700;color:#f97316;text-decoration:none;white-space:nowrap}
+.home-insights-viewport{width:100%;overflow:hidden}
+.home-insights-track{display:flex;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:2px 1px 12px;-webkit-overflow-scrolling:touch}
+.home-insight-card{flex:0 0 calc((100% - 3 * 14px) / 4.3);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(127,143,166,.32);border-radius:14px;background:var(--ins-card,#fff);color:var(--ins-ink,inherit);text-decoration:none}
+.home-insight-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.home-insight-card .home-insight-category{padding:11px 12px 0;color:#f97316;font-size:.66rem;font-weight:800;letter-spacing:.055em;text-transform:uppercase}
+.home-insight-card strong{padding:6px 12px 12px;font-size:.9rem;line-height:1.32}
+.home-insight-card small{padding:0 12px 12px;color:var(--ins-muted,#64748b);font-size:.7rem}
+.home-insights-loading{padding:14px;color:var(--ins-muted,#64748b);font-size:.85rem}
+html.dark .home-insight-card{background:#111827;color:#e5edf8;border-color:#334155}
+html:not(.dark) .home-insight-card{background:#fff;color:#172235;border-color:#d7e1ec}
+@media(max-width:760px){
+ .home-insights-section{margin-top:26px}
+ .home-insights-heading h2{font-size:1.05rem}
+ .home-insight-card{flex-basis:calc((100% - 14px)/2.3)}
+ .home-insight-card strong{font-size:.82rem;padding:5px 10px 10px}
+ .home-insight-card .home-insight-category{padding:9px 10px 0;font-size:.61rem}
+}
+
+
+/* Comparison tables: preserve readable column widths on narrow phones.
+   The table scrolls inside its own viewport; the page itself never overflows. */
+.baxri-compare-table{
+ display:block;
+ width:100%;
+ max-width:100%;
+ overflow-x:auto!important;
+ overflow-y:hidden;
+ -webkit-overflow-scrolling:touch;
+ scrollbar-width:thin;
+ table-layout:auto;
+}
+.baxri-compare-table thead,.baxri-compare-table tbody{width:100%}
+.baxri-compare-table th,.baxri-compare-table td{
+ min-width:150px;
+ white-space:normal;
+ overflow-wrap:anywhere;
+ word-break:normal;
+ hyphens:auto;
+}
+.baxri-compare-table tbody th{min-width:112px;width:112px}
+@media(max-width:640px){
+ .baxri-compare-table{font-size:13px;margin:18px 0 24px}
+ .baxri-compare-table th,.baxri-compare-table td{padding:11px 10px;min-width:155px;line-height:1.5}
+ .baxri-compare-table tbody th{min-width:108px;width:108px}
+}
