@@ -707,3 +707,6 @@ html.dark #categoryResults { background:#101b29; color:#e7effb; border-color:var
   -webkit-text-fill-color: #f97316 !important;
   outline-color: transparent !important;
 }
+
+/* Insights menu icon visibility on iPad; wording remains unchanged. */
+.baxri-mobile-menu a[href="/insights/"]::before{content:"◈";display:inline-block;margin-right:8px;color:#f97316;font-size:1.05em;line-height:1}
