@@ -5,9 +5,19 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Baxri Content Manager</title>
+  <style>
+    #baxri-cms-safety-panel{position:fixed;z-index:99999;right:14px;bottom:14px;width:min(360px,calc(100vw - 28px));padding:13px 14px;border:1px solid #334155;border-radius:14px;background:#0b1020;color:#e5edf8;box-shadow:0 12px 36px #0005;font:13px/1.45 system-ui,sans-serif}
+    #baxri-cms-safety-panel .baxri-cms-panel-title{font-weight:750;font-size:14px;margin-bottom:4px}
+    #baxri-cms-safety-panel [data-baxri-status]{color:#bfdbfe;margin-bottom:9px}
+    #baxri-cms-safety-panel .baxri-cms-panel-actions{display:flex;flex-wrap:wrap;gap:6px}
+    #baxri-cms-safety-panel button{border:1px solid #52627a;border-radius:8px;background:#17243a;color:#fff;padding:7px 9px;font:inherit;cursor:pointer}
+    #baxri-cms-safety-panel button:focus-visible{outline:2px solid #8db5ff;outline-offset:2px}
+    #baxri-cms-safety-panel small{display:block;color:#9caec5;margin-top:8px}
+  </style>
   <link rel="icon" href="/assets/baxri-logo.webp">
 </head>
 <body>
-  <script src="https://unpkg.com/decap-cms@^3.8.3/dist/decap-cms.js"></script>
+  <script src="https://unpkg.com/decap-cms@3.8.3/dist/decap-cms.js"></script>
+  <script src="/admin/baxri-cms-enhancements.js" defer></script>
 </body>
 </html>
