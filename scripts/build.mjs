@@ -170,7 +170,7 @@ for (const file of sourceFiles) {
 <meta property="article:published_time" content="${published}"><meta property="article:modified_time" content="${modified}">
 <link rel="stylesheet" href="/assets/baxri.css"><link rel="stylesheet" href="/assets/responsive-overrides.css"><link rel="stylesheet" href="/assets/insights-article.css"><script>try{const t=localStorage.getItem('baxri-theme');document.documentElement.classList.toggle('dark',t!=='light')}catch{document.documentElement.classList.add('dark')}</script>
 <script type="application/ld+json">${jsonForHtml(schema)}</script><script type="application/ld+json">${jsonForHtml(breadcrumb)}</script>
-<style>:root{--article-accent:${accent};--article-bg:${bg};--article-fg:${fg}}</style>
+<style>:root{--article-accent:#f97316}</style>
 </head><body>
 <header class="sticky top-0 z-40 backdrop-blur bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800"><div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"><a href="/" aria-label="Baxri home"><img src="/assets/baxri-logo.webp" alt="Baxri" style="width:82px;height:auto"></a><nav class="flex gap-4 text-sm"><a href="/insights/">Insights</a><a href="/#directory">AI Tools</a><a href="/contact/">Contact</a><button id="themeBtn" class="insights-theme-toggle" type="button" aria-label="Toggle colour theme">Theme</button></nav></div></header>
 <main class="baxri-article ${layoutClass}"><nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/insights/">Insights</a><span>/</span><span aria-current="page">${esc(title)}</span></nav>
