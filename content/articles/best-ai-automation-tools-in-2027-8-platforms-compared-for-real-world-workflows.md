@@ -21,7 +21,7 @@ tags:
   - No-Code Automation
   - Workflow Software
   - AI Agents
-draft: true
+draft: false
 accent_color: "#8db5ff"
 background_color: "#0b1020"
 text_color: "#e5edf8"
