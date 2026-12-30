@@ -133,3 +133,47 @@ html.dark{
  #baxri-mobile-menu a[href="/insights/"]{color:#f97316!important}
  #baxri-mobile-menu a:hover,#baxri-mobile-menu a:focus-visible{background:rgba(127,143,166,.12)!important}
 }
+
+
+/* Final Insights page breathing room + theme-aware navigation contrast.
+   Scope is limited to the Insights listing and its shared header links. */
+.insights-wrap{
+  width:min(calc(100% - 64px),1120px)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  box-sizing:border-box;
+}
+.insights-grid{min-width:0}
+.insight-card{max-width:100%;min-width:0}
+.insight-card-content{overflow-wrap:break-word}
+
+/* Header navigation contrast follows the active site theme. */
+html.dark .baxri-nav a,
+html.dark header.sticky .baxri-nav a{
+  color:#e5edf8!important;
+}
+html:not(.dark) .baxri-nav a,
+html:not(.dark) header.sticky .baxri-nav a{
+  color:#263449!important;
+}
+html.dark .baxri-nav a:hover{color:#ffffff!important}
+html:not(.dark) .baxri-nav a:hover{color:#0f172a!important}
+
+@media (min-width:761px) and (max-width:1100px){
+  .insights-wrap{
+    width:min(calc(100% - 88px),1000px)!important;
+    padding-left:0!important;
+    padding-right:0!important;
+  }
+  .insights-grid{gap:16px}
+}
+@media (max-width:760px){
+  .insights-wrap{
+    width:calc(100% - 44px)!important;
+    max-width:560px!important;
+    padding-left:0!important;
+    padding-right:0!important;
+  }
+  .insights-grid{gap:14px}
+  .insight-card{border-radius:13px}
+}
