@@ -90,3 +90,11 @@ html:not(.dark) .home-insight-card{background:#fff;color:#172235;border-color:#d
  .baxri-compare-table th,.baxri-compare-table td{padding:11px 10px;min-width:155px;line-height:1.5}
  .baxri-compare-table tbody th{min-width:108px;width:108px}
 }
+
+
+/* iPad navigation must be a simple text list, not mini slide/card buttons. */
+@media(min-width:761px) and (max-width:1100px){
+ #baxri-mobile-menu:not([hidden]){display:flex!important;flex-direction:column!important;gap:2px!important;padding:12px 14px!important}
+ #baxri-mobile-menu a{display:flex!important;align-items:center!important;min-height:38px!important;padding:7px 9px!important;border:0!important;border-radius:7px!important;background:transparent!important;box-shadow:none!important}
+ #baxri-mobile-menu a[href="/insights/"]{color:#f97316!important}
+}
