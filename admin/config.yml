@@ -54,4 +54,4 @@ collections:
       - { label: Article background colour, name: background_color, widget: color, default: '#0b1020', required: false }
       - { label: Article text colour, name: text_color, widget: color, default: '#e5edf8', required: false }
       - { label: Layout style, name: layout_style, widget: select, options: ['Clean', 'Soft gradient', 'Editorial'], default: 'Clean', required: false }
-      - { label: Article body, name: body, widget: markdown, required: true }
+      - { label: Article body, name: body, widget: baxri-richtext, required: true }

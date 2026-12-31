@@ -6,22 +6,22 @@
   <meta name="robots" content="noindex,nofollow">
   <title>Baxri Content Manager</title>
   <style>
-    #baxri-cms-safety-launcher{position:fixed;z-index:99998;right:14px;bottom:14px;border:1px solid #52627a;border-radius:999px;background:#17243a;color:#fff;padding:9px 14px;box-shadow:0 5px 18px #0003;font:600 13px/1.2 system-ui,sans-serif;cursor:pointer}
-    #baxri-cms-safety-panel{position:fixed;z-index:99999;right:14px;bottom:62px;width:min(360px,calc(100vw - 28px));padding:13px 14px;border:1px solid #334155;border-radius:14px;background:#0b1020;color:#e5edf8;box-shadow:0 12px 36px #0005;font:13px/1.45 system-ui,sans-serif}
+    #baxri-cms-safety-toggle{position:fixed;z-index:99998;right:14px;bottom:14px;border:1px solid #52627a;border-radius:9px;background:#17243a;color:#fff;padding:9px 12px;font:600 13px system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 18px #0003}
+    #baxri-cms-safety-panel{position:fixed;z-index:99999;right:14px;bottom:58px;width:min(360px,calc(100vw - 28px));padding:13px 14px;border:1px solid #334155;border-radius:14px;background:#0b1020;color:#e5edf8;box-shadow:0 12px 36px #0005;font:13px/1.45 system-ui,sans-serif}
     #baxri-cms-safety-panel[hidden]{display:none!important}
-    #baxri-cms-safety-panel .baxri-cms-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
-    #baxri-cms-safety-panel .baxri-cms-panel-title{font-weight:750;font-size:14px}
-    #baxri-cms-safety-panel [data-baxri-status]{color:#bfdbfe;margin-bottom:9px}
+    #baxri-cms-safety-panel .baxri-cms-panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    #baxri-cms-safety-panel .baxri-cms-panel-title{font-weight:750;font-size:14px;margin-bottom:4px}
+    #baxri-cms-safety-panel [data-baxri-status]{color:#bfdbfe;margin:9px 0}
     #baxri-cms-safety-panel .baxri-cms-panel-actions{display:flex;flex-wrap:wrap;gap:6px}
     #baxri-cms-safety-panel button{border:1px solid #52627a;border-radius:8px;background:#17243a;color:#fff;padding:7px 9px;font:inherit;cursor:pointer}
-    #baxri-cms-safety-panel button:focus-visible,#baxri-cms-safety-launcher:focus-visible{outline:2px solid #8db5ff;outline-offset:2px}
     #baxri-cms-safety-panel small{display:block;color:#9caec5;margin-top:8px}
-    @media(max-width:480px){#baxri-cms-safety-panel{right:10px;bottom:58px;width:calc(100vw - 20px)}#baxri-cms-safety-launcher{right:10px;bottom:10px}}
   </style>
   <link rel="icon" href="/assets/baxri-logo.webp">
-  <script>window.CMS_MANUAL_INIT = true;</script>
-  <script src="https://unpkg.com/decap-cms@3.8.3/dist/decap-cms.js"></script>
-  <script src="/admin/baxri-cms-enhancements.js" defer></script>
+  <link rel="stylesheet" href="/admin/baxri-richtext-widget.css">
 </head>
-<body></body>
+<body>
+  <script src="https://unpkg.com/decap-cms@3.8.3/dist/decap-cms.js"></script>
+  <script src="/admin/baxri-richtext-widget.js" defer></script>
+  <script src="/admin/baxri-cms-enhancements.js" defer></script>
+</body>
 </html>
