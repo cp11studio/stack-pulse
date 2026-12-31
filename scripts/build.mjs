@@ -39,6 +39,43 @@ const publicAsset = value => {
   return `/${s.replace(/^\/+/, '')}`;
 };
 const safeColor = (value, fallback) => /^#[0-9a-fA-F]{6}$/.test(String(value || '')) ? value : fallback;
+const RICH_PREFIX = '<!--BAXRI-RICH-HTML:v1-->\n';
+const allowedTags = new Set(['p','br','div','span','strong','b','em','i','u','s','del','h1','h2','h3','h4','h5','h6','ul','ol','li','blockquote','pre','code','a','img','figure','figcaption','table','thead','tbody','tr','th','td','hr','sub','sup']);
+const voidTags = new Set(['br','img','hr']);
+const safeRichUrl = value => /^(https?:\/\/|mailto:|tel:|\/|#)/i.test(String(value || '').trim()) && !/^\/\//.test(String(value || '').trim());
+function sanitizeRichHtml(input) {
+  let html = String(input || '').replace(/<!--[\s\S]*?-->/g, '').replace(/<(script|style|iframe|object|embed|form|svg|math)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, '');
+  html = html.replace(/<![^>]*>/g, '');
+  return html.replace(/<\/?([a-z0-9-]+)\b([^>]*)>/gi, (whole, rawTag, rawAttrs) => {
+    const tag = rawTag.toLowerCase(); if (!allowedTags.has(tag)) return '';
+    const closing = /^<\//.test(whole); if (closing) return voidTags.has(tag) ? '' : `</${tag}>`;
+    const attrs = []; const re = /([a-zA-Z_:][-a-zA-Z0-9_:.]*)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g; let m;
+    while ((m = re.exec(rawAttrs))) {
+      const key = m[1].toLowerCase(); const val = (m[2] ?? m[3] ?? m[4] ?? '').trim();
+      if (key.startsWith('on') || key === 'srcdoc' || key === 'contenteditable') continue;
+      if (key === 'id' && /^[-a-z0-9_]{1,100}$/i.test(val) && /^h[1-6]$/.test(tag)) attrs.push(`id="${esc(val)}"`);
+      else if (key === 'href' && tag === 'a' && safeRichUrl(val)) attrs.push(`href="${esc(val)}" rel="noopener noreferrer"`);
+      else if (key === 'src' && tag === 'img' && safeRichUrl(val)) attrs.push(`src="${esc(val)}" loading="lazy" decoding="async"`);
+      else if (key === 'alt' && tag === 'img') attrs.push(`alt="${esc(val)}"`);
+      else if (['width','height','colspan','rowspan'].includes(key) && /^(?:[1-9][0-9]{0,3})$/.test(val)) attrs.push(`${key}="${val}"`);
+      else if (key === 'style') {
+        const styles=[]; for (const part of val.split(';')) { const i=part.indexOf(':'); if(i<0) continue; const k=part.slice(0,i).trim().toLowerCase(),v=part.slice(i+1).trim();
+          if (['color','background-color'].includes(k) && /^(#[0-9a-f]{3,8}|[a-z]{3,20}|rgba?\([0-9.,% ]+\))$/i.test(v)) styles.push(`${k}:${v}`);
+          if (k==='font-size' && /^(?:[8-9]|[1-7][0-9])(?:\.\d+)?(?:px|pt|em|rem|%)$/i.test(v)) styles.push(`${k}:${v}`);
+          if (k==='font-family' && /^[a-z0-9 ,"'-]{1,80}$/i.test(v)) styles.push(`${k}:${v}`);
+          if (k==='text-align' && /^(left|right|center|justify)$/i.test(v)) styles.push(`${k}:${v}`);
+          if (k==='font-weight' && /^(normal|bold|bolder|lighter|[1-9]00)$/i.test(v)) styles.push(`${k}:${v}`);
+          if (k==='font-style' && /^(normal|italic|oblique)$/i.test(v)) styles.push(`${k}:${v}`);
+          if (k==='text-decoration' && /^(none|underline|line-through|overline)(\s+(underline|line-through|overline))*$/i.test(v)) styles.push(`${k}:${v}`);
+          if (k==='line-height' && /^(?:[0-3](?:\.[0-9]+)?|[0-9]+(?:px|em|%))$/i.test(v)) styles.push(`${k}:${v}`);
+        } if(styles.length) attrs.push(`style="${esc(styles.join(';'))}"`);
+      }
+    }
+    return `<${tag}${attrs.length?' '+attrs.join(' '):''}${voidTags.has(tag)?' />':'>'}`;
+  });
+}
+const isRichHtml = content => String(content || '').startsWith(RICH_PREFIX);
+
 
 // Do not allow raw HTML authored in Markdown to inject scripts or arbitrary markup.
 const renderer = new marked.Renderer();
@@ -138,8 +175,13 @@ for (const file of sourceFiles) {
   const image = d.featured_image ? String(d.featured_image).trim() : '';
   const imageUrl = image ? absolute(image) : '';
   const imageAlt = String(d.featured_image_alt || title).trim();
-  const headings = parseHeadings(parsed.content);
-  const bodyHtml = marked.parse(parsed.content, markdownOptions);
+  const richBody = isRichHtml(parsed.content);
+  const bodySource = richBody ? parsed.content.slice(RICH_PREFIX.length) : parsed.content;
+  const headings = richBody
+    ? [...bodySource.matchAll(/<h([23])\b[^>]*>([\s\S]*?)<\/h[23]>/gi)].map(m => ({ level:Number(m[1]), title:cleanText(m[2].replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ')), id:slugify(cleanText(m[2].replace(/<[^>]*>/g,''))) })).filter(x=>x.title)
+    : parseHeadings(bodySource);
+  const richWithHeadingIds = richBody ? bodySource.replace(/<h([23])\b([^>]*)>([\s\S]*?)<\/h[23]>/gi, (m,l,a,t) => { const id=slugify(cleanText(t.replace(/<[^>]*>/g,''))); return `<h${l}${/\bid=/.test(a)?a:`${a} id=\"${esc(id)}\"`}>${t}</h${l}>`; }) : bodySource;
+  const bodyHtml = richBody ? sanitizeRichHtml(richWithHeadingIds) : marked.parse(bodySource, markdownOptions);
   const toc = headings.length >= 3 ? `<nav class="article-toc" aria-label="On this page"><p>On this page</p><ol>${headings.map(h => `<li class="toc-level-${h.level}"><a href="#${esc(h.id)}">${esc(h.title)}</a></li>`).join('')}</ol></nav>` : '';
   const accent = safeColor(d.accent_color, '#8db5ff');
   const bg = safeColor(d.background_color, '#0b1020');
@@ -184,7 +226,7 @@ ${tags.length ? `<ul class="article-tags" aria-label="Article topics">${tags.map
   const dir = path.join(outDir, slug);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);
-  articles.push({ slug, title, excerpt, category, image, imageAlt, published, modified, author, tags, readingTime:readingTime(parsed.content) });
+  articles.push({ slug, title, excerpt, category, image, imageAlt, published, modified, author, tags, readingTime:readingTime(richBody ? bodySource.replace(/<[^>]*>/g,' ') : bodySource) });
 }
 
 articles.sort((a,b) => (b.published || '').localeCompare(a.published || '') || a.title.localeCompare(b.title));
