@@ -3,9 +3,15 @@
   'use strict';
   if (window.__baxriRichTextRegistered) return;
   const CMS = window.CMS;
-  if (!CMS || typeof CMS.registerWidget !== 'function' || typeof CMS.createClass !== 'function') return;
-  const h = CMS.h || window.h || (window.React && window.React.createElement);
-  if (!h) return;
+  // Decap CMS 3.x exposes createClass and h as globals, not as CMS.createClass/CMS.h.
+  // This file must run after the Decap bundle has loaded and before CMS.init().
+  const createClass = window.createClass;
+  const h = window.h || (window.React && window.React.createElement);
+  if (!CMS || typeof CMS.registerWidget !== 'function' || typeof createClass !== 'function' || typeof h !== 'function') {
+    window.__baxriRichTextRegistrationError = 'Decap CMS widget API is unavailable. Check script order and CMS_MANUAL_INIT.';
+    console.error('[Baxri Rich Text] Registration skipped:', window.__baxriRichTextRegistrationError);
+    return;
+  }
   const PREFIX = '<!--BAXRI-RICH-HTML:v1-->\n';
   const unwrap = value => String(value || '').startsWith(PREFIX) ? String(value).slice(PREFIX.length) : String(value || '');
   const wrap = html => PREFIX + html;
@@ -41,7 +47,7 @@
     ['justifyLeft','Align left','⇤'],['justifyCenter','Centre','≡'],['justifyRight','Align right','⇥'],
     ['outdent','Outdent','←'],['indent','Indent','→'],['undo','Undo','↶'],['redo','Redo','↷']
   ];
-  const Widget = CMS.createClass({
+  const Widget = createClass({
     displayName: 'BaxriRichText',
     getInitialState() { return { html: unwrap(this.props.value), font: 'Arial', size: '16px' }; },
     componentDidMount() { this.syncEditor(); },
@@ -112,4 +118,6 @@
   });
   CMS.registerWidget('baxri-richtext', Widget, function Preview(props){return h('div',{dangerouslySetInnerHTML:{__html:cleanHtml(unwrap(props.value))}});});
   window.__baxriRichTextRegistered = true;
+  window.__baxriRichTextRegistrationError = null;
+  console.info('[Baxri Rich Text] Widget registered successfully.');
 })();

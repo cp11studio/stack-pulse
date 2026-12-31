@@ -20,8 +20,22 @@
   <link rel="stylesheet" href="/admin/baxri-richtext-widget.css">
 </head>
 <body>
+  <!-- Hold CMS startup until custom widgets have been registered. -->
+  <script>window.CMS_MANUAL_INIT = true;</script>
   <script src="https://unpkg.com/decap-cms@3.8.3/dist/decap-cms.js"></script>
-  <script src="/admin/baxri-richtext-widget.js" defer></script>
-  <script src="/admin/baxri-cms-enhancements.js" defer></script>
+  <script src="/admin/baxri-richtext-widget.js"></script>
+  <script src="/admin/baxri-cms-enhancements.js"></script>
+  <script>
+    (function () {
+      if (!window.CMS || typeof window.CMS.init !== 'function') {
+        console.error('[Baxri CMS] Decap CMS failed to load; CMS.init() is unavailable.');
+        return;
+      }
+      if (!window.__baxriRichTextRegistered) {
+        console.error('[Baxri CMS] Rich text widget did not register. See the earlier [Baxri Rich Text] diagnostic.');
+      }
+      window.CMS.init();
+    })();
+  </script>
 </body>
 </html>
