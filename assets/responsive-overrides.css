@@ -98,3 +98,6 @@ html:not(.dark) .home-insight-card{background:#fff;color:#172235;border-color:#d
  #baxri-mobile-menu a{display:flex!important;align-items:center!important;min-height:38px!important;padding:7px 9px!important;border:0!important;border-radius:7px!important;background:transparent!important;box-shadow:none!important}
  #baxri-mobile-menu a[href="/insights/"]{color:#f97316!important}
 }
+
+.home-insight-card{position:relative}
+.home-insight-pin{position:absolute;top:9px;left:9px;z-index:2;padding:4px 8px;border-radius:999px;background:#f97316;color:#111827;font-size:10px;font-weight:800;letter-spacing:.02em}
