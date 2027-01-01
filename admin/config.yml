@@ -50,6 +50,7 @@ collections:
       - { label: SEO description, name: seo_description, widget: text, required: true }
       - { label: Tags, name: tags, widget: list, required: false }
       - { label: Draft (do not publish), name: draft, widget: boolean, default: false, required: false }
+      - { label: Pin to top (maximum 2 articles), name: pinned, widget: boolean, default: false, required: false, hint: 'Pin important articles to the top of Home and Insights. No more than two articles can be pinned.' }
       - { label: Accent colour, name: accent_color, widget: color, default: '#8db5ff', required: false }
       - { label: Article background colour, name: background_color, widget: color, default: '#0b1020', required: false }
       - { label: Article text colour, name: text_color, widget: color, default: '#e5edf8', required: false }
