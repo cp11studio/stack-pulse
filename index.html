@@ -1161,6 +1161,26 @@ header.sticky { position: sticky !important; }
 <div class="baxri-recent-panel"><div class="baxri-mini-heading">Recently viewed</div><div class="baxri-recent-tools" id="recentTools"><span class="baxri-empty-mini">Tools you open will appear here.</span></div></div>
 </div>
 </section>
+<!-- Insights Articles: populated from the published CMS-generated Insights index -->
+<section class="home-insights-section" aria-labelledby="homeInsightsTitle">
+  <div class="home-insights-heading">
+    <h2 id="homeInsightsTitle">INSIGHTS ARTICLES</h2>
+    <a href="/insights/">View all insights <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="home-insights-viewport">
+    <div class="home-insights-track" id="homeInsightsTrack" aria-live="polite">
+      <p class="home-insights-loading">Loading articles…</p>
+    </div>
+  </div>
+</section>
+<script>
+(()=>{const track=document.getElementById('homeInsightsTrack');if(!track)return;
+fetch('/insights/',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('Insights unavailable');return r.text()})
+.then(html=>{const doc=new DOMParser().parseFromString(html,'text/html');const cards=[...doc.querySelectorAll('.insight-card')];if(!cards.length){track.innerHTML='<p class="home-insights-loading">New articles will appear here soon.</p>';return;}
+track.innerHTML=cards.map(card=>{const link=card.querySelector('h2 a')||card.querySelector('.insight-image-link');const img=card.querySelector('img');const cat=card.querySelector('.insight-category');const title=card.querySelector('h2');const meta=card.querySelector('.insight-card-meta');if(!link||!title)return '';return `<a class="home-insight-card${card.dataset.pinned==='true'?' is-pinned':''}" href="${link.getAttribute('href')}">${img?`<img src="${img.getAttribute('src')}" alt="${img.getAttribute('alt')||''}" loading="lazy">`:''}${card.dataset.pinned==='true'?'<span class="home-insight-pin">Pinned</span>':''}<span class="home-insight-category">${cat?cat.textContent:''}</span><strong>${title.textContent}</strong>${meta?`<small>${meta.textContent}</small>`:''}</a>`}).join('');})
+.catch(()=>{track.innerHTML='<a class="home-insights-loading" href="/insights/">Explore Baxri Insights →</a>';});
+})();
+</script>
 <!-- VS Comparison -->
 <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -1176,6 +1196,7 @@ header.sticky { position: sticky !important; }
 </div>
 <div class="overflow-x-auto" id="vsTable"></div>
 </section>
+<div data-sponsor-slot="closing" id="sponsorClosing"></div>
 <section class="sp-calculator" id="true-cost">
 <div class="sp-section-heading"><div><div class="sp-kicker">BAXRI TOOLS / 001</div><h2>AI Cost Calculator</h2><p>Estimate monthly AI tool costs using your own plan details.</p></div></div>
 <div class="sp-calc-grid">
@@ -1232,8 +1253,6 @@ header.sticky { position: sticky !important; }
         </button>
 </div>
 </section>
-<div data-sponsor-slot="closing" id="sponsorClosing"></div>
-<div data-sponsor-slot="directory" id="sponsorDirectory"></div>
 <!-- Reproducible benchmark lab -->
 <section class="rounded-2xl border border-blue-500/25 bg-blue-500/5 p-6 sm:p-8 space-y-3" id="research">
 <div class="text-xs font-bold tracking-wider text-blue-600 dark:text-blue-400">BAXRI RESEARCH / 001</div>
@@ -1241,26 +1260,6 @@ header.sticky { position: sticky !important; }
 <p class="text-sm text-slate-600 dark:text-slate-400 max-w-3xl">Repeatable task protocols, transparent scoring rubrics and cost-per-usable-result calculations. Protocols are published separately from measured results—no invented scores.</p>
 <a class="inline-flex rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-500" href="/benchmarks/">Explore benchmark protocols →</a>
 </section>
-<!-- Insights Articles: populated from the published CMS-generated Insights index -->
-<section class="home-insights-section" aria-labelledby="homeInsightsTitle">
-  <div class="home-insights-heading">
-    <h2 id="homeInsightsTitle">INSIGHTS ARTICLES</h2>
-    <a href="/insights/">View all insights <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="home-insights-viewport">
-    <div class="home-insights-track" id="homeInsightsTrack" aria-live="polite">
-      <p class="home-insights-loading">Loading articles…</p>
-    </div>
-  </div>
-</section>
-<script>
-(()=>{const track=document.getElementById('homeInsightsTrack');if(!track)return;
-fetch('/insights/',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('Insights unavailable');return r.text()})
-.then(html=>{const doc=new DOMParser().parseFromString(html,'text/html');const cards=[...doc.querySelectorAll('.insight-card')];if(!cards.length){track.innerHTML='<p class="home-insights-loading">New articles will appear here soon.</p>';return;}
-track.innerHTML=cards.map(card=>{const link=card.querySelector('h2 a')||card.querySelector('.insight-image-link');const img=card.querySelector('img');const cat=card.querySelector('.insight-category');const title=card.querySelector('h2');const meta=card.querySelector('.insight-card-meta');if(!link||!title)return '';return `<a class="home-insight-card" href="${link.getAttribute('href')}">${img?`<img src="${img.getAttribute('src')}" alt="${img.getAttribute('alt')||''}" loading="lazy">`:''}<span class="home-insight-category">${cat?cat.textContent:''}</span><strong>${title.textContent}</strong>${meta?`<small>${meta.textContent}</small>`:''}</a>`}).join('');})
-.catch(()=>{track.innerHTML='<a class="home-insights-loading" href="/insights/">Explore Baxri Insights →</a>';});
-})();
-</script>
 <!-- Workflow Finder: deterministic recommendations from the curated catalogue -->
 <div data-sponsor-slot="hero" id="sponsorHero"></div>
 <section class="baxri-workflow-panel" id="workflow-finder">
@@ -1294,6 +1293,7 @@ track.innerHTML=cards.map(card=>{const link=card.querySelector('h2 a')||card.que
 <div class="baxri-workflow-actions"><button class="sp-secondary" disabled="" id="copyWorkflowBtn" type="button">Copy workflow</button><button class="sp-secondary" disabled="" id="saveWorkflowBtn" type="button">Save in this browser</button><span id="workflowSaveStatus" role="status"></span></div>
 <div aria-live="polite" class="baxri-saved-workflows" id="savedWorkflows"></div>
 </section>
+<div data-sponsor-slot="directory" id="sponsorDirectory"></div>
 <!-- Static comparison links: crawlable routes generated at build time -->
 <section class="space-y-4">
 <div><h2 class="text-xl font-bold">AI Tool Comparisons</h2><p class="text-xs text-slate-500">Detailed side-by-side breakdowns with pricing and limitations.</p></div>
